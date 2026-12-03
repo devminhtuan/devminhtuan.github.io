@@ -7,7 +7,7 @@ window.DMT_PUBLIC_PROFILE = {
   "roleEn": "AI Systems Architect • Custom Automation Software • Turnkey SaaS",
   "locationVi": "Việt Nam (Làm việc Online Toàn Quốc & Quốc Tế)",
   "locationEn": "Vietnam (Worldwide Remote & Enterprise Delivery)",
-  "phoneZalo": "Liên hệ Zalo Chính Chủ (Cập nhật tại trang Quản trị nội bộ)",
+  "phoneZalo": "Kết nối nhanh qua Zalo / Để lại SĐT nhận tư vấn 1-1",
   "telegram": "@devminhtuan",
   "email": "contact@devminhtuan.com",
   "availabilityVi": "Đang nhận Dự Án Custom • Lắp đặt Trạm AI • Bàn giao Phần mềm có sẵn",
