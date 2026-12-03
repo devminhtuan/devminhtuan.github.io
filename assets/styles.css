@@ -1139,3 +1139,187 @@ footer { border-top: 1px solid var(--border-subtle); padding: 30px 0 42px; margi
   }
   .text-gradient, .kpi-num, .tool-title { color: #0f172a !important; -webkit-text-fill-color: #0f172a !important; }
 }
+
+/* ================= CONVERSION FUNNEL: PRICING GATE, FLOATING ZALO & VIP PASS ================= */
+.pricing-gate-wrap {
+  position: relative;
+  border-radius: 26px;
+  overflow: hidden;
+  border: 1px solid rgba(56, 189, 248, 0.32);
+  background: linear-gradient(160deg, rgba(13, 21, 42, 0.94), rgba(6, 10, 22, 0.98));
+  padding: 30px;
+  box-shadow: var(--shadow-lg);
+}
+
+.pricing-4grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  transition: filter 0.45s ease, opacity 0.45s ease;
+}
+
+.pricing-gate-wrap.locked .pricing-4grid {
+  filter: blur(9px);
+  opacity: 0.42;
+  pointer-events: none;
+  user-select: none;
+}
+
+.price-tier {
+  background: rgba(5, 9, 20, 0.88);
+  border: 1px solid var(--border-subtle);
+  border-radius: 18px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.price-tier.featured {
+  border-color: var(--accent-cyan);
+  box-shadow: 0 0 32px rgba(56, 189, 248, 0.16);
+}
+
+.price-tag-num {
+  font-family: var(--font-mono);
+  font-size: 23px;
+  font-weight: 800;
+  color: #34d399;
+  margin: 8px 0 4px;
+}
+
+.price-list {
+  list-style: none;
+  display: grid;
+  gap: 7px;
+  font-size: 12.8px;
+  color: var(--text-secondary);
+}
+
+.price-list li::before {
+  content: "✓ ";
+  color: var(--accent-emerald);
+  font-weight: 800;
+}
+
+/* Frosted Glass Gate Overlay */
+.gate-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: radial-gradient(circle at center, rgba(6, 10, 22, 0.55), rgba(4, 7, 17, 0.86));
+  z-index: 10;
+}
+
+.pricing-gate-wrap:not(.locked) .gate-overlay {
+  display: none;
+}
+
+.gate-card {
+  max-width: 560px;
+  width: 100%;
+  background: rgba(11, 18, 36, 0.96);
+  border: 1px solid rgba(56, 189, 248, 0.5);
+  border-radius: 22px;
+  padding: 26px 28px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.85), 0 0 45px rgba(56, 189, 248, 0.22);
+  text-align: center;
+}
+
+.unlocked-banner {
+  display: none;
+  margin-bottom: 20px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.16), rgba(56, 189, 248, 0.16));
+  border: 1px solid rgba(16, 185, 129, 0.42);
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pricing-gate-wrap:not(.locked) .unlocked-banner {
+  display: flex;
+}
+
+/* Floating Conversion Dock (Bottom Left/Right) */
+.floating-funnel {
+  position: fixed;
+  right: 20px;
+  bottom: 22px;
+  z-index: 180;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.float-zalo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #0068ff 0%, #06b6d4 100%);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 13.5px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 12px 32px rgba(0, 104, 255, 0.5);
+  animation: gentleBounce 3s ease-in-out infinite;
+}
+
+.float-zalo-btn:hover {
+  transform: scale(1.04);
+}
+
+.float-price-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: rgba(11, 18, 36, 0.92);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  color: #7dd3fc;
+  font-weight: 700;
+  font-size: 12.5px;
+  backdrop-filter: blur(10px);
+}
+
+@keyframes gentleBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.qr-frame {
+  width: 196px;
+  height: 196px;
+  margin: 14px auto;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.3);
+}
+
+.qr-frame img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+@media (max-width: 1120px) {
+  .pricing-4grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 680px) {
+  .pricing-4grid { grid-template-columns: 1fr; }
+  .floating-funnel { right: 12px; bottom: 14px; }
+}
+@media print {
+  .floating-funnel, #pricing { display: none !important; }
+}

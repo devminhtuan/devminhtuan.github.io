@@ -490,34 +490,104 @@
       "≈ Tiết kiệm " + fmt(saveMonth * 12) + " / năm & chủ động 100% kịch bản kinh doanh.";
   }
 
-  window.submitDirectOrder = async function () {
-    const name = document.getElementById("ordName").value.trim();
-    const contact = document.getElementById("ordContact").value.trim();
-    const service = document.getElementById("ordService").value;
-    const mode = document.getElementById("ordMode").value;
-    const note = document.getElementById("ordNote").value.trim();
+  const UNLOCK_KEY = "dmt_lead_unlocked_v1";
+  const POPUP_SHOWN_KEY = "dmt_popup_shown_v1";
 
-    if (!contact) {
-      showToast("⚠️ Vui lòng nhập SĐT Zalo hoặc Telegram để Minh Tuấn liên hệ lại!");
-      document.getElementById("ordContact").focus();
-      return;
+  function normalizeVnPhone(raw) {
+    let s = (raw || "").replace(/[\s.\-()]/g, "");
+    if (s.startsWith("+84")) s = "0" + s.slice(3);
+    else if (s.startsWith("84") && s.length === 11) s = "0" + s.slice(2);
+    return s;
+  }
+
+  function isValidVnPhone(raw) {
+    const p = normalizeVnPhone(raw);
+    return /^0(3|5|7|8|9)\d{8}$/.test(p);
+  }
+
+  function isValidEmail(raw) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test((raw || "").trim());
+  }
+
+  function applyUnlockState() {
+    const wrap = document.getElementById("pricingGateWrap");
+    if (!wrap) return;
+    if (localStorage.getItem(UNLOCK_KEY) === "1") {
+      wrap.classList.remove("locked");
+    }
+  }
+
+  window.openZaloGroupPass = function (visitorName) {
+    const zUrl =
+      siteConfig.zaloGroupUrl && !siteConfig.zaloGroupUrl.includes("capnhatlinknhom")
+        ? siteConfig.zaloGroupUrl
+        : "https://t.me/" + (siteConfig.telegram || "devminhtuan").replace("@", "");
+
+    const grpNameEl = document.getElementById("zaloPassGroupName");
+    if (grpNameEl && siteConfig.zaloGroupName) grpNameEl.textContent = siteConfig.zaloGroupName;
+
+    const titleEl = document.getElementById("zaloPassTitle");
+    if (titleEl && visitorName) {
+      titleEl.textContent = `Chào ${visitorName}! Mời Bạn Vào Nhóm Thực Chiến`;
     }
 
-    const btn = document.getElementById("btnSubmitOrder");
-    const oldText = btn.textContent;
-    btn.disabled = true;
-    btn.textContent = "⏳ Đang gửi yêu cầu...";
+    const btn = document.getElementById("zaloJoinDirectBtn");
+    if (btn) btn.href = zUrl;
 
-    const payload = { name: name || "Khách hàng Web", contact, service, mode, note };
-    const summaryText = [
-      "🚀 [PHIẾU ĐẶT HÀNG TỪ WEB DEV MINH TUẤN]",
-      `• Khách hàng: ${payload.name}`,
-      `• Liên hệ lại: ${payload.contact}`,
-      `• Giải pháp quan tâm: ${payload.service}`,
-      `• Hình thức triển khai: ${payload.mode}`,
-      `• Ghi chú: ${payload.note || "Cần tư vấn & xem demo"}`
-    ].join("\n");
+    const qrImg = document.getElementById("zaloQrImg");
+    if (qrImg) {
+      qrImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=6&data=${encodeURIComponent(zUrl)}`;
+    }
+    document.getElementById("zaloPassModal")?.classList.add("open");
+  };
 
+  window.handleFloatingZaloClick = function () {
+    if (localStorage.getItem(UNLOCK_KEY) === "1") {
+      window.openZaloGroupPass();
+    } else {
+      document.getElementById("quickLeadModal")?.classList.add("open");
+    }
+  };
+
+  async function dispatchLeadEverywhere(payload) {
+    let deliveredCloud = false;
+
+    // 1. Google Apps Script Webhook (Google Sheets + Telegram 24/7, works on static GitHub Pages!)
+    if (siteConfig.leadWebhookUrl && siteConfig.leadWebhookUrl.startsWith("https://")) {
+      try {
+        await fetch(siteConfig.leadWebhookUrl, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload)
+        });
+        deliveredCloud = true;
+      } catch (e) {}
+    }
+
+    // 2. Web3Forms Email Gateway (Instant Gmail delivery, works on static GitHub Pages!)
+    if (siteConfig.web3formsKey && siteConfig.web3formsKey.length > 10) {
+      try {
+        const wf = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            access_key: siteConfig.web3formsKey,
+            subject: `[KHÁCH MỚI DEVMINHTUAN] ${payload.contact} - ${payload.name}`,
+            from_name: "Web Dev Minh Tuấn",
+            name: payload.name,
+            phone_zalo: payload.contact,
+            email: payload.email,
+            service: payload.service,
+            mode_or_source: `${payload.mode || ""} (${payload.source || "Web"})`,
+            message: payload.note || "Đăng ký mở khóa bảng giá & vào nhóm Zalo"
+          })
+        });
+        if (wf.ok) deliveredCloud = true;
+      } catch (e) {}
+    }
+
+    // 3. Local / Self-Hosted Server API (/api/order)
     try {
       const resp = await fetch("/api/order", {
         method: "POST",
@@ -525,27 +595,127 @@
         body: JSON.stringify(payload)
       });
       if (resp.ok) {
-        const data = await resp.json();
-        if (data.ok) {
-          showToast("✅ Đã gửi đơn thành công! Minh Tuấn sẽ phản hồi bạn sớm nhất.");
-          document.getElementById("ordNote").value = "";
-          return;
-        }
+        const d = await resp.json();
+        if (d.ok) deliveredCloud = true;
       }
-      // Static Hosting Mode (GitHub Pages): Copy formatted ticket & open direct Telegram/Email handoff
-      await navigator.clipboard?.writeText(summaryText);
-      const teleClean = (siteConfig.telegram || "").replace("@", "").trim();
-      showToast("📋 Đã sao chép Phiếu Đặt Hàng! Đang kết nối trực tiếp với Dev Minh Tuấn...");
-      if (teleClean && !teleClean.includes(" ")) {
-        setTimeout(() => window.open(`https://t.me/${teleClean}`, "_blank"), 600);
-      }
-    } catch (e) {
-      await navigator.clipboard?.writeText(summaryText);
-      showToast("📋 Đã sao chép Phiếu Đặt Hàng vào bộ nhớ tạm — hãy dán gửi qua Zalo hoặc Telegram!");
-    } finally {
-      btn.disabled = false;
-      btn.textContent = oldText;
+    } catch (e) {}
+
+    return deliveredCloud;
+  }
+
+  window.submitLeadGate = async function (sourceTag) {
+    const isPopup = sourceTag === "Popup_Zalo_Magnet";
+    const name = document.getElementById(isPopup ? "popName" : "gateName")?.value.trim() || "Khách Web";
+    const rawPhone = document.getElementById(isPopup ? "popPhone" : "gatePhone")?.value.trim() || "";
+    const email = document.getElementById(isPopup ? "popEmail" : "gateEmail")?.value.trim() || "";
+    const interest = isPopup
+      ? "Đăng ký vào Nhóm Zalo xem Demo"
+      : document.getElementById("gateInterest")?.value || "Xem bảng giá";
+
+    if (!isValidVnPhone(rawPhone)) {
+      showToast("⚠️ Vui lòng nhập đúng Số điện thoại Zalo 10 số (VD: 0912345678)!");
+      document.getElementById(isPopup ? "popPhone" : "gatePhone")?.focus();
+      return;
     }
+    if (!isValidEmail(email)) {
+      showToast("⚠️ Vui lòng nhập đúng địa chỉ Email thật để nhận tài liệu & bảng giá!");
+      document.getElementById(isPopup ? "popEmail" : "gateEmail")?.focus();
+      return;
+    }
+
+    const phone = normalizeVnPhone(rawPhone);
+    const btn = document.getElementById(isPopup ? "btnPopSubmit" : "btnUnlockGate");
+    const oldTxt = btn ? btn.textContent : "";
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = "⏳ Đang mở khóa & cấp vé Nhóm Zalo...";
+    }
+
+    // Pre-fill bottom order form so visitor doesn't have to type twice
+    if (document.getElementById("ordName") && name !== "Khách Web") document.getElementById("ordName").value = name;
+    if (document.getElementById("ordContact")) document.getElementById("ordContact").value = phone;
+    if (document.getElementById("ordEmail")) document.getElementById("ordEmail").value = email;
+
+    await dispatchLeadEverywhere({
+      name,
+      contact: phone,
+      email,
+      service: interest,
+      mode: "Mở khóa Bảng giá & Xin vào Nhóm Zalo",
+      source: sourceTag,
+      note: "Khách đã xác thực SĐT 10 số + Email để mở bảng giá & vào nhóm Zalo"
+    });
+
+    localStorage.setItem(UNLOCK_KEY, "1");
+    applyUnlockState();
+    window.closeModal("quickLeadModal");
+    if (btn) {
+      btn.disabled = false;
+      btn.textContent = oldTxt;
+    }
+    showToast("🎉 Đã mở khóa Bảng Giá! Mời bạn bấm tham gia Nhóm Zalo ngay.");
+    window.openZaloGroupPass(name !== "Khách Web" ? name : "");
+  };
+
+  window.submitDirectOrder = async function () {
+    const name = document.getElementById("ordName").value.trim();
+    const rawContact = document.getElementById("ordContact").value.trim();
+    const email = document.getElementById("ordEmail")?.value.trim() || "";
+    const service = document.getElementById("ordService").value;
+    const mode = document.getElementById("ordMode").value;
+    const note = document.getElementById("ordNote").value.trim();
+
+    if (!isValidVnPhone(rawContact)) {
+      showToast("⚠️ Vui lòng nhập đúng Số điện thoại Zalo 10 số (VD: 0912345678)!");
+      document.getElementById("ordContact").focus();
+      return;
+    }
+    if (!isValidEmail(email)) {
+      showToast("⚠️ Vui lòng nhập địa chỉ Email hợp lệ để nhận báo giá chi tiết!");
+      document.getElementById("ordEmail")?.focus();
+      return;
+    }
+
+    const contact = normalizeVnPhone(rawContact);
+    const btn = document.getElementById("btnSubmitOrder");
+    const oldText = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = "⏳ Đang gửi yêu cầu...";
+
+    const payload = {
+      name: name || "Khách Đặt Hàng",
+      contact,
+      email,
+      service,
+      mode,
+      source: "Form_Dat_Hang_Cuoi_Trang",
+      note
+    };
+
+    const delivered = await dispatchLeadEverywhere(payload);
+    localStorage.setItem(UNLOCK_KEY, "1");
+    applyUnlockState();
+    document.getElementById("ordNote").value = "";
+    btn.disabled = false;
+    btn.textContent = oldText;
+
+    if (!delivered) {
+      const summaryText = [
+        "🚀 [PHIẾU ĐẶT HÀNG TỪ WEB DEV MINH TUẤN]",
+        `• Khách hàng: ${payload.name}`,
+        `• SĐT Zalo: ${payload.contact}`,
+        `• Email: ${payload.email}`,
+        `• Giải pháp: ${payload.service}`,
+        `• Hình thức: ${payload.mode}`,
+        `• Ghi chú: ${payload.note || "Cần tư vấn & báo giá"}`
+      ].join("\n");
+      try {
+        await navigator.clipboard?.writeText(summaryText);
+      } catch (e) {}
+    }
+
+    showToast("✅ Đã ghi nhận yêu cầu! Mời bạn vào luôn Nhóm Zalo để được hỗ trợ ngay.");
+    window.openZaloGroupPass(name);
   };
 
   window.copyChannel = function (val, label) {
@@ -577,6 +747,10 @@
     document.getElementById("admPhone").value = cfg.phoneZalo || "";
     document.getElementById("admTele").value = cfg.telegram || "";
     document.getElementById("admEmail").value = cfg.email || "";
+    if (document.getElementById("admZaloGroupUrl")) document.getElementById("admZaloGroupUrl").value = cfg.zaloGroupUrl || "";
+    if (document.getElementById("admZaloGroupName")) document.getElementById("admZaloGroupName").value = cfg.zaloGroupName || "";
+    if (document.getElementById("admLeadWebhook")) document.getElementById("admLeadWebhook").value = cfg.leadWebhookUrl || "";
+    if (document.getElementById("admWeb3FormsKey")) document.getElementById("admWeb3FormsKey").value = cfg.web3formsKey || "";
     document.getElementById("admBotToken").value = cfg.telegramBotToken || "";
     document.getElementById("admChatId").value = cfg.telegramChatId || "";
     document.getElementById("ownerModal").classList.add("open");
@@ -588,6 +762,10 @@
       phoneZalo: document.getElementById("admPhone").value.trim(),
       telegram: document.getElementById("admTele").value.trim(),
       email: document.getElementById("admEmail").value.trim(),
+      zaloGroupUrl: document.getElementById("admZaloGroupUrl")?.value.trim() || "",
+      zaloGroupName: document.getElementById("admZaloGroupName")?.value.trim() || "",
+      leadWebhookUrl: document.getElementById("admLeadWebhook")?.value.trim() || "",
+      web3formsKey: document.getElementById("admWeb3FormsKey")?.value.trim() || "",
       telegramBotToken: document.getElementById("admBotToken").value.trim(),
       telegramChatId: document.getElementById("admChatId").value.trim()
     };
@@ -599,7 +777,7 @@
     if (r.ok) {
       await checkRuntimeAndConfig();
       window.closeModal("ownerModal");
-      showToast("✅ Đã lưu cấu hình liên hệ & Bot thông báo đơn hàng!");
+      showToast("✅ Đã lưu Link Nhóm Zalo & Cấu hình nhận Lead 24/7!");
     }
   };
 
@@ -611,18 +789,18 @@
     const list = data.orders || [];
     const box = document.getElementById("ordersInboxList");
     if (!list.length) {
-      box.innerHTML = `<p style="color:var(--text-muted);padding:18px 0;">Chưa có đơn đặt hàng mới nào.</p>`;
+      box.innerHTML = `<p style="color:var(--text-muted);padding:18px 0;">Chưa có khách để lại SĐT/Email trên máy chủ này.</p>`;
     } else {
       box.innerHTML = list
         .map(
           (o) => `
         <div style="background:rgba(5,8,17,0.75);border:1px solid var(--border-subtle);border-radius:12px;padding:14px;margin-bottom:10px;font-size:13px;">
           <div style="display:flex;justify-content:space-between;color:var(--accent-cyan);font-family:var(--font-mono);margin-bottom:4px;">
-            <strong>${o.name} — 📞 ${o.contact}</strong>
+            <strong>${o.name} — 📞 ${o.contact} ${o.email ? "— ✉️ " + o.email : ""}</strong>
             <span>${o.createdAt}</span>
           </div>
-          <div><strong>Giải pháp:</strong> ${o.service}</div>
-          <div><strong>Hình thức:</strong> ${o.mode}</div>
+          <div><strong>Quan tâm:</strong> ${o.service}</div>
+          <div><strong>Nguồn / Hình thức:</strong> ${o.mode}</div>
           ${o.note ? `<div style="color:var(--text-secondary);margin-top:4px;">📝 ${o.note}</div>` : ""}
         </div>`
         )
@@ -634,7 +812,6 @@
   window.triggerSkillSyncNow = async function () {
     const r = await fetch("/api/admin/sync-skills", { method: "POST" });
     if (r.ok) {
-      const d = await r.json();
       showToast(`🔄 Đã đồng bộ sạch OPSEC! Đang làm mới...`);
       setTimeout(() => location.reload(), 800);
     }
@@ -660,8 +837,22 @@
     renderSkills();
     populateOrderSelect();
     updateRoi();
+    applyUnlockState();
     checkRuntimeAndConfig();
     bindSpotlightEffect();
+
+    // Smart 28-second Deep-Reader Lead Magnet (shows only once if visitor hasn't unlocked yet)
+    setTimeout(() => {
+      if (
+        !isLocalOwner &&
+        localStorage.getItem(UNLOCK_KEY) !== "1" &&
+        sessionStorage.getItem(POPUP_SHOWN_KEY) !== "1" &&
+        !document.querySelector(".modal-backdrop.open")
+      ) {
+        sessionStorage.setItem(POPUP_SHOWN_KEY, "1");
+        document.getElementById("quickLeadModal")?.classList.add("open");
+      }
+    }, 28000);
 
     document.querySelectorAll(".filter-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
