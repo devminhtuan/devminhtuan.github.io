@@ -217,6 +217,27 @@ window.DMT_CURATED_SOLUTIONS = [
     tags: ["Motion Graphics", "Xây Kênh Tự Động", "Tài Chính & Tin Tức", "Sạch Bản Quyền 100%"]
   },
   {
+    id: "viral-outlier-video-cloner",
+    cat: "ai_media",
+    icon: "🔥",
+    badge: "Xây Kênh Triệu View",
+    badgeType: "hot",
+    turnaround: "1–3 ngày",
+    titleVi: "Xưởng Săn Trend & Đúc Mới 1:1 Video Độc – Lạ Dính Mắt (ASMR, 3D X-Quang, Vật Thể Sống)",
+    titleEn: "Viral Outlier Radar & 1:1 High-Retention AI Short-Video Cloner",
+    painVi: "Làm video người đứng nói thông thường khách lướt qua trong 1 giây; muốn làm các dạng video triệu view quốc tế (Người tí hon nấu ăn ASMR, Giải phẫu 3D X-Quang, Đồ vật biết nói, Camera đêm) nhưng không biết quy trình dựng.",
+    summaryVi: "Hệ thống tự động quét các video đột biến triệu view toàn cầu theo chu kỳ, tự giải phẫu từng khung cảnh – nhịp âm thanh của bản gốc và đúc lại phiên bản mới Full HD mang kịch bản/sản phẩm của bạn.",
+    summaryEn: "Automatically hunts global outlier shorts, decomposes shot-by-shot timing and sound design, and remakes crisp 1080×1920 originals for high-retention channels.",
+    outcomeVi: "Giữ chân người xem <strong>Trên 85%</strong> • Đúc mới <strong>100% Không Dính Bản Quyền</strong>",
+    outcomeEn: "<strong>85%+ Viewer Retention</strong> • 100% Fresh FHD Remake • Automated Trend Radar",
+    flowSteps: ["Radar quét Video đột biến view", "Giải phẫu tự động Cảnh & Âm thanh", "Đúc mới 1:1 chuẩn Full HD", "Kênh triệu view bật kiếm tiền"],
+    deliverablesVi: [
+      "Bàn giao Trạm duyệt chọn video xu hướng tự động cập nhật định kỳ trong ngày",
+      "Làm chủ các ngách cực hút view trẻ em & quốc tế: Người tí hon ASMR, Mặt cắt 3D X-Quang, Đồ ăn/Đồ vật biểu cảm, Cảnh quay bí ẩn"
+    ],
+    tags: ["Video Triệu View Quốc Tế", "Người Tí Hon ASMR", "Giải Phẫu Video Mẫu", "Bật Kiếm Tiền Đa Kênh"]
+  },
+  {
     id: "virtual-tryon-studio",
     cat: "ai_media",
     icon: "👗",

@@ -1,6 +1,6 @@
 // Tự động sinh bởi sync_skills_sanitized.py (Đã lọc OPSEC 100%)
 window.DMT_AUTO_SYNC = {
-  "totalVerifiedSkills": 30,
-  "lastSyncedAt": "03/12/2026 15:07",
+  "totalVerifiedSkills": 31,
+  "lastSyncedAt": "04/12/2026 09:30",
   "newAutoSolutions": []
 };
