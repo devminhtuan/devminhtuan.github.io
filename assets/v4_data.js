@@ -2,11 +2,29 @@
 
 window.DMT_FLAGSHIP_IDS = [
   "ai-short-drama-studio",
+  "deepfake-realtime-webcam",
   "ai-livestream-247",
-  "ceo-ai-avatar-twin",
-  "ai-omnichannel-closer",
+  "zalo-auto-marketing-suite",
+  "fb-auto-nurture-seeding",
+  "antidetect-browser-suite",
+  "mobile-isolated-spaces-pro",
   "mobile-to-api-desktop",
   "saas-vietqr-billing-platform"
+];
+
+window.DMT_HOT_TREND_IDS = [
+  "deepfake-realtime-webcam",
+  "viral-outlier-video-cloner",
+  "ceo-ai-avatar-twin",
+  "zalo-auto-marketing-suite",
+  "fb-auto-nurture-seeding",
+  "mobile-isolated-spaces-pro",
+  "tiktok-threads-auto-matrix",
+  "ai-outbound-telesale-caller",
+  "ai-personal-assistant-desktop",
+  "ai-podcast-story-channel",
+  "ai-omnichannel-closer",
+  "ai-livestream-247"
 ];
 
 window.DMT_SANDBOX_SCENARIOS = [
@@ -44,6 +62,18 @@ window.DMT_SANDBOX_SCENARIOS = [
       { label: "0.1s • Anti-Obfuscation Parser", textVi: "Giải mã số điện thoại viết lách thành 0912345678 • Loại bỏ 100% seeder đối thủ.", textEn: "Normalized obfuscated phone to 0912345678 • Filtered competitor seeders." },
       { label: "0.6s • AI Buyer Intent Score", textVi: "Chấm điểm nhu cầu: 99/100 (HOT LEAD) • Tự soạn sẵn lời chào tư vấn đúng ngữ cảnh.", textEn: "Lead Score: 99/100 (HOT) • Drafted contextual outreach message." },
       { label: "0.8s • CRM & Zalo Sync", textVi: "Đẩy thẳng SĐT + Link bài gốc về bảng Săn Khách cho đội Sale gọi chốt ngay trong phút đầu.", textEn: "Pushed lead + source permalink to Sales CRM within 1 second." }
+    ]
+  },
+  {
+    id: "zalo_fb_auto",
+    tabVi: "Zalo & FB Auto An Toàn",
+    tabEn: "Zalo & FB Auto Engine",
+    triggerVi: "Chạy chiến dịch 30 nick Zalo Auto kết bạn + 50 nick FB Auto seeding hội nhóm đồng thời.",
+    triggerEn: "Executing 30 Zalo Auto accounts + 50 FB Auto warming/seeding accounts concurrently.",
+    steps: [
+      { label: "0.1s • Proxy & Fingerprint Lock", textVi: "Mỗi nick gán 1 IP Proxy + Vân tay thiết bị độc lập (Mobile Space / Antidetect C++).", textEn: "Each account bound to isolated Proxy IP & native device fingerprint." },
+      { label: "0.5s • AI Spin & Anti-Duplicate", textVi: "Tự động viết biến hóa 100% câu chào Zalo & làm mới mã ảnh FB trước khi đăng.", textEn: "100% unique AI message variations & fresh image hashes per action." },
+      { label: "1.1s • Smart Jitter & Penalty Radar", textVi: "Nhả nhịp tự nhiên giống tay người; tự cho nick nghỉ nếu phát hiện nhóm duyệt gắt.", textEn: "Human-jitter pacing with automatic cooldown if strict moderation is detected." }
     ]
   }
 ];
@@ -131,16 +161,16 @@ window.DMT_UI_I18N = {
     navBlueprints: "Theo Ngành",
     navLab: "Dùng Thử AI",
     navShowreel: "Video Thật",
-    navSolutions: "38+ Giải Pháp",
+    navSolutions: "45+ Giải Pháp",
     navPricing: "Bảng Giá",
     navOrder: "Đặt Làm",
     btnSearchCmd: "Tìm nhanh...",
     btnPdf: "Lưu PDF",
     btnOrderTop: "Đặt Làm Ngay",
     heroTitleHtml: 'Biến Công Việc Tốn Người Thành <span class="text-gradient">Cỗ Máy AI &amp; Phần Mềm Tự Động 24/7</span>',
-    heroSubHtml: 'Làm việc trực tiếp 1-1 với Kỹ sư <strong>Minh Tuấn</strong> — thiết kế &amp; bàn giao tận tay <strong>38+ Hệ thống thực chiến</strong>: Phim ngắn &amp; Phân thân CEO 0đ Cloud, MC Livestream 24/7, AI Chốt đơn đa kênh, Antidetect / Box Phone và Gia công Tool API tốc độ 50×.',
+    heroSubHtml: 'Làm việc trực tiếp 1-1 với Kỹ sư <strong>Minh Tuấn</strong> — thiết kế &amp; bàn giao tận tay <strong>45+ Hệ thống thực chiến</strong>: Deepfake AI &amp; Phim ngắn 0đ Cloud, Zalo Auto, FB Auto, Antidetect, Mobile Space, AI Livestream 24/7 và Gia công Tool 50×.',
     ctaIndustry: "Chọn Đúng Ngành Của Bạn",
-    ctaSolutions: "Khám Phá 38+ Giải Pháp",
+    ctaSolutions: "Khám Phá 45+ Giải Pháp",
     ctaLab: "Chạy Thử AI Sandbox",
     trust1Title: "100% Chạy Nội Bộ Bảo Mật",
     trust1Sub: "Không gửi tệp khách & dữ liệu mật ra ngoài",
@@ -159,9 +189,9 @@ window.DMT_UI_I18N = {
     srEyebrow: "SẢN PHẨM THẬT • KIỂM CHỨNG TRỰC TIẾP CHẤT LƯỢNG ĐẦU RA",
     srTitle: "3 Dòng Video &amp; Nhân Vật AI Thực Chiến",
     srDesc: "Bấm phát trực tiếp trên trình duyệt để kiểm chứng độ tự nhiên của da người, gương mặt đồng nhất và phản xạ chốt đơn.",
-    solEyebrow: "HỆ SINH THÁI 38+ CÔNG CỤ &amp; PHẦN MỀM ĐẶT RIÊNG",
-    solTitle: "Hệ Thống Chủ Lực (Flagship) &amp; Danh Mục Đầy Đủ",
-    solDesc: "Mặc định hiển thị 6 Hệ thống được đặt nhiều nhất để bạn dễ chọn. Bấm Mở rộng hoặc chọn Danh mục bên dưới để xem toàn bộ 38+ giải pháp.",
+    solEyebrow: "HỆ SINH THÁI 45+ CÔNG CỤ &amp; PHẦN MỀM ĐẶT RIÊNG",
+    solTitle: "9 Hệ Thống Chủ Lực &amp; Danh Mục Xu Hướng 2026",
+    solDesc: "Mặc định hiển thị 9 Hệ thống được đặt nhiều nhất (Phim AI, Deepfake, Zalo Auto, FB Auto, Antidetect, Mobile Space, Livestream 24/7...). Bấm Mở rộng hoặc chọn Tab Hot Trend 2026 để xem toàn bộ 45+ giải pháp.",
     caseEyebrow: "HIỆU QUẢ ĐÃ KIỂM CHỨNG • CASE STUDY ẨN DANH",
     caseTitle: "Con Số Tiết Kiệm Thực Tế Sau Khi Triển Khai",
     caseDesc: "Đối chiếu trước và sau khi doanh nghiệp & đội nhóm chuyển đổi từ làm thủ công / thuê ngoài sang tự chủ hệ thống.",
@@ -181,16 +211,16 @@ window.DMT_UI_I18N = {
     navBlueprints: "Industries",
     navLab: "Live Sandbox",
     navShowreel: "Showreel",
-    navSolutions: "38+ Solutions",
+    navSolutions: "45+ Solutions",
     navPricing: "Pricing",
     navOrder: "Order Now",
     btnSearchCmd: "Quick Search...",
     btnPdf: "Save PDF",
     btnOrderTop: "Start Project",
     heroTitleHtml: 'Turn Costly Manual Work Into <span class="text-gradient">24/7 Autonomous AI &amp; Software Systems</span>',
-    heroSubHtml: 'Work 1-on-1 with Lead Architect <strong>Minh Tuan</strong> — engineering and delivering <strong>38+ production systems</strong>: $0-cloud AI Short Dramas &amp; CEO Twins, 24/7 AI Livestreamers, Omnichannel AI Sales, Antidetect / Box Phones, and 50× Direct-API Tools.',
+    heroSubHtml: 'Work 1-on-1 with Lead Architect <strong>Minh Tuan</strong> — engineering and delivering <strong>45+ production systems</strong>: Real-time Deepfake &amp; AI Video ($0 cloud), Zalo Auto, FB Auto, Antidetect, Mobile Space, 24/7 AI Livestreamers &amp; 50× API Tools.',
     ctaIndustry: "Find Your Industry Stack",
-    ctaSolutions: "Explore All 38+ Solutions",
+    ctaSolutions: "Explore All 45+ Solutions",
     ctaLab: "Try Live AI Sandbox",
     trust1Title: "100% On-Premise Privacy",
     trust1Sub: "Customer leads & internal data never leave your PC",
@@ -209,9 +239,9 @@ window.DMT_UI_I18N = {
     srEyebrow: "PRODUCTION OUTPUTS • 100% RENDERED ON IN-HOUSE HARDWARE",
     srTitle: "3 Flagship AI Video &amp; Live Commerce Showreels",
     srDesc: "Play directly in your browser to inspect natural skin texture, locked character identity, and real-time livestream sales interruption.",
-    solEyebrow: "38+ PRODUCTION SYSTEMS &amp; BESPOKE SOFTWARE",
-    solTitle: "Flagship Systems &amp; Complete Solution Catalog",
-    solDesc: "Showing our Top 6 most-requested flagship systems by default. Click Expand or use the category filters / Ctrl+K to browse all 38+ solutions.",
+    solEyebrow: "45+ PRODUCTION SYSTEMS &amp; BESPOKE SOFTWARE",
+    solTitle: "9 Flagship Systems &amp; 2026 Hot Trends",
+    solDesc: "Showing our Top 9 flagship systems (Deepfake AI, Zalo Auto, FB Auto, Antidetect, Mobile Space, Livestream 24/7...). Click Expand or Hot Trends 2026 to browse all 45+ solutions.",
     caseEyebrow: "PROVEN UNIT ECONOMICS • CLIENT CASE TEARDOWNS",
     caseTitle: "Measurable Before &amp; After Impact",
     caseDesc: "Real operational savings when switching from manual crews and recurring SaaS fees to owned in-house systems.",

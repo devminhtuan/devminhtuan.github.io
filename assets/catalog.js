@@ -258,6 +258,47 @@ window.DMT_CURATED_SOLUTIONS = [
     ],
     tags: ["Mặc Thử Đồ AI", "Shop Thời Trang", "Ảnh Mẫu Lookbook", "Tiết Kiệm 90%"]
   },
+  {
+    id: "deepfake-realtime-webcam",
+    cat: "ai_media",
+    icon: "🎭",
+    badge: "Hot Trend 2026",
+    badgeType: "hot",
+    turnaround: "1–2 ngày",
+    titleVi: "Deepfake AI Thời Gian Thực: Đổi Mặt & Giọng Nói Trên Video Call / Livestream",
+    titleEn: "Real-Time Deepfake AI Face-Swap & Live Voice Changer (30 FPS)",
+    painVi: "Muốn xuất hiện livestream, quay video hoặc họp trực tuyến với diện mạo mẫu ảnh đẹp/nhân vật ảo nhưng các app đổi mặt phổ thông bị giật lag, méo miệng hoặc vỡ hình khi đưa tay chạm mặt/đeo kính.",
+    summaryVi: "Công nghệ hoán đổi khuôn mặt thời gian thực 25–30fps độ trễ siêu thấp ngay trên luồng Camera ảo, tích hợp mặt nạ chống lem tay che mặt/gọng kính và bộ lọc biến đổi giọng nói tự nhiên khớp khẩu hình.",
+    summaryEn: "Ultra-low-latency 30 FPS real-time face swap and voice conversion over virtual webcam feeds, featuring occlusion shielding for hands, hair, and eyewear.",
+    outcomeVi: "Mượt <strong>25–30 FPS Thời Gian Thực</strong> • Không lem khi <strong>Tay Che Mặt / Đeo Kính</strong>",
+    outcomeEn: "Smooth <strong>30 FPS Real-Time</strong> • Zero Artifacts with Hands or Glasses",
+    flowSteps: ["1 Ảnh chân dung mẫu", "Camera thật + Giọng nói của bạn", "AI đổi mặt & giọng tức thì", "Phát trực tiếp qua Camera ảo"],
+    deliverablesVi: [
+      "Cài đặt hoàn chỉnh phần mềm Camera ảo Tiếng Việt kết nối mượt với OBS, TikTok Live, Zoom, Facebook",
+      "Tích hợp bộ khiên bảo vệ răng miệng tự nhiên và giữ chi tiết da thật không bị mờ nhựa"
+    ],
+    tags: ["Deepfake AI Live", "Đổi Mặt Thời Gian Thực", "Camera Ảo Livestream", "Biến Đổi Giọng Nói"]
+  },
+  {
+    id: "ai-podcast-story-channel",
+    cat: "ai_media",
+    icon: "🎙️",
+    badge: "Trend Kênh Kiếm Tiền",
+    badgeType: "default",
+    turnaround: "2–3 ngày",
+    titleVi: "Xưởng Tạo Kênh Podcast, Sách Nói & Review Phim / Kể Chuyện AI Tự Động 100%",
+    titleEn: "100% Automated AI Dual-Voice Podcast, Audiobook & Storytelling Channel Studio",
+    painVi: "Các kênh Podcast đối thoại, tóm tắt sách, kể chuyện đêm khuya và review phim đang lên xu hướng mạnh nhưng thu âm 2 người nói chuyện tung hứng và cắt ghép hình minh họa tốn cả ngày cho 1 tập.",
+    summaryVi: "Nhập 1 đường link bài báo/chủ đề/câu chuyện: AI tự động biên soạn kịch bản đối thoại 2 nhân vật tự nhiên (có tiếng cười, ngập ngừng, ngắt lời), lồng giọng đôi và ghép hình minh họa xuất video hoàn chỉnh.",
+    summaryEn: "Turns any topic or document into an engaging dual-host AI podcast or narrated story video with natural banter, emotional breathing, and synced B-roll visuals.",
+    outcomeVi: "Xuất <strong>Video Podcast 10–30 Phút</strong> chỉ sau vài phút • Giọng đôi <strong>Đối Thoại Tự Nhiên</strong>",
+    outcomeEn: "Produces <strong>10–30 Min Episodes</strong> in Minutes • Natural Dual-Host Banter",
+    flowSteps: ["Chủ đề / Tài liệu gốc", "AI viết kịch bản đối thoại 2 vai", "Lồng giọng cảm xúc + Nhạc nền", "Video Podcast & Phụ đề chuẩn"],
+    deliverablesVi: [
+      "Hỗ trợ cả Tiếng Việt lẫn Tiếng Anh để làm hệ thống kênh YouTube/Spotify kiếm tiền quảng cáo quốc tế"
+    ],
+    tags: ["Podcast AI Tự Động", "Kênh Kể Chuyện / Sách Nói", "Review Phim Tự Động", "YouTube Automation"]
+  },
 
   // ================= 2. LIVESTREAM 24/7 & AFFILIATE TMĐT (4) =================
   {
@@ -412,6 +453,48 @@ window.DMT_CURATED_SOLUTIONS = [
     tags: ["Zalo CRM Đa Nick", "Chống Mất Tệp Khách", "Lọc Tin Nhắn Nhóm VIP", "Quản Lý Đội Kinh Doanh"]
   },
   {
+    id: "zalo-auto-marketing-suite",
+    cat: "social_crm",
+    icon: "💬",
+    badge: "Đặt Hàng Nhiều",
+    badgeType: "hot",
+    turnaround: "2–4 ngày",
+    titleVi: "Zalo Auto Pro: Kết Bạn SĐT, Kéo Thành Viên Nhóm & Nhắn Tin Chăm Khách Tự Động",
+    titleEn: "Zalo Auto Pro: Smart Friend Requests, Group Outreach & Safe Broadcasts",
+    painVi: "Có danh sách hàng nghìn SĐT khách hàng hoặc muốn kéo khách từ nhóm Zalo cộng đồng sang nhóm riêng của mình nhưng bấm kết bạn và nhắn tin từng người quá chậm, dễ bị khóa tính năng.",
+    summaryVi: "Bộ công cụ tự động hóa Zalo chuyên nghiệp chạy đa tài khoản gắn Proxy riêng: tự lọc SĐT có dùng Zalo, gửi lời mời kết bạn cá nhân hóa, kéo thành viên về nhóm và nhắn tin CSKH theo nhịp điệu an toàn.",
+    summaryEn: "Multi-account Zalo automation suite with dedicated proxies: verifies active Zalo numbers, sends personalized friend requests, invites members, and paces outreach safely.",
+    outcomeVi: "Mỗi nick xử lý <strong>An Toàn Đều Đặn Hàng Ngày</strong> • Tích hợp <strong>Chống Khóa &amp; Giãn Nhịp Thông Minh</strong>",
+    outcomeEn: "<strong>Safe Daily Outreach</strong> • Smart Jitter Pacing &amp; Multi-Account Proxy Isolation",
+    flowSteps: ["Danh sách SĐT / Nhóm nguồn", "Lọc nick hoạt động & Gắn Proxy", "Kết bạn & Nhắn tin giãn nhịp", "Phân loại & Mời vào Nhóm VIP"],
+    deliverablesVi: [
+      "Hỗ trợ kết nối song song nhiều nick Zalo mà không làm đá văng phiên đăng nhập trên điện thoại/máy tính",
+      "Tự động đổi nội dung câu chào theo tên khách và dừng ngay khi phát hiện ngưỡng cảnh báo"
+    ],
+    tags: ["Zalo Auto", "Kết Bạn Hàng Loạt", "Kéo Thành Viên Nhóm", "Nhắn Tin Chăm Khách"]
+  },
+  {
+    id: "fb-auto-nurture-seeding",
+    cat: "social_crm",
+    icon: "📘",
+    badge: "Chuẩn Xưởng Nuôi Nick",
+    badgeType: "hot",
+    turnaround: "2–5 ngày",
+    titleVi: "FB Auto Master: Nuôi Dàn Nick Tự Nhiên, Đăng Reels & Seeding Đẩy Top 1.000+ Nhóm",
+    titleEn: "Facebook Auto Master: 14-Day Account Warming, Reels & Smart Group Seeding",
+    painVi: "Mua hoặc lập dàn nick Facebook chạy bán hàng nhưng vừa đăng bài/đi bình luận là dính checkpoint khóa nick hàng loạt hoặc bị bóp hiển thị xuống đáy.",
+    summaryVi: "Hệ thống tự động hóa Facebook kết hợp trình duyệt sạch & thị giác máy tính: nuôi nick 14 ngày lướt tin/xem video như người thật, đăng bài/Reels tự động biến hóa nội dung và seeding tung hứng đẩy Top.",
+    summaryEn: "Human-mimicking Facebook automation suite: 14-day progressive warming, spin-varied post/Reels publishing, cross-account comment boosting, and moderation avoidance.",
+    outcomeVi: "Tỷ lệ sống <strong>Cao Gấp 5× Tool Thường</strong> • Tự phát hiện <strong>Checkpoint &amp; Nhóm Gắt Để Né</strong>",
+    outcomeEn: "<strong>5× Higher Survival</strong> • Early Penalty Detection &amp; Auto-Blacklist Strict Groups",
+    flowSteps: ["Nạp dàn nick + Proxy riêng", "Chạy quy trình làm ấm 14 ngày", "Đăng bài/Reels biến hóa không trùng", "Tung hứng bình luận & Quét khách"],
+    deliverablesVi: [
+      "Tự động lách từ khóa nhạy cảm, làm mới mã ảnh và xác thực kết quả bài đăng thật từ máy chủ",
+      "Báo cáo rõ nick nào khỏe, nhóm nào dễ duyệt công khai để tập trung khai thác"
+    ],
+    tags: ["FB Auto", "Nuôi Nick Facebook", "Seeding Hội Nhóm", "Đăng Reels Tự Động"]
+  },
+  {
     id: "crm-database-reactivation",
     cat: "social_crm",
     icon: "💎",
@@ -559,6 +642,26 @@ window.DMT_CURATED_SOLUTIONS = [
       "Tự động nối file dung lượng lớn khi rớt mạng mà không phải tải lại từ đầu"
     ],
     tags: ["Tải Nguyên Kênh Video", "Tải Tài Nguyên Quốc Tế", "Không Watermark", "Đa Luồng Siêu Tốc"]
+  },
+  {
+    id: "tiktok-threads-auto-matrix",
+    cat: "antidetect_mobile",
+    icon: "📱",
+    badge: "Trend Đa Kênh 2026",
+    badgeType: "hot",
+    turnaround: "2–4 ngày",
+    titleVi: "Auto Phủ Sóng TikTok, Threads & YouTube Shorts Đa Tài Khoản (Kéo Traffic Về Zalo)",
+    titleEn: "Multi-Account TikTok, Threads & Shorts Auto-Publisher & Traffic Funnel",
+    painVi: "Muốn phủ thương hiệu đồng thời trên TikTok, Threads và YouTube Shorts bằng 10–50 kênh vệ tinh nhưng nhân sự ngồi đăng tay, trả lời bình luận và gắn link dẫn khách về Zalo quá mất sức.",
+    summaryVi: "Tự động lên lịch đăng video ngắn đa nền tảng theo khung giờ vàng, nuôi độ tin cậy kênh tự nhiên và tự động trả lời bình luận điều hướng khách hàng quan tâm sang Zalo hoặc giỏ hàng.",
+    summaryEn: "Cross-platform short-video scheduler and multi-account engagement engine driving automated comment replies toward your sales funnel or Zalo group.",
+    outcomeVi: "Phủ sóng <strong>3 Nền Tảng Đồng Thời</strong> • Tự động <strong>Điều Hướng Khách Về Zalo / Giỏ Hàng</strong>",
+    outcomeEn: "<strong>3-Platform Reach</strong> • Automated Bio/Comment Funnel Traffic Routing",
+    flowSteps: ["Kho video ngắn đã chuẩn bị", "Chia lịch đăng giờ vàng đa kênh", "Tương tác nuôi kênh tự nhiên", "Ghim bình luận kéo khách về Zalo"],
+    deliverablesVi: [
+      "Quản lý tập trung lịch sử đăng bài, lượt xem và các kênh vệ tinh đang lên xu hướng trên một màn hình"
+    ],
+    tags: ["TikTok Auto", "Threads Auto", "Kéo Traffic Về Zalo", "Dàn Kênh Vệ Tinh"]
   },
 
   // ================= 5. GIA CÔNG TOOL API 50× & PHẦN MỀM RIÊNG (4) =================
@@ -730,6 +833,26 @@ window.DMT_CURATED_SOLUTIONS = [
     ],
     tags: ["Chấm Điểm Telesale", "Quản Lý Chất Lượng Sale", "Lọc CV Tuyển Dụng AI", "Tăng Tỷ Lệ Chốt"]
   },
+  {
+    id: "ai-outbound-telesale-caller",
+    cat: "enterprise_ops",
+    icon: "📞",
+    badge: "Hot Trend 2026",
+    badgeType: "hot",
+    turnaround: "4–7 ngày",
+    titleVi: "Tổng Đài AI Telesale Tự Gọi Điện Xác Nhận Đơn COD, Nhắc Lịch & Sàng Lọc Khách",
+    titleEn: "Autonomous AI Outbound Voice Caller for Order Confirmations & Appointment Booking",
+    painVi: "Đơn COD nhiều khách đặt cho vui rồi bom hàng; lịch hẹn Spa/Nha khoa khách hay quên giờ; gọi điện sàng lọc 1.000 SĐT cũ tốn cả đội Telesale trực nghe máy bận rộn.",
+    summaryVi: "Trợ lý giọng nói AI Tiếng Việt tự nhiên tự động gọi ra theo danh sách SĐT: trò chuyện 2 chiều linh hoạt, biết lắng nghe ngắt lời, xác nhận địa chỉ giao hàng hoặc chốt lịch hẹn đổ thẳng về CRM.",
+    summaryEn: "Natural Vietnamese conversational AI voice agent placing outbound confirmation, reminder, and lead-qualification calls with real-time interruption handling.",
+    outcomeVi: "Gọi đồng thời <strong>Hàng Chục Cuộc Song Song</strong> • Giảm <strong>70% Tỷ Lệ Bom Hàng / Quên Lịch</strong>",
+    outcomeEn: "<strong>High-Concurrency</strong> Outbound Calls • Cuts No-Shows &amp; COD Returns by <strong>70%</strong>",
+    flowSteps: ["Danh sách SĐT đơn mới / lịch hẹn", "AI gọi thoại giọng Việt tự nhiên", "Lắng nghe & Xử lý câu hỏi của khách", "Cập nhật Trạng thái Xác nhận về CRM"],
+    deliverablesVi: [
+      "Tích hợp tổng đài SIP/VoIP chuẩn doanh nghiệp, lưu đầy đủ file ghi âm và bản tóm tắt từng cuộc gọi"
+    ],
+    tags: ["Telesale AI Tự Gọi", "Chống Bom Hàng COD", "Nhắc Lịch Hẹn Tự Động", "Voice AI 2026"]
+  },
 
   // ================= 7. WEB SAAS, VIETQR BILLING & TỔNG ĐÀI AI (4) =================
   {
@@ -838,6 +961,26 @@ window.DMT_CURATED_SOLUTIONS = [
       "Vận hành an toàn với cơ chế sao lưu tự động và cảnh báo tức thì khi phát hiện bất thường"
     ],
     tags: ["Đội Quân AI Agent", "Tình Báo Thị Trường", "Trợ Lý Cho Giám Đốc", "Tự Động Hóa 24/7"]
+  },
+  {
+    id: "ai-personal-assistant-desktop",
+    cat: "growth_agent",
+    icon: "🖥️",
+    badge: "Xu Hướng Agent 2026",
+    badgeType: "hot",
+    turnaround: "3–6 ngày",
+    titleVi: "Trợ Lý AI Tự Chủ Điều Khiển Máy Tính & Xử Lý Việc Văn Phòng Thay Nhân Sự",
+    titleEn: "Autonomous Computer-Use AI Assistant for Office & Operations Workflows",
+    painVi: "Hàng ngày bạn mất 2–3 tiếng lặp lại các việc vặt trên máy tính: tải báo cáo từ web, copy số liệu sang Excel, soạn email, đăng bài, kiểm tra tin nhắn từ nhiều ứng dụng rời rạc.",
+    summaryVi: "Trợ lý AI thế hệ mới nhận lệnh qua Telegram/Zalo hoặc giọng nói: tự động thao tác trên máy tính, kết nối dữ liệu giữa trình duyệt – Excel – phần mềm nội bộ và báo cáo kết quả hoàn thành cho bạn.",
+    summaryEn: "Next-gen autonomous computer-use AI agent controlled via Telegram/Zalo that operates browsers, spreadsheets, and internal tools to complete daily admin tasks.",
+    outcomeVi: "Ra lệnh từ xa qua <strong>Telegram / Zalo</strong> • Tự hoàn thành <strong>80% Tác Vụ Văn Phòng Lặp Lại</strong>",
+    outcomeEn: "Command Remotely via <strong>Telegram / Zalo</strong> • Automates <strong>80% Repetitive Admin</strong>",
+    flowSteps: ["Bạn nhắn yêu cầu trên Telegram/Zalo", "AI lập kế hoạch & Tự mở app/web", "Xử lý file Excel, Email & Nhập liệu", "Gửi báo cáo hoàn thành kèm bằng chứng"],
+    deliverablesVi: [
+      "Cài đặt vùng làm việc an toàn có phân quyền rõ các thao tác AI được phép làm và thao tác cần bạn bấm duyệt"
+    ],
+    tags: ["AI Điều Khiển Máy Tính", "Trợ Lý Cá Nhân 2026", "Tự Động Hóa Hành Chính", "Giao Việc Qua Telegram"]
   },
   {
     id: "seo-autoblog-content-engine",

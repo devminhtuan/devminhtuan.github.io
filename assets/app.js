@@ -295,26 +295,29 @@
 
   function renderCategoryCounts() {
     const all = getAllSolutions();
+    const hotList = window.DMT_HOT_TREND_IDS || [];
     const countOf = (c) => all.filter((x) => x.cat === c).length;
     const labelsVi = {
       all: `Tất cả (${all.length})`,
-      ai_media: `Phim, MV & AI Twin (${countOf("ai_media")})`,
+      hot_trend: `🔥 Hot Trend 2026 (${hotList.length})`,
+      ai_media: `Deepfake, Phim & MV (${countOf("ai_media")})`,
       live_affiliate: `Livestream & TMĐT (${countOf("live_affiliate")})`,
-      social_crm: `Chốt Đơn & Zalo CRM (${countOf("social_crm")})`,
-      antidetect_mobile: `Antidetect & Box Phone (${countOf("antidetect_mobile")})`,
+      social_crm: `Zalo Auto & FB Auto (${countOf("social_crm")})`,
+      antidetect_mobile: `Antidetect & Mobile Space (${countOf("antidetect_mobile")})`,
       custom_re: `Gia Công Tool 50× (${countOf("custom_re")})`,
-      enterprise_ops: `AI Kế Toán & Nội Bộ (${countOf("enterprise_ops")})`,
+      enterprise_ops: `AI Telesale & Kế Toán (${countOf("enterprise_ops")})`,
       saas_web: `Web SaaS & VietQR (${countOf("saas_web")})`,
-      growth_agent: `Đội Quân AI & SEO (${countOf("growth_agent")})`
+      growth_agent: `AI Agent & SEO (${countOf("growth_agent")})`
     };
     const labelsEn = {
       all: `All (${all.length})`,
-      ai_media: `AI Film, MV & Twin (${countOf("ai_media")})`,
+      hot_trend: `🔥 Hot Trends 2026 (${hotList.length})`,
+      ai_media: `Deepfake, Film & MV (${countOf("ai_media")})`,
       live_affiliate: `Live & E-Com (${countOf("live_affiliate")})`,
-      social_crm: `AI Sales & CRM (${countOf("social_crm")})`,
-      antidetect_mobile: `Antidetect & Farm (${countOf("antidetect_mobile")})`,
+      social_crm: `Zalo Auto & FB Auto (${countOf("social_crm")})`,
+      antidetect_mobile: `Antidetect & Mobile Space (${countOf("antidetect_mobile")})`,
       custom_re: `Custom 50× Tools (${countOf("custom_re")})`,
-      enterprise_ops: `Enterprise AI Ops (${countOf("enterprise_ops")})`,
+      enterprise_ops: `AI Caller & Ops (${countOf("enterprise_ops")})`,
       saas_web: `SaaS & VietQR (${countOf("saas_web")})`,
       growth_agent: `AI Agents & SEO (${countOf("growth_agent")})`
     };
@@ -333,9 +336,12 @@
     const all = getAllSolutions();
     const q = searchQuery.trim().toLowerCase();
     const flagshipIds = window.DMT_FLAGSHIP_IDS || [];
+    const hotIds = window.DMT_HOT_TREND_IDS || [];
 
     let filtered = all.filter((t) => {
-      const okCat = activeCat === "all" || t.cat === activeCat;
+      const okCat =
+        activeCat === "all" ||
+        (activeCat === "hot_trend" ? hotIds.includes(t.id) : t.cat === activeCat);
       if (!okCat) return false;
       if (!q) return true;
       return [t.titleVi, t.titleEn, t.painVi || "", t.summaryVi, (t.tags || []).join(" ")].join(" ").toLowerCase().includes(q);
@@ -353,7 +359,7 @@
         expandBar.innerHTML = `<button class="btn btn-glass btn-lg" onclick="window.toggleExpandCatalog(true)">${currentLang === "vi" ? `Xem Toàn Bộ ${filtered.length} Giải Pháp &amp; Công Cụ ↓` : `Show All ${filtered.length} Solutions ↓`}</button>`;
       } else if (activeCat === "all" && !q && showAllSolutions) {
         expandBar.style.display = "flex";
-        expandBar.innerHTML = `<button class="btn btn-glass btn-sm" onclick="window.toggleExpandCatalog(false)">${currentLang === "vi" ? "Thu gọn về 6 Hệ thống Chủ lực ↑" : "Collapse to Top 6 Flagship ↑"}</button>`;
+        expandBar.innerHTML = `<button class="btn btn-glass btn-sm" onclick="window.toggleExpandCatalog(false)">${currentLang === "vi" ? "Thu gọn về 9 Hệ thống Chủ lực ↑" : "Collapse to Top 9 Flagship ↑"}</button>`;
       } else {
         expandBar.style.display = "none";
       }
