@@ -4,14 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dev Minh Tuấn (devminhtuan.com) — Hệ Sinh Thái AI Nội Bộ, Tự Động Hóa Đa Kênh &amp; Phần Mềm Đặt Riêng</title>
-  <meta name="description" content="Dev Minh Tuấn thiết kế và bàn giao trọn gói 36+ Giải pháp AI Video Khóa Mặt, Phân thân số CEO, MC Livestream 24/7, Chốt đơn Zalo/Fanpage, Antidetect, Gia công Tool 50x và Web SaaS VietQR." />
+  <meta name="description" content="Dev Minh Tuấn thiết kế và bàn giao trọn gói 38+ Giải pháp AI Video Khóa Mặt, Phân thân số CEO, MC Livestream 24/7, Chốt đơn Zalo/Fanpage, Antidetect, Gia công Tool 50x và Web SaaS VietQR." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
-  <!-- Hiệu ứng Cực quang Đa tầng (Aurora Ambient Canvas) -->
+  <div id="scrollProgress" class="scroll-progress"></div>
+
   <div class="aurora-canvas">
     <div class="aurora-orb orb-1"></div>
     <div class="aurora-orb orb-2"></div>
@@ -19,23 +20,23 @@
   </div>
   <div class="bg-grid"></div>
 
-  <!-- Thanh Quản Trị Nội Bộ (Ẩn 100% khi khách vào qua devminhtuan.com) -->
+  <!-- Thanh Quản Trị Nội Bộ (Ẩn 100% khi khách vào từ Internet) -->
   <div id="localAdminBar" class="local-admin-bar">
     <div class="container local-admin-inner">
       <div>
-        <strong style="color:#34d399;">🛡️ CHẾ ĐỘ CHÍNH CHỦ (CHỈ HIỆN TRÊN MÁY BẠN):</strong>
-        <span style="color:var(--text-secondary);">Đã ẩn 100% với khách từ <code>devminhtuan.com</code> • Đồng bộ gần nhất: <strong id="syncTimestamp">--</strong></span>
+        <strong style="color:#34d399;">CHẾ ĐỘ CHÍNH CHỦ (LOCALHOST):</strong>
+        <span style="color:var(--text-secondary);">Đã ẩn 100% với khách truy cập từ ngoài • Đồng bộ: <strong id="syncTimestamp">--</strong></span>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <button class="btn btn-glass btn-sm" onclick="window.triggerSkillSyncNow()">🔄 Đồng Bộ Skills Mới</button>
-        <button class="btn btn-primary btn-sm" onclick="window.pushToGithubNow()">🚀 Đẩy Cập Nhật Lên GitHub Pages</button>
-        <button class="btn btn-glass btn-sm" onclick="window.openOrdersInbox()">📬 Đơn Khách Đặt</button>
-        <button class="btn btn-emerald btn-sm" onclick="window.openOwnerSettings()">⚙️ Sửa SĐT / Bot Telegram</button>
+        <button class="btn btn-glass btn-sm" onclick="window.triggerSkillSyncNow()">Đồng Bộ Skills Mới</button>
+        <button class="btn btn-primary btn-sm" onclick="window.pushToGithubNow()">Đẩy Lên GitHub Pages</button>
+        <button class="btn btn-glass btn-sm" onclick="window.openOrdersInbox()">Đơn Khách Đặt</button>
+        <button class="btn btn-emerald btn-sm" onclick="window.openOwnerSettings()">Sửa SĐT / Nhóm Zalo</button>
       </div>
     </div>
   </div>
 
-  <!-- Thanh Điều Hướng Kính Mờ -->
+  <!-- Sticky Glass Navigation -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
@@ -47,23 +48,29 @@
       </a>
 
       <nav class="nav-links">
-        <a href="#blueprints">Giải Pháp Theo Ngành</a>
-        <a href="#showreel">Video Thật</a>
-        <a href="#solutions">37+ Giải Pháp</a>
-        <a href="#pricing">Bảng Giá &amp; Nhóm Zalo</a>
-        <a href="#order">Đặt Làm Ngay</a>
+        <a href="#blueprints" data-i18n="navBlueprints">Theo Ngành</a>
+        <a href="#lab" data-i18n="navLab">Dùng Thử AI</a>
+        <a href="#showreel" data-i18n="navShowreel">Video Thật</a>
+        <a href="#solutions" data-i18n="navSolutions">38+ Giải Pháp</a>
+        <a href="#pricing" data-i18n="navPricing">Bảng Giá</a>
+        <a href="#order" data-i18n="navOrder">Đặt Làm</a>
       </nav>
 
       <div class="nav-actions">
-        <button id="langBtn" class="btn btn-glass btn-sm">🇬🇧 EN</button>
-        <button class="btn btn-glass btn-sm" onclick="window.print()">🖨️ Xuất Hồ Sơ PDF</button>
-        <a href="#order" class="btn btn-primary btn-sm">🛒 Đặt Hàng Ngay</a>
+        <button type="button" class="cmd-k-trigger" onclick="window.openCmdPalette()">
+          <svg class="svg-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span data-i18n="btnSearchCmd">Tìm nhanh...</span>
+          <span class="kbd-key">Ctrl K</span>
+        </button>
+        <button id="langBtn" class="btn btn-glass btn-sm">EN</button>
+        <button class="btn btn-glass btn-sm" onclick="window.print()" data-i18n="btnPdf">Lưu PDF</button>
+        <a href="#order" class="btn btn-primary btn-sm" data-i18n="btnOrderTop">Đặt Làm Ngay</a>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero Section + Interactive SVG Radar Wheel -->
+    <!-- Hero Section + 8-Axis SVG Radar -->
     <section class="hero">
       <div class="container">
         <div class="hero-grid">
@@ -73,111 +80,162 @@
               <span data-cfg="availability">Đang nhận Dự Án Custom • Lắp đặt Trạm AI • Bàn giao Phần mềm có sẵn</span>
             </div>
 
-            <h1 class="hero-title">
-              Biến Công Việc Tốn Người Thành <span class="text-gradient">Cỗ Máy AI &amp; Phần Mềm Tự Động Chạy 24/7</span> Cho Doanh Nghiệp Của Bạn
+            <h1 class="hero-title" data-i18n-html="heroTitleHtml">
+              Biến Công Việc Tốn Người Thành <span class="text-gradient">Cỗ Máy AI &amp; Phần Mềm Tự Động 24/7</span>
             </h1>
 
-            <p class="hero-subtitle">
-              Làm việc trực tiếp 1-1 với Kỹ sư <strong>Minh Tuấn</strong> — chuyên thiết kế &amp; bàn giao tận tay <strong>36+ Hệ thống thực chiến</strong>: từ <strong>Phim Ngắn &amp; Phân Thân Số AI 0đ Cloud</strong>, <strong>MC Livestream 24/7</strong>, <strong>AI Chốt Đơn Đa Kênh</strong>, <strong>Dàn Box Phone / Antidetect</strong> đến <strong>Gia công Tool chạy ngầm nhanh gấp 50 lần</strong>.
+            <p class="hero-subtitle" data-i18n-html="heroSubHtml">
+              Làm việc trực tiếp 1-1 với Kỹ sư <strong>Minh Tuấn</strong> — thiết kế &amp; bàn giao tận tay <strong>38+ Hệ thống thực chiến</strong>: Phim ngắn &amp; Phân thân CEO 0đ Cloud, MC Livestream 24/7, AI Chốt đơn đa kênh, Antidetect / Box Phone và Gia công Tool API tốc độ 50×.
             </p>
 
             <div class="hero-cta">
-              <a href="#blueprints" class="btn btn-primary btn-lg">🎯 Chọn Đúng Ngành Của Bạn</a>
-              <a href="#solutions" class="btn btn-glass btn-lg">🧰 Xem Đầy Đủ 36+ Giải Pháp</a>
-              <a href="#showreel" class="btn btn-emerald btn-lg">▶️ Xem Video Chạy Thật</a>
+              <a href="#blueprints" class="btn btn-primary btn-lg" data-i18n="ctaIndustry">Chọn Đúng Ngành Của Bạn</a>
+              <a href="#solutions" class="btn btn-glass btn-lg" data-i18n="ctaSolutions">Khám Phá 38+ Giải Pháp</a>
+              <a href="#lab" class="btn btn-emerald btn-lg" data-i18n="ctaLab">Chạy Thử AI Sandbox</a>
             </div>
 
             <div class="hero-badges">
-              <span class="tech-chip">👔 Phân Thân Số CEO (AI Twin)</span>
-              <span class="tech-chip">🎬 Phim Ngắn &amp; MV AI Khóa Mặt</span>
-              <span class="tech-chip">📡 MC Livestream &amp; Affiliate 24/7</span>
-              <span class="tech-chip">💬 AI Trực Chat Hiểu Ảnh &amp; Thoại</span>
-              <span class="tech-chip">🧾 AI Đọc Hóa Đơn Kế Toán</span>
-              <span class="tech-chip">⚙️ Gia Công Tool API 50×</span>
+              <span class="tech-chip">AI Video &amp; Phân Thân CEO</span>
+              <span class="tech-chip">MC Livestream 24/7</span>
+              <span class="tech-chip">AI Chốt Đơn Hiểu Ảnh</span>
+              <span class="tech-chip">Antidetect &amp; Box Phone</span>
+              <span class="tech-chip">Gia Công Tool API 50×</span>
+              <span class="tech-chip">Web SaaS VietQR 5s</span>
             </div>
           </div>
 
-          <!-- Interactive 8-Axis SVG Skill Constellation Radar -->
           <div class="radar-card spotlight-card">
-            <div style="font-size:11.5px;font-family:var(--font-mono);color:var(--accent-cyan);font-weight:800;letter-spacing:0.08em;">
-              ✦ BẢN ĐỒ NĂNG LỰC 8 TRỤ CỘT (BẤM VÀO ĐIỂM ĐỂ LỌC)
+            <div style="font-size:11px;font-family:var(--font-mono);color:var(--accent-cyan);font-weight:800;letter-spacing:0.08em;">
+              CAPABILITY MATRIX • CLICK ANY NODE TO FILTER
             </div>
             <div id="skillRadarSvgWrap" class="radar-svg-wrap"></div>
             <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">
-              Tất cả giải pháp đều được đóng gói giao diện Tiếng Việt 1-chạm dễ sử dụng &amp; bảo mật dữ liệu 100%.
+              Đóng gói giao diện Tiếng Việt 1-chạm dễ sử dụng &amp; bảo mật dữ liệu nội bộ 100%.
             </div>
           </div>
         </div>
 
-        <!-- 3 Custom 3D Isometric Illustrated Pillar Cards -->
+        <!-- Immediate Trust & Risk-Reversal Bar -->
+        <div class="trust-bar">
+          <div class="trust-item">
+            <div class="trust-ic"><svg class="svg-ic" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+            <div><strong data-i18n="trust1Title">100% Chạy Nội Bộ Bảo Mật</strong><span data-i18n="trust1Sub">Không gửi tệp khách &amp; dữ liệu mật ra ngoài</span></div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-ic"><svg class="svg-ic" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <div><strong data-i18n="trust2Title">Nghiệm Thu Chạy Thật</strong><span data-i18n="trust2Sub">Xem Demo thực tế đúng cam kết mới tất toán</span></div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-ic"><svg class="svg-ic" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <div><strong data-i18n="trust3Title">Giao Diện Tiếng Việt 1-Chạm</strong><span data-i18n="trust3Sub">Nhân sự không rành IT dùng thạo sau 15 phút</span></div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-ic"><svg class="svg-ic" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <div><strong data-i18n="trust4Title">Làm Việc Trực Tiếp Kỹ Sư</strong><span data-i18n="trust4Sub">Không qua sale trung gian, bảo hành sát sao</span></div>
+          </div>
+        </div>
+
+        <!-- 3 Custom 3D Isometric Pillar Bento Cards -->
         <div class="pillars-bento">
           <div class="pillar-art-card" onclick="window.jumpToCategory('ai_media')">
             <div class="pillar-img-box">
               <img src="assets/pillar_ai_studio.jpg" alt="AI Video, Music Video & 24/7 Livestream Studio" />
-              <span class="pillar-overlay-badge">TRỤ CỘT 01 • 0Đ CLOUD API</span>
+              <span class="pillar-overlay-badge">01 • 0Đ CLOUD AI STUDIO</span>
             </div>
             <div class="pillar-body">
               <h3>Xưởng Phim AI, Phân Thân CEO &amp; Livestream 24/7</h3>
-              <p>Sản xuất Phim ngắn khóa mặt 100%, MV ca nhạc hát nhép chuẩn từng chữ, Mặc thử đồ thời trang, Dịch video đa ngôn ngữ và MC bán hàng xuyên đêm.</p>
+              <p>Phim ngắn khóa mặt 100%, MV hát nhép chuẩn từng chữ, Mặc thử đồ thời trang, Dịch đổi khẩu hình và MC bán hàng xuyên đêm.</p>
             </div>
           </div>
 
           <div class="pillar-art-card" onclick="window.jumpToCategory('antidetect_mobile')">
             <div class="pillar-img-box">
               <img src="assets/pillar_automation_core.jpg" alt="Antidetect, Box Phone & Fast API Automation" />
-              <span class="pillar-overlay-badge">TRỤ CỘT 02 • TỐC ĐỘ GẤP 50×</span>
+              <span class="pillar-overlay-badge">02 • TỐC ĐỘ GẤP 50×</span>
             </div>
             <div class="pillar-body">
               <h3>Antidetect, Dàn Box Phone &amp; Gia Công Tool Riêng</h3>
-              <p>Nuôi hàng trăm tài khoản độc lập không liên đới, điều khiển dàn điện thoại thật không cần Root và chuyển quy trình nặng nề thành phần mềm chạy ngầm siêu tốc.</p>
+              <p>Nuôi hàng trăm tài khoản độc lập, điều khiển dàn điện thoại thật không cần Root và chuyển thao tác tay thành phần mềm chạy ngầm siêu nhẹ.</p>
             </div>
           </div>
 
           <div class="pillar-art-card" onclick="window.jumpToCategory('saas_web')">
             <div class="pillar-img-box">
               <img src="assets/pillar_enterprise_saas.jpg" alt="Enterprise AI, Zalo CRM & VietQR SaaS" />
-              <span class="pillar-overlay-badge">TRỤ CỘT 03 • TỰ ĐỘNG HÓA A–Z</span>
+              <span class="pillar-overlay-badge">03 • TỰ ĐỘNG HÓA A–Z</span>
             </div>
             <div class="pillar-body">
               <h3>Chốt Đơn Đa Kênh, AI Doanh Nghiệp &amp; Web SaaS</h3>
-              <p>Nhân viên AI trực Page/Zalo hiểu ảnh gửi, đánh thức khách cũ 0đ Ads, đọc hóa đơn kế toán, kho tri thức nội bộ và cổng thu tiền VietQR tự động 5 giây.</p>
+              <p>AI trực Page/Zalo hiểu ảnh gửi, đánh thức khách cũ 0đ Ads, đọc hóa đơn kế toán, kho tri thức nội bộ và cổng thu tiền VietQR 5 giây.</p>
             </div>
-          </div>
-        </div>
-
-        <!-- 4 KPI Strip -->
-        <div class="kpi-strip">
-          <div class="kpi-card">
-            <div id="kpiSolutionCount" class="kpi-num">36+</div>
-            <div class="kpi-title">Giải Pháp Sẵn Sàng Đặt Hàng</div>
-            <div class="kpi-desc">Bao phủ trọn vẹn từ Marketing, Bán hàng, MMO đến Vận hành nội bộ</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-num">6 Ngành</div>
-            <div class="kpi-title">Phác Đồ Thiết Kế Chuyên Biệt</div>
-            <div class="kpi-desc">Spa/Y tế • Thời trang/TMĐT • BĐS • MMO • Nhập hàng • Doanh nghiệp SME</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-num">50×</div>
-            <div class="kpi-title">Tối Ưu Tốc Độ &amp; Nhân Sự</div>
-            <div class="kpi-desc">Thay thế thao tác tay lặp lại và giả lập treo máy bằng phần mềm siêu nhẹ</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-num">100%</div>
-            <div class="kpi-title">Bảo Mật &amp; Chủ Động Dữ Liệu</div>
-            <div class="kpi-desc">Làm việc trực tiếp kỹ sư trưởng, không lộ kịch bản hay tệp khách ra ngoài</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- NEW: Interactive 6-Industry Solution Blueprint -->
-    <section id="blueprints" class="section" style="padding-top:14px;">
+    <!-- NEW: Interactive Lab (Live AI Sandbox + Before/After Drag Slider) -->
+    <section id="lab" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">BẢN ĐỒ ỨNG DỤNG THỰC TẾ THEO TỪNG LĨNH VỰC KINH DOANH</span>
-          <h2 class="section-title">Khách Hàng Cùng Ngành Với Bạn Đang Đặt Gì Nhiều Nhất?</h2>
-          <p class="section-desc">Bấm chọn đúng lĩnh vực bạn đang kinh doanh bên dưới để xem ngay <strong>Sơ đồ 4 bước khép kín từ Kéo khách ➔ Chốt đơn ➔ Tự động vận hành</strong>.</p>
+          <span class="section-eyebrow" data-i18n="labEyebrow">TRẢI NGHIỆM TRỰC TIẾP • CHẠM TẬN TAY TRƯỚC KHI ĐẶT HÀNG</span>
+          <h2 class="section-title" data-i18n-html="labTitle">Phòng Thí Nghiệm Tương Tác: Chạy Thử AI &amp; Soi Khẩu Hình 4×</h2>
+          <p class="section-desc" data-i18n="labDesc">Bấm chọn kịch bản thực tế bên trái để xem tốc độ AI xử lý, và kéo thanh trượt bên phải để kiểm chứng độ sắc nét răng miệng khi nhân vật nói Tiếng Việt.</p>
+        </div>
+
+        <div class="lab-grid">
+          <!-- Left: Live AI Workflow Sandbox -->
+          <div class="sandbox-card spotlight-card">
+            <div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;">
+                <h3 style="font-size:17.5px;font-weight:800;">Mô Phỏng Tốc Độ Xử Lý Thực Tế</h3>
+                <span style="font-family:var(--font-mono);font-size:11px;color:#34d399;">● REALTIME TRACE</span>
+              </div>
+              <div id="sandboxTabs" class="sandbox-tabs"></div>
+            </div>
+
+            <div class="sandbox-terminal">
+              <div class="sandbox-term-bar">
+                <span id="sandboxTermTitle">sandbox://live_bargein</span>
+                <span>LATENCY VERIFIED</span>
+              </div>
+              <div id="sandboxTermBody" class="sandbox-term-body"></div>
+            </div>
+
+            <div style="margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+              <span style="font-size:12.5px;color:var(--text-muted);">Muốn tích hợp luồng tương tự vào dữ liệu thật của bạn?</span>
+              <a href="#order" class="btn btn-primary btn-sm">Đặt Chạy Thử Trên Dữ Liệu Thật →</a>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Before / After Drag Slider -->
+          <div class="compare-card spotlight-card">
+            <div style="margin-bottom:12px;">
+              <h3 style="font-size:17.5px;font-weight:800;">Kéo Để Soi Chi Tiết Khẩu Hình 3× (Trước ↔ Sau)</h3>
+              <p style="font-size:12.5px;color:var(--text-muted);">So sánh công nghệ cũ bị vỡ răng mờ bệt (Trái) với động cơ khóa mặt 4× giữ nguyên răng miệng Tiếng Việt tự nhiên (Phải).</p>
+            </div>
+
+            <div id="baSlider" class="ba-container">
+              <img class="ba-img" src="assets/proof_face_v1.jpg" alt="Công nghệ cũ 128px" />
+              <div id="baAfterWrap" class="ba-after-wrap">
+                <img class="ba-img" src="assets/proof_face_v2.jpg" alt="Công nghệ mới 256px siêu nét" />
+              </div>
+              <div id="baDivider" class="ba-divider"></div>
+              <div id="baHandle" class="ba-handle">⇄</div>
+              <span class="ba-label left">CÔNG NGHỆ CŨ (VỠ RĂNG)</span>
+              <span class="ba-label right">MỚI 4× (SIÊU NÉT)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6-Industry Solution Blueprint -->
+    <section id="blueprints" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="bpEyebrow">PHÁC ĐỒ ỨNG DỤNG THEO 6 LĨNH VỰC KINH DOANH</span>
+          <h2 class="section-title" data-i18n="bpTitle">Khách Hàng Cùng Ngành Với Bạn Đang Đặt Gì Nhiều Nhất?</h2>
+          <p class="section-desc" data-i18n="bpDesc">Chọn đúng ngành hàng bạn đang kinh doanh để xem lộ trình 4 bước khép kín từ Kéo khách ➔ Chốt đơn ➔ Tự động vận hành.</p>
         </div>
 
         <div class="industry-box">
@@ -191,9 +249,9 @@
     <section id="showreel" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">SẢN PHẨM THẬT • KIỂM CHỨNG TRỰC TIẾP CHẤT LƯỢNG ĐẦU RA</span>
-          <h2 class="section-title">Xem Trực Tiếp 3 Dòng Video &amp; Nhân Vật AI Thực Chiến</h2>
-          <p class="section-desc">Bấm phát ngay trên trình duyệt để cảm nhận độ chân thật của làn da, gương mặt đồng nhất qua nhiều góc máy và phản xạ bán hàng tự nhiên.</p>
+          <span class="section-eyebrow" data-i18n="srEyebrow">SẢN PHẨM THẬT • KIỂM CHỨNG TRỰC TIẾP CHẤT LƯỢNG ĐẦU RA</span>
+          <h2 class="section-title" data-i18n-html="srTitle">3 Dòng Video &amp; Nhân Vật AI Thực Chiến</h2>
+          <p class="section-desc" data-i18n="srDesc">Bấm phát trực tiếp trên trình duyệt để kiểm chứng độ tự nhiên của da người, gương mặt đồng nhất và phản xạ chốt đơn.</p>
         </div>
 
         <div class="reels-3grid">
@@ -202,11 +260,11 @@
               <video controls preload="metadata" poster="assets/proof_cinema_lighting.png">
                 <source src="assets/reel_short_drama.mp4" type="video/mp4" />
               </video>
-              <span class="reel-tag">🎬 Phim Ngắn AI Khóa Mặt</span>
+              <span class="reel-tag">PHIM NGẮN AI KHÓA MẶT</span>
             </div>
             <div class="reel-caption">
               <h4>1. Phim Ngắn Thương Hiệu (2–10 Phút FHD)</h4>
-              <p>Giữ chuẩn 100% gương mặt dàn diễn viên xuyên suốt 60 cảnh, lồng tiếng diễn xuất cảm xúc thật và tự động hòa âm điện ảnh.</p>
+              <p>Giữ chuẩn 100% gương mặt dàn diễn viên xuyên suốt 60 cảnh, lồng tiếng diễn xuất cảm xúc thật và hòa âm điện ảnh.</p>
             </div>
           </div>
 
@@ -215,11 +273,11 @@
               <video controls preload="metadata">
                 <source src="assets/reel_mv_karaoke.mp4" type="video/mp4" />
               </video>
-              <span class="reel-tag">🎤 MV Ca Nhạc Hát Nhép Karaoke</span>
+              <span class="reel-tag">MV CA NHẠC KARAOKE</span>
             </div>
             <div class="reel-caption">
               <h4>2. MV Ca Sĩ AI Vừa Lái Xe Vừa Hát</h4>
-              <p>Khớp chính xác từng âm tiết theo bất kỳ bài nhạc MP3 nào, da người chân thật không bóng nhựa, tự chạy chữ Karaoke chuyên nghiệp.</p>
+              <p>Khớp chính xác từng âm tiết theo bất kỳ bài nhạc MP3 nào, da người chân thật không bóng nhựa, chạy chữ Karaoke.</p>
             </div>
           </div>
 
@@ -228,124 +286,149 @@
               <video controls preload="metadata">
                 <source src="assets/reel_live_commerce.mp4" type="video/mp4" />
               </video>
-              <span class="reel-tag">📡 MC AI Livestream 24/7</span>
+              <span class="reel-tag">MC AI LIVESTREAM 24/7</span>
             </div>
             <div class="reel-caption">
               <h4>3. Nhân Vật Số Livestream Chốt Đơn 24/7</h4>
-              <p>Tự động đọc bình luận khách hàng và ngắt kịch bản trong tích tắc để báo giá, tư vấn chọn size trực tiếp suốt ca đêm.</p>
+              <p>Đọc bình luận khách hàng và ngắt kịch bản trong tích tắc để báo giá, tư vấn chọn size trực tiếp suốt ca đêm.</p>
             </div>
           </div>
         </div>
 
         <div class="proof-strip">
-          <div class="proof-item" onclick="window.openLightbox('assets/proof_facelock_hd.jpg', 'Đối chiếu chất lượng khóa khuôn mặt độ phân giải cao: giữ trọn chi tiết da thật, mắt kính và răng miệng tự nhiên')">
+          <div class="proof-item" onclick="window.openLightbox('assets/proof_facelock_hd.jpg', 'Đối chiếu chất lượng khóa khuôn mặt độ phân giải cao: giữ trọn chi tiết da thật và răng miệng tự nhiên')">
             <div class="proof-thumb"><img src="assets/proof_facelock_hd.jpg" alt="So sánh độ nét khóa mặt" loading="lazy" /></div>
-            <div class="proof-meta"><strong>Đối Chiếu Khóa Mặt Siêu Nét</strong><span>Nét gấp 4 lần công nghệ cũ</span></div>
+            <div class="proof-meta"><strong>Đối Chiếu Khóa Mặt 4×</strong><span>Chi tiết da &amp; răng miệng sắc nét</span></div>
           </div>
           <div class="proof-item" onclick="window.openLightbox('assets/proof_cast_roster.jpg', 'Bảng thiết lập dàn diễn viên đồng bộ cho doanh nghiệp (hỗ trợ cả hình ảnh Trước & Sau sử dụng dịch vụ)')">
             <div class="proof-thumb"><img src="assets/proof_cast_roster.jpg" alt="Dàn diễn viên đồng bộ" loading="lazy" /></div>
-            <div class="proof-meta"><strong>Hồ Sơ Dàn Diễn Viên Đồng Bộ</strong><span>Hỗ trợ Trước &amp; Sau thẩm mỹ</span></div>
+            <div class="proof-meta"><strong>Dàn Diễn Viên Đồng Bộ</strong><span>Hỗ trợ Trước &amp; Sau thẩm mỹ</span></div>
           </div>
-          <div class="proof-item" onclick="window.openLightbox('assets/proof_storyboard_60.jpg', 'Toàn cảnh 60 phân cảnh liên hoàn trong một tập phim ngắn 5 phút — đồng bộ ánh sáng và trang phục')">
+          <div class="proof-item" onclick="window.openLightbox('assets/proof_storyboard_60.jpg', 'Toàn cảnh 60 phân cảnh liên hoàn trong một tập phim ngắn 5 phút')">
             <div class="proof-thumb"><img src="assets/proof_storyboard_60.jpg" alt="60 phân cảnh phim AI" loading="lazy" /></div>
-            <div class="proof-meta"><strong>60 Phân Cảnh Phim Liên Hoàn</strong><span>Giữ vững góc máy &amp; trang phục</span></div>
+            <div class="proof-meta"><strong>60 Phân Cảnh Liên Hoàn</strong><span>Đồng bộ góc máy &amp; trang phục</span></div>
           </div>
-          <div class="proof-item" onclick="window.openLightbox('assets/proof_biometric_angles.jpg', 'Từ ảnh chân dung ban đầu tự động khởi tạo đa góc mặt tiêu chuẩn để quay mọi góc máy')">
+          <div class="proof-item" onclick="window.openLightbox('assets/proof_biometric_angles.jpg', 'Tự động khởi tạo đa góc mặt tiêu chuẩn từ ảnh chân dung gốc')">
             <div class="proof-thumb"><img src="assets/proof_biometric_angles.jpg" alt="Đa góc mặt nhân vật" loading="lazy" /></div>
-            <div class="proof-meta"><strong>Khởi Tạo Nhân Vật Đa Góc</strong><span>Xoay góc nghiêng không biến dạng</span></div>
+            <div class="proof-meta"><strong>Khởi Tạo Đa Góc Chuẩn</strong><span>Xoay nghiêng không biến dạng</span></div>
           </div>
           <div class="proof-item" onclick="window.openLightbox('assets/proof_cinema_lighting.png', 'Ánh sáng điện ảnh chiều sâu cao phục vụ TVC quảng cáo bất động sản, nghỉ dưỡng, thẩm mỹ')">
             <div class="proof-thumb"><img src="assets/proof_cinema_lighting.png" alt="Ánh sáng điện ảnh" loading="lazy" /></div>
-            <div class="proof-meta"><strong>Chất Lượng Hình Ảnh Điện Ảnh</strong><span>Chuẩn TVC Quảng cáo cao cấp</span></div>
+            <div class="proof-meta"><strong>Ánh Sáng Điện Ảnh TVC</strong><span>Phục vụ BĐS, Spa &amp; Nhãn hàng</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 36+ Commercial Solutions Catalog -->
+    <!-- Flagship-First Solutions Catalog -->
     <section id="solutions" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">KHO 36+ GIẢI PHÁP &amp; PHẦN MỀM THỰC CHIẾN</span>
-          <h2 class="section-title">Danh Mục Đầy Đủ Các Hạng Mục Nhận Triển Khai</h2>
-          <p class="section-desc">Mỗi thẻ bên dưới tóm tắt sẵn <strong>Luồng hoạt động 4 bước</strong> và <strong>Thời gian bàn giao</strong>. Bấm <strong>Xem Luồng</strong> để đọc chi tiết nỗi đau giải quyết &amp; hạng mục bàn giao.</p>
+          <span class="section-eyebrow" data-i18n="solEyebrow">HỆ SINH THÁI 38+ CÔNG CỤ &amp; PHẦN MỀM ĐẶT RIÊNG</span>
+          <h2 class="section-title" data-i18n-html="solTitle">Hệ Thống Chủ Lực (Flagship) &amp; Danh Mục Đầy Đủ</h2>
+          <p class="section-desc" data-i18n="solDesc">Mặc định hiển thị 6 Hệ thống được đặt nhiều nhất để bạn dễ chọn. Bấm Mở rộng hoặc chọn Danh mục bên dưới để xem toàn bộ 38+ giải pháp.</p>
         </div>
 
         <div class="toolbar">
           <div class="toolbar-top">
-            <div style="font-size:13px;font-weight:700;color:var(--text-secondary);">📂 Lọc nhanh theo nhóm nhu cầu:</div>
+            <div style="font-size:13px;font-weight:700;color:var(--text-secondary);">Lọc theo nhóm giải pháp hoặc nhấn <span class="kbd-key">Ctrl K</span></div>
             <div class="search-box">
-              <span class="search-icon">🔎</span>
-              <input type="text" id="toolSearch" placeholder="Gõ nhu cầu cần tìm (VD: Kế toán, Affiliate, CEO, Zalo, Shopee, Dịch video...)" />
+              <span class="search-icon"><svg class="svg-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+              <input type="text" id="toolSearch" placeholder="Tìm nhanh (VD: Kế toán, Affiliate, CEO, Zalo, Shopee...)" />
             </div>
           </div>
           <div class="filter-tabs">
-            <button class="filter-btn active" data-cat="all">✨ Tất cả (36)</button>
-            <button class="filter-btn" data-cat="ai_media">🎬 Phim, MV &amp; AI Twin</button>
-            <button class="filter-btn" data-cat="live_affiliate">📡 Livestream &amp; TMĐT</button>
-            <button class="filter-btn" data-cat="social_crm">💬 Chốt Đơn &amp; Zalo CRM</button>
-            <button class="filter-btn" data-cat="antidetect_mobile">🛡️ Antidetect &amp; Box Phone</button>
-            <button class="filter-btn" data-cat="custom_re">⚙️ Gia Công Tool 50×</button>
-            <button class="filter-btn" data-cat="enterprise_ops">🏢 AI Kế Toán &amp; Nội Bộ</button>
-            <button class="filter-btn" data-cat="saas_web">💳 Web SaaS &amp; VietQR</button>
-            <button class="filter-btn" data-cat="growth_agent">🤖 Đội Quân AI &amp; SEO</button>
+            <button class="filter-btn active" data-cat="all">Tất cả (38)</button>
+            <button class="filter-btn" data-cat="ai_media">Phim, MV &amp; AI Twin</button>
+            <button class="filter-btn" data-cat="live_affiliate">Livestream &amp; TMĐT</button>
+            <button class="filter-btn" data-cat="social_crm">Chốt Đơn &amp; Zalo CRM</button>
+            <button class="filter-btn" data-cat="antidetect_mobile">Antidetect &amp; Box Phone</button>
+            <button class="filter-btn" data-cat="custom_re">Gia Công Tool 50×</button>
+            <button class="filter-btn" data-cat="enterprise_ops">AI Kế Toán &amp; Nội Bộ</button>
+            <button class="filter-btn" data-cat="saas_web">Web SaaS &amp; VietQR</button>
+            <button class="filter-btn" data-cat="growth_agent">Đội Quân AI &amp; SEO</button>
           </div>
         </div>
 
         <div id="toolsGrid" class="tools-grid"></div>
+        <div id="catalogExpandBar" class="catalog-expand-bar"></div>
       </div>
     </section>
 
-    <!-- Capabilities & Transparent 4-Step Workflow -->
+    <!-- Verified Case Study Teardowns -->
+    <section id="cases" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="caseEyebrow">HIỆU QUẢ ĐÃ KIỂM CHỨNG • CASE STUDY ẨN DANH</span>
+          <h2 class="section-title" data-i18n="caseTitle">Con Số Tiết Kiệm Thực Tế Sau Khi Triển Khai</h2>
+          <p class="section-desc" data-i18n="caseDesc">Đối chiếu trước và sau khi doanh nghiệp &amp; đội nhóm chuyển đổi từ làm thủ công / thuê ngoài sang tự chủ hệ thống.</p>
+        </div>
+
+        <div id="casesGrid" class="cases-grid"></div>
+      </div>
+    </section>
+
+    <!-- Capabilities & 4-Step Delivery -->
     <section id="capabilities" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">HỒ SƠ NĂNG LỰC &amp; CAM KẾT ĐỒNG HÀNH</span>
-          <h2 class="section-title">Làm Chủ Công Nghệ Tận Gốc &amp; Quy Trình 4 Bước Rõ Ràng</h2>
-          <p class="section-desc">Trực tiếp thiết kế kiến trúc, viết mã nguồn và tối ưu hiệu năng — không qua trung gian bán lại, đảm bảo tốc độ hỗ trợ nhanh nhất khi bạn vận hành thực tế.</p>
+          <span class="section-eyebrow">NĂNG LỰC KỸ THUẬT LÕI &amp; QUY TRÌNH BÀN GIAO</span>
+          <h2 class="section-title">Làm Chủ Công Nghệ Tận Gốc &amp; Quy Trình 4 Bước Minh Bạch</h2>
+          <p class="section-desc">Trực tiếp thiết kế kiến trúc, viết mã nguồn và tối ưu hiệu năng — không qua trung gian bán lại.</p>
         </div>
 
         <div id="skillsGrid" class="skills-grid"></div>
 
         <div class="steps-grid">
           <div class="step-card">
-            <div class="step-num">BƯỚC 01 • TƯ VẤN &amp; DEMO</div>
-            <h3>Khảo Sát Bài Toán &amp; Xem Chạy Thử</h3>
-            <p>Phân tích thẳng vào khâu đang ngốn nhiều tiền/nhân sự nhất của bạn và trình diễn Demo thực tế các công cụ tương ứng.</p>
+            <div class="step-num">01 • TƯ VẤN &amp; DEMO</div>
+            <h3>Khảo Sát &amp; Chạy Thử Thật</h3>
+            <p>Phân tích khâu tốn nhiều nhân sự nhất của bạn và trình diễn Demo thực tế các giải pháp tương ứng.</p>
           </div>
           <div class="step-card">
-            <div class="step-num">BƯỚC 02 • CHỐT HẠNG MỤC</div>
-            <h3>Báo Giá Trọn Gói Minh Bạch</h3>
-            <p>Cam kết rõ các tính năng bàn giao, thời gian hoàn thành (24h – 7 ngày) và tuyệt đối không vẽ thêm chi phí ẩn dọc đường.</p>
+            <div class="step-num">02 • CHỐT HẠNG MỤC</div>
+            <h3>Báo Giá Trọn Gói Rõ Ràng</h3>
+            <p>Thống nhất danh sách tính năng đầu ra, thời gian bàn giao (24h – 7 ngày) và các mốc thanh toán an toàn.</p>
           </div>
           <div class="step-card">
-            <div class="step-num">BƯỚC 03 • CÀI ĐẶT &amp; KIỂM THỬ</div>
+            <div class="step-num">03 • CÀI ĐẶT &amp; NGHIỆM THU</div>
             <h3>Đóng Gói Dễ Dùng Trên Máy Khách</h3>
-            <p>Cài đặt hoàn chỉnh, tinh chỉnh chạy mượt mà trên cấu hình thực tế của bạn, nghiệm thu đúng kết quả cam kết mới bàn giao.</p>
+            <p>Tinh chỉnh chạy mượt trên máy của bạn, kiểm thử đủ công suất cam kết trước khi bàn giao.</p>
           </div>
           <div class="step-card">
-            <div class="step-num">BƯỚC 04 • ĐÀO TẠO &amp; BẢO HÀNH</div>
-            <h3>Hướng Dẫn 1-1 &amp; Nâng Cấp Lâu Dài</h3>
-            <p>Kèm video/tài liệu cầm tay chỉ việc cho nhân viên của bạn dùng ngay và đồng hành bảo hành kỹ thuật xuyên suốt quá trình khai thác.</p>
+            <div class="step-num">04 • ĐÀO TẠO &amp; BẢO HÀNH</div>
+            <h3>Hướng Dẫn 1-1 &amp; Đồng Hành</h3>
+            <p>Kèm tài liệu/video hướng dẫn nhân viên dùng ngay sau 15 phút và bảo hành kỹ thuật lâu dài.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ROI Calculator -->
+    <!-- FAQ Risk-Reversal Accordion -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="faqEyebrow">GIẢI ĐÁP MINH BẠCH TRƯỚC KHI HỢP TÁC</span>
+          <h2 class="section-title" data-i18n="faqTitle">6 Câu Hỏi Quan Trọng Khách Hàng Thường Hỏi</h2>
+        </div>
+        <div id="faqGrid" class="faq-grid"></div>
+      </div>
+    </section>
+
+    <!-- ROI Estimator -->
     <section id="roi" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">BẢNG TÍNH LỢI NHUẬN GIỮ LẠI CHO CHỦ DOANH NGHIỆP</span>
-          <h2 class="section-title">Ước Tính Số Tiền Bạn Tiết Kiệm Hàng Tháng Khi Tự Chủ Công Nghệ</h2>
-          <p class="section-desc">Kéo thanh trượt theo khối lượng Video &amp; Giờ Livestream hàng tháng của đơn vị bạn để thấy ngay chênh lệch chi phí thực tế.</p>
+          <span class="section-eyebrow" data-i18n="roiEyebrow">ƯỚC TÍNH LỢI NHUẬN GIỮ LẠI HÀNG THÁNG</span>
+          <h2 class="section-title" data-i18n="roiTitle">Bảng Tính Chi Phí Tự Chủ AI vs Thuê Ngoài</h2>
+          <p class="section-desc" data-i18n="roiDesc">Kéo thanh trượt theo sản lượng hàng tháng để ước lượng khoản tiền bạn tiết kiệm được.</p>
         </div>
 
         <div class="roi-wrapper">
           <div>
             <div class="slider-group">
               <div class="slider-label">
-                <span>🎬 Số lượng Phim ngắn / MV / Video Nhân hiệu mỗi tháng:</span>
+                <span>Số lượng Phim ngắn / MV / Video Nhân hiệu mỗi tháng:</span>
                 <span id="roiVideosVal" class="slider-val">30 video FHD / tháng</span>
               </div>
               <input type="range" id="roiVideos" min="5" max="150" step="5" value="30" />
@@ -353,14 +436,14 @@
 
             <div class="slider-group">
               <div class="slider-label">
-                <span>📡 Số giờ MC Livestream bán hàng phụ tải / ca đêm mỗi tháng:</span>
+                <span>Số giờ MC Livestream bán hàng phụ tải / ca đêm mỗi tháng:</span>
                 <span id="roiLiveHoursVal" class="slider-val">120 giờ Live / tháng</span>
               </div>
               <input type="range" id="roiLiveHours" min="0" max="450" step="15" value="120" />
             </div>
 
-            <p style="font-size:13px;color:var(--text-muted);background:rgba(255,255,255,0.03);padding:12px 14px;border-radius:10px;border:1px solid var(--border-subtle);">
-              💡 Chỉ sau <strong>3–4 tuần vận hành đầu tiên</strong>, phần chi phí thuê ngoài tiết kiệm được đã hoàn vốn toàn bộ khoản đầu tư hệ thống ban đầu.
+            <p style="font-size:13px;color:var(--text-muted);background:rgba(255,255,255,0.025);padding:12px 14px;border-radius:10px;border:1px solid var(--border-hairline);">
+              Chỉ sau <strong>3–4 tuần vận hành đầu tiên</strong>, phần chi phí thuê ngoài tiết kiệm được thường đã hoàn vốn toàn bộ chi phí đầu tư ban đầu.
             </p>
           </div>
 
@@ -374,7 +457,7 @@
               <strong id="roiLocalVal" style="color:#38bdf8;font-family:var(--font-mono);">702.000 đ</strong>
             </div>
             <div>
-              <div style="font-size:12.5px;color:var(--text-secondary);text-transform:uppercase;">Số tiền giữ lại trong két của bạn mỗi tháng:</div>
+              <div style="font-size:12px;color:var(--text-secondary);text-transform:uppercase;">Số tiền giữ lại mỗi tháng:</div>
               <div id="roiMonthlySave" class="roi-saving-big">59.898.000 đ / tháng</div>
               <div id="roiYearlySave" style="font-size:13px;color:#a7f3d0;margin-top:4px;"></div>
             </div>
@@ -383,127 +466,124 @@
       </div>
     </section>
 
-    <!-- NEW: 2-Step Lead Capture Pricing Gate & Zalo Group Magnet -->
+    <!-- Refined Transparent Pricing + Lead & Zalo Unlock -->
     <section id="pricing" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">BẢNG KHUNG GIÁ THAM KHẢO &amp; CỘNG ĐỒNG DEMO KÍN</span>
-          <h2 class="section-title">Chi Phí Đầu Tư Minh Bạch &amp; Vé Tham Gia Nhóm Zalo Thực Chiến</h2>
-          <p class="section-desc">Mở khóa ngay bảng khung giá ước tính cho 4 nhóm nhu cầu phổ biến kèm <strong>Tài liệu quy trình xây Trạm AI 0đ Cloud</strong> và <strong>Link vào Nhóm Zalo xem Demo trực tiếp</strong>.</p>
+          <span class="section-eyebrow" data-i18n="priceEyebrow">KHUNG ĐẦU TƯ MINH BẠCH &amp; CỘNG ĐỒNG DEMO KÍN</span>
+          <h2 class="section-title" data-i18n-html="priceTitle">4 Gói Triển Khai Linh Hoạt &amp; Vé Vào Nhóm Zalo Thực Chiến</h2>
+          <p class="section-desc" data-i18n-html="priceDesc">Xem trước hạng mục từng gói bên dưới. Nhập SĐT Zalo &amp; Email để mở khóa chi tiết khung giá + nhận link vào Nhóm Zalo xem Demo.</p>
         </div>
 
-        <div id="pricingGateWrap" class="pricing-gate-wrap locked">
-          <!-- Banner hiện ra sau khi khách đã để lại SĐT & Email -->
-          <div class="unlocked-banner">
+        <div class="pricing-4grid">
+          <div class="price-tier">
             <div>
-              <strong style="color:#34d399;font-size:15px;">🎉 Đã mở khóa Bảng Giá Tham Khảo!</strong>
-              <div style="font-size:13px;color:var(--text-secondary);">Đừng quên bấm vào Nhóm Zalo Cộng Đồng để xem video cập nhật công nghệ mới hàng tuần và nhận hỗ trợ nhanh từ Minh Tuấn.</div>
+              <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent-cyan);font-weight:800;">GÓI 01 • DÙNG NGAY</div>
+              <h3 style="font-size:16.5px;font-weight:800;margin-top:4px;">Phần Mềm Đóng Gói Sẵn</h3>
+              <div class="price-tag-num pricing-locked-num">1.5tr – 4.9tr</div>
+              <div style="font-size:11.5px;color:var(--text-muted);margin-bottom:12px;">Bàn giao nhanh trong 24 giờ</div>
+              <ul class="price-list">
+                <li>Antidetect, Nối chuỗi Video, Tải hàng loạt, Xào clip Affiliate</li>
+                <li>File chạy .EXE Tiếng Việt gọn nhẹ</li>
+                <li>Hướng dẫn 1-1 &amp; Bảo hành cập nhật</li>
+              </ul>
             </div>
-            <button class="btn btn-emerald" onclick="window.openZaloGroupPass()">👥 Mở Vé &amp; Mã QR Vào Nhóm Zalo →</button>
+            <a href="#order" class="btn btn-glass btn-sm">Chọn Gói Này →</a>
           </div>
 
-          <div class="pricing-4grid">
-            <div class="price-tier">
-              <div>
-                <div style="font-family:var(--font-mono);font-size:11.5px;color:var(--accent-cyan);font-weight:800;">GÓI 01 • DÙNG NGAY</div>
-                <h3 style="font-size:17px;font-weight:800;margin-top:4px;">Thuê / Mua Phần Mềm Đóng Gói Sẵn</h3>
-                <div class="price-tag-num">1.5tr – 4.9tr</div>
-                <div style="font-size:11.5px;color:var(--text-muted);margin-bottom:12px;">Tùy công cụ • Bàn giao ngay trong 24h</div>
-                <ul class="price-list">
-                  <li>Áp dụng cho Antidetect, Nối video dài, Tải video hàng loạt, Xào nấu clip Affiliate</li>
-                  <li>File chạy .EXE Tiếng Việt gọn nhẹ</li>
-                  <li>Hướng dẫn 1-1 &amp; Bảo hành cập nhật</li>
-                </ul>
-              </div>
-              <a href="#order" class="btn btn-glass btn-sm">Chọn Gói Này →</a>
+          <div class="price-tier featured">
+            <div>
+              <div style="font-family:var(--font-mono);font-size:11px;color:#fbbf24;font-weight:800;">GÓI 02 • PHỔ BIẾN NHẤT</div>
+              <h3 style="font-size:16.5px;font-weight:800;margin-top:4px;">Trạm AI In-House 0đ Cloud</h3>
+              <div class="price-tag-num pricing-locked-num">7.9tr – 19.9tr</div>
+              <div style="font-size:11.5px;color:var(--text-muted);margin-bottom:12px;">Cài 1 lần dùng mãi mãi không phí API</div>
+              <ul class="price-list">
+                <li>Xưởng Phim ngắn AI / MV Hát nhép / Phân thân CEO</li>
+                <li>Hoặc Trạm MC AI Livestream 24/7 chốt đơn</li>
+                <li>Đào tạo nhân sự dùng thạo sau 1 buổi</li>
+              </ul>
             </div>
+            <a href="#order" class="btn btn-primary btn-sm">Nhận Báo Giá Chi Tiết →</a>
+          </div>
 
-            <div class="price-tier featured">
-              <div>
-                <div style="font-family:var(--font-mono);font-size:11.5px;color:#fbbf24;font-weight:800;">GÓI 02 • ĐẶT NHIỀU NHẤT</div>
-                <h3 style="font-size:17px;font-weight:800;margin-top:4px;">Lắp Đặt Trạm AI In-House 0đ Cloud</h3>
-                <div class="price-tag-num">7.9tr – 19.9tr</div>
-                <div style="font-size:11.5px;color:var(--text-muted);margin-bottom:12px;">Cài một lần dùng mãi mãi không phí API</div>
-                <ul class="price-list">
-                  <li>Xưởng Phim ngắn AI Khóa mặt / MV Hát nhép / Phân thân CEO</li>
-                  <li>Hoặc Trạm MC AI Livestream 24/7 chốt đơn</li>
-                  <li>Đào tạo nhân sự dùng thạo sau 1 buổi</li>
-                </ul>
-              </div>
-              <a href="#order" class="btn btn-primary btn-sm">Nhận Báo Giá Chi Tiết →</a>
+          <div class="price-tier">
+            <div>
+              <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent-cyan);font-weight:800;">GÓI 03 • THIẾT KẾ RIÊNG</div>
+              <h3 style="font-size:16.5px;font-weight:800;margin-top:4px;">Gia Công Tool 50× &amp; AI Phòng Ban</h3>
+              <div class="price-tag-num pricing-locked-num">8.0tr – 25.0tr</div>
+              <div style="font-size:11.5px;color:var(--text-muted);margin-bottom:12px;">Hoàn thành trong 3 – 7 ngày</div>
+              <ul class="price-list">
+                <li>Chuyển thao tác App/Web sang Tool chạy ngầm siêu tốc</li>
+                <li>AI Trực Page/Zalo chốt đơn, Quét khách, OCR Kế toán</li>
+                <li>Cam kết bảo mật độc quyền 100%</li>
+              </ul>
             </div>
+            <a href="#order" class="btn btn-glass btn-sm">Gửi Bài Toán Cần Làm →</a>
+          </div>
 
-            <div class="price-tier">
-              <div>
-                <div style="font-family:var(--font-mono);font-size:11.5px;color:var(--accent-cyan);font-weight:800;">GÓI 03 • THIẾT KẾ RIÊNG</div>
-                <h3 style="font-size:17px;font-weight:800;margin-top:4px;">Gia Công Tool API 50× &amp; AI Phòng Ban</h3>
-                <div class="price-tag-num">8.0tr – 25.0tr</div>
-                <div style="font-size:11.5px;color:var(--text-muted);margin-bottom:12px;">Hoàn thành nhanh trong 3 – 7 ngày</div>
-                <ul class="price-list">
-                  <li>Chuyển thao tác App/Web sang Tool chạy ngầm siêu tốc</li>
-                  <li>AI Trực Page/Zalo chốt đơn, Quét khách nóng, OCR Kế toán</li>
-                  <li>Bảo mật độc quyền 100% quy trình khách</li>
-                </ul>
-              </div>
-              <a href="#order" class="btn btn-glass btn-sm">Gửi Bài Toán Cần Làm →</a>
+          <div class="price-tier">
+            <div>
+              <div style="font-family:var(--font-mono);font-size:11px;color:#c084fc;font-weight:800;">GÓI 04 • LÀM CHỦ HỆ THỐNG</div>
+              <h3 style="font-size:16.5px;font-weight:800;margin-top:4px;">Web SaaS VietQR &amp; Source Code</h3>
+              <div class="price-tag-num pricing-locked-num">18.0tr – 45.0tr+</div>
+              <div style="font-size:11.5px;color:var(--text-muted);margin-bottom:12px;">Sở hữu 100% thương hiệu &amp; mã nguồn</div>
+              <ul class="price-list">
+                <li>Web cho thuê Tool + Nạp tiền VietQR nổ 5 giây</li>
+                <li>Dàn Box Phone quy mô lớn / Kho tri thức nội bộ</li>
+                <li>Đồng hành nâng cấp dài hạn</li>
+              </ul>
             </div>
+            <a href="#order" class="btn btn-glass btn-sm">Trao Đổi Trực Tiếp →</a>
+          </div>
+        </div>
 
-            <div class="price-tier">
-              <div>
-                <div style="font-family:var(--font-mono);font-size:11.5px;color:#c084fc;font-weight:800;">GÓI 04 • LÀM CHỦ HỆ THỐNG</div>
-                <h3 style="font-size:17px;font-weight:800;margin-top:4px;">Web SaaS VietQR &amp; Full Source Code</h3>
-                <div class="price-tag-num">18.0tr – 45.0tr+</div>
-                <div style="font-size:11.5px;color:var(--text-muted);margin-bottom:12px;">Sở hữu 100% thương hiệu &amp; mã nguồn</div>
-                <ul class="price-list">
-                  <li>Web cho thuê phần mềm + Nạp tiền VietQR tự động 5 giây</li>
-                  <li>Dàn Box Phone quy mô lớn / Kho tri thức nội bộ doanh nghiệp</li>
-                  <li>Đồng hành kỹ thuật &amp; mở rộng dài hạn</li>
-                </ul>
+        <!-- Clean Unlock Bar (Non-intrusive, high-value) -->
+        <div id="unlockBarCard" class="unlock-bar-card">
+          <div id="unlockLockedContent" style="display:contents;">
+            <div>
+              <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent-cyan);font-weight:800;margin-bottom:6px;">MỞ KHÓA BẢNG GIÁ &amp; NHÓM ZALO DEMO KÍN</div>
+              <h3 style="font-size:21px;font-weight:800;margin-bottom:8px;">Xem Ngay Khung Giá Chi Tiết &amp; Vào Nhóm Zalo Thực Chiến</h3>
+              <p style="font-size:13.5px;color:var(--text-secondary);">Điền <strong>SĐT Zalo (10 số) + Email</strong> thật để mở sáng con số từng gói ngay trên màn hình và nhận vé vào nhóm Zalo xem các bản Demo mới nhất hàng tuần.</p>
+            </div>
+            <div class="form-grid">
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+                <div class="form-group">
+                  <label>Tên của bạn</label>
+                  <input type="text" id="gateName" class="form-control" placeholder="VD: Anh Nam / Chị Lan" />
+                </div>
+                <div class="form-group">
+                  <label>Số Điện Thoại Zalo (10 số) *</label>
+                  <input type="tel" id="gatePhone" class="form-control" placeholder="0912345678" />
+                </div>
               </div>
-              <a href="#order" class="btn btn-glass btn-sm">Trao Đổi Trực Tiếp →</a>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+                <div class="form-group">
+                  <label>Email nhận bảng giá &amp; tài liệu *</label>
+                  <input type="email" id="gateEmail" class="form-control" placeholder="emailcuaban@gmail.com" />
+                </div>
+                <div class="form-group">
+                  <label>Mảng bạn quan tâm nhất</label>
+                  <select id="gateInterest" class="form-control">
+                    <option value="Xưởng Video AI / Phim ngắn / MV">Video AI / Phim ngắn / MV</option>
+                    <option value="MC AI Livestream 24/7 & Affiliate">MC Livestream 24/7 &amp; TMĐT</option>
+                    <option value="AI Chốt Đơn Page/Zalo & Săn Khách">AI Chốt Đơn &amp; Zalo CRM</option>
+                    <option value="Antidetect / Box Phone / Tool 50x">Antidetect / Box Phone / Tool 50×</option>
+                    <option value="Web SaaS VietQR / AI Doanh Nghiệp">Web SaaS / AI Kế toán &amp; Nội bộ</option>
+                  </select>
+                </div>
+              </div>
+              <button id="btnUnlockGate" type="button" class="btn btn-primary btn-lg" style="width:100%;" onclick="window.submitLeadGate('Pricing_Gate')">
+                Mở Khóa Khung Giá &amp; Nhận Link Nhóm Zalo →
+              </button>
             </div>
           </div>
 
-          <!-- Cổng Khóa Thu SĐT Zalo + Email -->
-          <div class="gate-overlay">
-            <div class="gate-card">
-              <div style="font-size:28px;margin-bottom:6px;">🎁🔓</div>
-              <h3 style="font-size:20px;font-weight:800;margin-bottom:6px;">Mở Khóa Bảng Giá &amp; Vé Vào Nhóm Zalo Demo</h3>
-              <p style="font-size:13px;color:var(--text-secondary);margin-bottom:16px;">
-                Nhập <strong>SĐT Zalo + Email</strong> thật để xem ngay khung giá từng gói trên màn hình, nhận tài liệu quy trình AI và vào <strong>Nhóm Zalo Kín</strong> xem Demo sản phẩm thực tế!
-              </p>
-              <div class="form-grid" style="text-align:left;">
-                <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-                  <div class="form-group">
-                    <label>Tên của bạn</label>
-                    <input type="text" id="gateName" class="form-control" placeholder="VD: Anh Nam / Chị Lan" />
-                  </div>
-                  <div class="form-group">
-                    <label>Số Điện Thoại Zalo (10 số) *</label>
-                    <input type="tel" id="gatePhone" class="form-control" placeholder="VD: 0912345678" />
-                  </div>
-                </div>
-                <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-                  <div class="form-group">
-                    <label>Email nhận tài liệu &amp; bảng giá *</label>
-                    <input type="email" id="gateEmail" class="form-control" placeholder="emailcuaban@gmail.com" />
-                  </div>
-                  <div class="form-group">
-                    <label>Mảng bạn quan tâm nhất</label>
-                    <select id="gateInterest" class="form-control">
-                      <option value="Xưởng Video AI / Phim ngắn / MV">🎬 Video AI / Phim ngắn / MV</option>
-                      <option value="MC AI Livestream 24/7 & Affiliate">📡 MC Livestream 24/7 &amp; TMĐT</option>
-                      <option value="AI Chốt Đơn Page/Zalo & Săn Khách">💬 AI Chốt Đơn &amp; Zalo CRM</option>
-                      <option value="Antidetect / Box Phone / Tool 50x">⚙️ Antidetect / Box Phone / Tool 50×</option>
-                      <option value="Web SaaS VietQR / AI Doanh Nghiệp">💳 Web SaaS / AI Kế toán &amp; Nội bộ</option>
-                    </select>
-                  </div>
-                </div>
-                <button id="btnUnlockGate" type="button" class="btn btn-primary btn-lg" style="width:100%;margin-top:4px;" onclick="window.submitLeadGate('Pricing_Gate')">
-                  🔓 Mở Khóa Ngay &amp; Nhận Link Nhóm Zalo →
-                </button>
-              </div>
+          <div id="unlockUnlockedContent" style="display:none;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;width:100%;">
+            <div>
+              <strong style="color:#34d399;font-size:16px;">Đã mở khóa đầy đủ Khung Giá Tham Khảo!</strong>
+              <div style="font-size:13.2px;color:var(--text-secondary);">Mời bạn bấm vào Nhóm Zalo Cộng Đồng để xem các bản Demo thực tế mới cập nhật và trao đổi trực tiếp với Minh Tuấn.</div>
             </div>
+            <button class="btn btn-emerald btn-lg" onclick="window.openZaloGroupPass()">Mở Vé &amp; Mã QR Nhóm Zalo →</button>
           </div>
         </div>
       </div>
@@ -513,68 +593,67 @@
     <section id="order" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">ĐẶT HÀNG &amp; TRAO ĐỔI TRỰC TIẾP 1-1</span>
-          <h2 class="section-title">Gửi Yêu Cầu Để Nhận Demo &amp; Báo Giá Từ Dev Minh Tuấn</h2>
-          <p class="section-desc">Điền thông tin bên dưới để gửi thẳng vào hộp thư dự án của <strong>devminhtuan.com</strong>, hoặc sao chép Zalo/Telegram để nhắn tin trực tiếp.</p>
+          <span class="section-eyebrow" data-i18n="ordEyebrow">ĐẶT HÀNG &amp; TRAO ĐỔI TRỰC TIẾP 1-1</span>
+          <h2 class="section-title" data-i18n="ordTitle">Gửi Yêu Cầu Để Nhận Demo &amp; Báo Giá Từ Dev Minh Tuấn</h2>
+          <p class="section-desc" data-i18n="ordDesc">Điền nhanh thông tin để gửi thẳng tới Dev Minh Tuấn hoặc sao chép Zalo/Telegram kết nối ngay.</p>
         </div>
 
         <div class="contact-box">
           <div>
-            <h3 style="font-size:20px;font-weight:800;margin-bottom:8px;">Kênh Liên Hệ Chính Thức</h3>
-            <p style="font-size:14px;color:var(--text-secondary);">Tư vấn giải pháp sát thực tế, báo đúng tính khả thi kỹ thuật và cam kết bảo mật tuyệt đối thông tin khách hàng.</p>
+            <h3 style="font-size:19px;font-weight:800;margin-bottom:8px;">Kênh Kết Nối Chính Thức</h3>
+            <p style="font-size:13.8px;color:var(--text-secondary);">Đánh giá tính khả thi kỹ thuật trong 15 phút đầu trao đổi và bảo mật 100% ý tưởng khách hàng.</p>
 
             <div class="contact-channels">
               <div class="channel-card" onclick="window.copyChannel(document.getElementById('txtZalo').textContent, 'Zalo / Hotline')">
                 <div>
-                  <div style="font-size:12px;color:var(--text-muted);">💬 Zalo / Điện Thoại Chính Chủ</div>
-                  <strong id="txtZalo" data-cfg="phoneZalo" style="font-family:var(--font-mono);font-size:15px;">Liên hệ Zalo Chính Chủ</strong>
+                  <div style="font-size:11.5px;color:var(--text-muted);">Zalo / Điện Thoại Chính Chủ</div>
+                  <strong id="txtZalo" data-cfg="phoneZalo" style="font-family:var(--font-mono);font-size:14.5px;">Kết nối nhanh qua Zalo / Để lại SĐT nhận tư vấn 1-1</strong>
                 </div>
-                <span class="btn btn-glass btn-sm">📋 Sao chép</span>
+                <span class="btn btn-glass btn-sm">Sao chép</span>
               </div>
 
               <div class="channel-card" onclick="window.copyChannel(document.getElementById('txtTele').textContent, 'Telegram')">
                 <div>
-                  <div style="font-size:12px;color:var(--text-muted);">✈️ Telegram (Làm việc Nhanh / Quốc tế)</div>
-                  <strong id="txtTele" data-cfg="telegram" style="font-family:var(--font-mono);font-size:15px;">@devminhtuan</strong>
+                  <div style="font-size:11.5px;color:var(--text-muted);">Telegram (Hỗ trợ Nhanh / Quốc tế)</div>
+                  <strong id="txtTele" data-cfg="telegram" style="font-family:var(--font-mono);font-size:14.5px;">@devminhtuan</strong>
                 </div>
-                <span class="btn btn-glass btn-sm">📋 Sao chép</span>
+                <span class="btn btn-glass btn-sm">Sao chép</span>
               </div>
 
               <div class="channel-card" onclick="window.copyChannel(document.getElementById('txtEmail').textContent, 'Email')">
                 <div>
-                  <div style="font-size:12px;color:var(--text-muted);">✉️ Email Doanh Nghiệp</div>
-                  <strong id="txtEmail" data-cfg="email" style="font-family:var(--font-mono);font-size:15px;">contact@devminhtuan.com</strong>
+                  <div style="font-size:11.5px;color:var(--text-muted);">Email Doanh Nghiệp</div>
+                  <strong id="txtEmail" data-cfg="email" style="font-family:var(--font-mono);font-size:14.5px;">contact@devminhtuan.com</strong>
                 </div>
-                <span class="btn btn-glass btn-sm">📋 Sao chép</span>
+                <span class="btn btn-glass btn-sm">Sao chép</span>
               </div>
 
               <div class="channel-card" style="cursor:default;">
                 <div>
-                  <div style="font-size:12px;color:var(--text-muted);">📍 Phạm Vi Triển Khai</div>
-                  <strong data-cfg="location" style="font-size:14px;">Việt Nam (Làm việc Online Toàn Quốc &amp; Quốc Tế)</strong>
+                  <div style="font-size:11.5px;color:var(--text-muted);">Phạm Vi Triển Khai</div>
+                  <strong data-cfg="location" style="font-size:13.8px;">Việt Nam (Làm việc Online Toàn Quốc &amp; Quốc Tế)</strong>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Direct Order Submission Form -->
           <div>
-            <h3 style="font-size:18.5px;font-weight:800;margin-bottom:14px;">🛒 Phiếu Đặt Làm Phần Mềm / Nhận Tư Vấn</h3>
+            <h3 style="font-size:18px;font-weight:800;margin-bottom:13px;">Phiếu Đặt Làm Phần Mềm / Nhận Tư Vấn</h3>
             <div class="form-grid">
               <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
                 <div class="form-group">
                   <label>Tên của bạn / Đơn vị</label>
-                  <input type="text" id="ordName" class="form-control" placeholder="VD: Anh Hoàng - Phòng khám / Shop..." />
+                  <input type="text" id="ordName" class="form-control" placeholder="VD: Anh Hoàng - Phòng khám / Shop" />
                 </div>
                 <div class="form-group">
                   <label>Số Điện Thoại Zalo (10 số) *</label>
-                  <input type="tel" id="ordContact" class="form-control" placeholder="VD: 0912345678" />
+                  <input type="tel" id="ordContact" class="form-control" placeholder="0912345678" />
                 </div>
               </div>
 
               <div class="form-group">
                 <label>Email nhận báo giá &amp; tài liệu kỹ thuật *</label>
-                <input type="email" id="ordEmail" class="form-control" placeholder="VD: tenban@gmail.com" />
+                <input type="email" id="ordEmail" class="form-control" placeholder="tenban@gmail.com" />
               </div>
 
               <div class="form-group">
@@ -594,11 +673,11 @@
 
               <div class="form-group">
                 <label>Mô tả ngắn gọn nhu cầu thực tế của bạn</label>
-                <textarea id="ordNote" class="form-control" placeholder="VD: Mình đang kinh doanh thời trang/thẩm mỹ, cần hệ thống nhân bản video Affiliate + AI trực Page chốt đơn ban đêm..."></textarea>
+                <textarea id="ordNote" class="form-control" placeholder="VD: Mình cần hệ thống nhân bản video Affiliate + AI trực Page chốt đơn ban đêm..."></textarea>
               </div>
 
               <button id="btnSubmitOrder" type="button" class="btn btn-primary btn-lg" style="width:100%;" onclick="window.submitDirectOrder()">
-                🚀 Gửi Yêu Cầu Đặt Hàng Trực Tiếp Cho Minh Tuấn
+                Gửi Yêu Cầu Đặt Hàng Trực Tiếp →
               </button>
             </div>
           </div>
@@ -609,12 +688,12 @@
 
   <footer>
     <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;">
-      <div>© 2026 <strong data-cfg="fullName" style="color:var(--text-primary);">DEV MINH TUẤN</strong> (<span data-cfg="domain">devminhtuan.com</span>). Bảo lưu mọi quyền.</div>
-      <div style="font-family:var(--font-mono);font-size:12px;">AI Video &amp; Avatar • Omnichannel Sales AI • Antidetect &amp; Fast Tools • Enterprise SaaS</div>
+      <div>© 2026 <strong data-cfg="fullName" style="color:var(--text-primary);">DEV MINH TUẤN</strong> (<span data-cfg="domain">devminhtuan.com</span>). All rights reserved.</div>
+      <div style="font-family:var(--font-mono);font-size:11.5px;">AI Video &amp; Avatar • Omnichannel Sales • Antidetect &amp; Fast Tools • Enterprise SaaS</div>
     </div>
   </footer>
 
-  <!-- Modal 1: Solution Detail + Animated Flow -->
+  <!-- Modal 1: Solution Detail -->
   <div id="solutionModal" class="modal-backdrop">
     <div class="modal-panel">
       <button class="modal-close" onclick="window.closeModal('solutionModal')">✕</button>
@@ -622,147 +701,113 @@
     </div>
   </div>
 
-  <!-- Modal 2: Image Lightbox -->
+  <!-- Modal 2: Ctrl + K Command Palette -->
+  <div id="cmdModal" class="modal-backdrop">
+    <div class="modal-panel cmd-panel">
+      <div class="cmd-input-row">
+        <svg class="svg-ic" viewBox="0 0 24 24" style="color:var(--accent-cyan);"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmdInput" placeholder="Gõ tên công cụ, ngành hàng hoặc vấn đề bạn cần giải quyết..." />
+        <span class="kbd-key">ESC</span>
+      </div>
+      <div id="cmdResults" class="cmd-results"></div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Image Lightbox -->
   <div id="lightboxModal" class="modal-backdrop">
     <div style="max-width:95vw;text-align:center;">
       <div style="display:flex;justify-content:flex-end;margin-bottom:8px;">
-        <button class="btn btn-glass btn-sm" onclick="window.closeModal('lightboxModal')">✕ Đóng ảnh (ESC)</button>
+        <button class="btn btn-glass btn-sm" onclick="window.closeModal('lightboxModal')">Đóng ảnh (ESC)</button>
       </div>
       <img id="lightboxImg" class="lightbox-img" src="" alt="Preview" />
       <p id="lightboxCap" style="margin-top:10px;color:#e2e8f0;font-size:13.5px;max-width:820px;margin-inline:auto;"></p>
     </div>
   </div>
 
-  <!-- Modal 3: Localhost-Only Owner Settings -->
+  <!-- Modal 4: Localhost-Only Owner Settings -->
   <div id="ownerModal" class="modal-backdrop">
     <div class="modal-panel" style="max-width:580px;">
       <button class="modal-close" onclick="window.closeModal('ownerModal')">✕</button>
-      <h2 style="font-size:20px;font-weight:800;margin-bottom:6px;">⚙️ Cấu Hình Chủ Web (Chỉ Mở Tại Máy Trạm)</h2>
-      <p style="font-size:12.5px;color:var(--text-muted);margin-bottom:16px;">Thông tin liên hệ sẽ hiển thị công khai trên <code>devminhtuan.com</code>. Riêng Bot Token Telegram được giấu kín tuyệt đối trong <code>private_data/</code> để báo tin khi có khách đặt hàng.</p>
+      <h2 style="font-size:20px;font-weight:800;margin-bottom:6px;">Cấu Hình Chủ Web (Chỉ Mở Tại Máy Trạm)</h2>
+      <p style="font-size:12.5px;color:var(--text-muted);margin-bottom:16px;">Thông tin liên hệ sẽ hiển thị công khai. Bot Token Telegram được lưu riêng tại máy chủ nội bộ.</p>
       <div class="form-grid">
-        <div class="form-group">
-          <label>Tên thương hiệu hiển thị</label>
-          <input type="text" id="admFullName" class="form-control" />
+        <div class="form-group"><label>Tên thương hiệu hiển thị</label><input type="text" id="admFullName" class="form-control" /></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+          <div class="form-group"><label>Số điện thoại / Zalo</label><input type="text" id="admPhone" class="form-control" /></div>
+          <div class="form-group"><label>Telegram (@username)</label><input type="text" id="admTele" class="form-control" /></div>
+        </div>
+        <div class="form-group"><label>Email liên hệ hiển thị</label><input type="text" id="admEmail" class="form-control" /></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+          <div class="form-group"><label>Link Nhóm Zalo Kéo Khách</label><input type="text" id="admZaloGroupUrl" class="form-control" placeholder="https://zalo.me/g/xxxxxx" /></div>
+          <div class="form-group"><label>Tên Nhóm Zalo hiển thị</label><input type="text" id="admZaloGroupName" class="form-control" /></div>
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
-          <div class="form-group">
-            <label>Số điện thoại / Zalo</label>
-            <input type="text" id="admPhone" class="form-control" />
-          </div>
-          <div class="form-group">
-            <label>Telegram (@username)</label>
-            <input type="text" id="admTele" class="form-control" />
-          </div>
-        </div>
-        <div class="form-group">
-          <label>Email liên hệ hiển thị</label>
-          <input type="text" id="admEmail" class="form-control" />
+          <div class="form-group"><label>Webhook Nhận Lead 24/7 (Apps Script)</label><input type="text" id="admLeadWebhook" class="form-control" /></div>
+          <div class="form-group"><label>Web3Forms Key (Nhận qua Gmail)</label><input type="text" id="admWeb3FormsKey" class="form-control" /></div>
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
-          <div class="form-group">
-            <label>Link Nhóm Zalo Kéo Khách (https://zalo.me/g/...)</label>
-            <input type="text" id="admZaloGroupUrl" class="form-control" placeholder="https://zalo.me/g/xxxxxx" />
-          </div>
-          <div class="form-group">
-            <label>Tên Nhóm Zalo hiển thị</label>
-            <input type="text" id="admZaloGroupName" class="form-control" placeholder="Cộng Đồng AI & Automation..." />
-          </div>
-        </div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
-          <div class="form-group">
-            <label>Link Webhook Nhận Lead 24/7 (Google Sheet + Telegram)</label>
-            <input type="text" id="admLeadWebhook" class="form-control" placeholder="https://script.google.com/macros/s/.../exec" />
-          </div>
-          <div class="form-group">
-            <label>Mã Web3Forms Key (Nhận SĐT/Email về Gmail)</label>
-            <input type="text" id="admWeb3FormsKey" class="form-control" placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" />
-          </div>
-        </div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
-          <div class="form-group">
-            <label>Telegram Bot Token (Chỉ dùng cho Server Local)</label>
-            <input type="password" id="admBotToken" class="form-control" placeholder="123456:ABC-DEF..." />
-          </div>
-          <div class="form-group">
-            <label>Telegram Chat ID (Server Local)</label>
-            <input type="text" id="admChatId" class="form-control" placeholder="VD: 591234567" />
-          </div>
+          <div class="form-group"><label>Telegram Bot Token (Server Local)</label><input type="password" id="admBotToken" class="form-control" /></div>
+          <div class="form-group"><label>Telegram Chat ID (Server Local)</label><input type="text" id="admChatId" class="form-control" /></div>
         </div>
         <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:8px;">
           <button class="btn btn-glass" onclick="window.closeModal('ownerModal')">Đóng</button>
-          <button class="btn btn-primary" onclick="window.saveOwnerSettings()">💾 Lưu Cấu Hình</button>
+          <button class="btn btn-primary" onclick="window.saveOwnerSettings()">Lưu Cấu Hình</button>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Modal 4: Localhost-Only Customer Orders Inbox -->
+  <!-- Modal 5: Localhost-Only Customer Orders -->
   <div id="ordersModal" class="modal-backdrop">
     <div class="modal-panel" style="max-width:660px;">
       <button class="modal-close" onclick="window.closeModal('ordersModal')">✕</button>
-      <h2 style="font-size:20px;font-weight:800;margin-bottom:12px;">📬 Danh Sách Khách Đặt Hàng Từ Web</h2>
+      <h2 style="font-size:20px;font-weight:800;margin-bottom:12px;">Danh Sách Khách Đặt Hàng Từ Web</h2>
       <div id="ordersInboxList"></div>
     </div>
   </div>
 
-  <!-- Modal 5: VIP Zalo Group Invitation & QR Pass + Quick Lead Modal -->
+  <!-- Modal 6: VIP Zalo Group Invitation & QR Pass -->
   <div id="zaloPassModal" class="modal-backdrop">
-    <div class="modal-panel" style="max-width:480px;text-align:center;">
+    <div class="modal-panel" style="max-width:460px;text-align:center;">
       <button class="modal-close" onclick="window.closeModal('zaloPassModal')">✕</button>
-      <div style="font-size:32px;margin-bottom:6px;">🎉👥</div>
-      <h2 id="zaloPassTitle" style="font-size:21px;font-weight:800;margin-bottom:6px;">Mời Bạn Tham Gia Nhóm Zalo Thực Chiến</h2>
-      <p style="font-size:13.2px;color:var(--text-secondary);margin-bottom:10px;">
-        Đã ghi nhận thông tin của bạn! Bấm nút bên dưới (hoặc dùng điện thoại quét mã QR) để vào ngay <strong id="zaloPassGroupName" style="color:var(--accent-cyan);">Cộng Đồng AI &amp; Tự Động Hóa - Dev Minh Tuấn</strong> xem Demo thực tế &amp; nhận tư vấn nhanh nhất:
+      <h2 id="zaloPassTitle" style="font-size:20px;font-weight:800;margin-bottom:6px;">Mời Bạn Tham Gia Nhóm Zalo Thực Chiến</h2>
+      <p style="font-size:13px;color:var(--text-secondary);margin-bottom:10px;">
+        Bấm nút bên dưới hoặc quét mã QR để vào ngay <strong id="zaloPassGroupName" style="color:var(--accent-cyan);">Cộng Đồng AI &amp; Tự Động Hóa - Dev Minh Tuấn</strong>:
       </p>
-      <div class="qr-frame">
-        <img id="zaloQrImg" src="" alt="Mã QR Nhóm Zalo" />
-      </div>
+      <div class="qr-frame"><img id="zaloQrImg" src="" alt="Mã QR Nhóm Zalo" /></div>
       <a id="zaloJoinDirectBtn" href="#" target="_blank" rel="noopener" class="btn btn-emerald btn-lg" style="width:100%;margin-top:8px;">
-        💬 Bấm Vào Nhóm Zalo Ngay (1 Chạm) →
+        Bấm Vào Nhóm Zalo Ngay (1 Chạm) →
       </a>
-      <p style="font-size:11.5px;color:var(--text-muted);margin-top:10px;">
-        Minh Tuấn sẽ ưu tiên hỗ trợ và gửi tài liệu mẫu trực tiếp trong nhóm &amp; qua Zalo cho bạn!
-      </p>
     </div>
   </div>
 
-  <!-- Modal 6: Quick Popup Lead Magnet (Khi bấm nút nổi góc phải hoặc đọc sâu) -->
+  <!-- Modal 7: Quick Lead Modal (Opened via Floating Zalo Button) -->
   <div id="quickLeadModal" class="modal-backdrop">
-    <div class="modal-panel" style="max-width:500px;">
+    <div class="modal-panel" style="max-width:480px;">
       <button class="modal-close" onclick="window.closeModal('quickLeadModal')">✕</button>
       <div style="text-align:center;margin-bottom:14px;">
-        <div style="font-size:30px;">🎁🚀</div>
-        <h2 style="font-size:20px;font-weight:800;margin-top:4px;">Nhận Vé Vào Nhóm Zalo Demo &amp; Mở Khóa Bảng Giá</h2>
-        <p style="font-size:13px;color:var(--text-secondary);margin-top:4px;">Điền nhanh SĐT Zalo &amp; Email (5 giây) để nhận ngay Link vào Nhóm Kín xem video chạy thật + Bảng khung giá 37 giải pháp!</p>
+        <h2 style="font-size:20px;font-weight:800;">Nhận Vé Nhóm Zalo Demo &amp; Mở Khóa Bảng Giá</h2>
+        <p style="font-size:13px;color:var(--text-secondary);margin-top:4px;">Điền nhanh SĐT Zalo &amp; Email để nhận Link vào Nhóm Kín xem video Demo &amp; mở khóa khung giá 38+ giải pháp.</p>
       </div>
       <div class="form-grid">
-        <div class="form-group">
-          <label>Tên của bạn</label>
-          <input type="text" id="popName" class="form-control" placeholder="VD: Anh Tuấn / Chị Mai" />
-        </div>
-        <div class="form-group">
-          <label>Số Điện Thoại Zalo (10 số) *</label>
-          <input type="tel" id="popPhone" class="form-control" placeholder="VD: 0987654321" />
-        </div>
-        <div class="form-group">
-          <label>Email nhận bộ tài liệu quy trình *</label>
-          <input type="email" id="popEmail" class="form-control" placeholder="tenban@gmail.com" />
-        </div>
+        <div class="form-group"><label>Tên của bạn</label><input type="text" id="popName" class="form-control" placeholder="VD: Anh Tuấn / Chị Mai" /></div>
+        <div class="form-group"><label>Số Điện Thoại Zalo (10 số) *</label><input type="tel" id="popPhone" class="form-control" placeholder="0987654321" /></div>
+        <div class="form-group"><label>Email nhận tài liệu *</label><input type="email" id="popEmail" class="form-control" placeholder="tenban@gmail.com" /></div>
         <button id="btnPopSubmit" type="button" class="btn btn-primary btn-lg" style="width:100%;" onclick="window.submitLeadGate('Popup_Zalo_Magnet')">
-          👥 Nhận Link &amp; Mã QR Vào Nhóm Zalo Ngay →
+          Nhận Link &amp; Mã QR Nhóm Zalo →
         </button>
       </div>
     </div>
   </div>
 
-  <!-- Cụm Nút Nổi Hút Khách Góc Phải Màn Hình -->
+  <!-- Sleek Floating Zalo & Pricing Dock -->
   <div class="floating-funnel">
     <button type="button" class="float-price-btn" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">
-      🔓 Mở Khóa Bảng Giá
+      Mở Khóa Bảng Giá
     </button>
     <button type="button" class="float-zalo-btn" onclick="window.handleFloatingZaloClick()">
-      <span>💬</span>
-      <span>Vào Nhóm Zalo Xem Demo</span>
+      <svg class="svg-ic" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>Vào Nhóm Zalo Demo</span>
     </button>
   </div>
 
@@ -770,6 +815,7 @@
 
   <script src="assets/public_profile.js"></script>
   <script src="assets/catalog.js"></script>
+  <script src="assets/v4_data.js"></script>
   <script src="assets/auto_synced_skills.js"></script>
   <script src="assets/app.js"></script>
 </body>
