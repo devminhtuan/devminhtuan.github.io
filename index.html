@@ -28,6 +28,7 @@
         <span style="color:var(--text-secondary);">Đã ẩn 100% với khách truy cập từ ngoài • Đồng bộ: <strong id="syncTimestamp">--</strong></span>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn btn-glass btn-sm" onclick="window.triggerViralInsightsSyncNow()">🔥 Đồng Bộ Bài Viral 7 Ngày</button>
         <button class="btn btn-glass btn-sm" onclick="window.triggerSkillSyncNow()">Đồng Bộ Skills Mới</button>
         <button class="btn btn-primary btn-sm" onclick="window.pushToGithubNow()">Đẩy Lên GitHub Pages</button>
         <button class="btn btn-glass btn-sm" onclick="window.openOrdersInbox()">Đơn Khách Đặt</button>
@@ -52,6 +53,7 @@
         <a href="#lab" data-i18n="navLab">Dùng Thử AI</a>
         <a href="#showreel" data-i18n="navShowreel">Video Thật</a>
         <a href="#solutions" data-i18n="navSolutions">47+ Giải Pháp</a>
+        <a href="#insights">Xu Hướng AI</a>
         <a href="#pricing" data-i18n="navPricing">Bảng Giá</a>
         <a href="#order" data-i18n="navOrder">Đặt Làm</a>
       </nav>
@@ -590,6 +592,18 @@
       </div>
     </section>
 
+    <!-- 7-Day AI & Tech Viral Insights Digest (Auto-Synced from Workstation) -->
+    <section id="insights" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">BẢN TIN XU HƯỚNG 7 NGÀY • TỰ ĐỘNG TỔNG HỢP &amp; PHÂN TÍCH</span>
+          <h2 class="section-title">Góc Nhìn Kỹ Sư &amp; Điểm Nóng Công Nghệ Tuần Này</h2>
+          <p class="section-desc">Các chủ đề công nghệ, AI và tăng trưởng kinh doanh đang thảo luận sôi nổi nhất 7 ngày qua — được bóc tách dưới góc nhìn ứng dụng tự động hóa thực chiến.</p>
+        </div>
+        <div id="viralInsightsGrid" class="tools-grid"></div>
+      </div>
+    </section>
+
     <!-- Order & Direct Contact Section -->
     <section id="order" class="section">
       <div class="container">
@@ -818,6 +832,7 @@
   <script src="assets/catalog.js"></script>
   <script src="assets/v4_data.js"></script>
   <script src="assets/auto_synced_skills.js"></script>
+  <script src="assets/viral_insights.js"></script>
   <script src="assets/app.js"></script>
 </body>
 </html>

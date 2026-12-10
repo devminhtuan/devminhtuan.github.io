@@ -631,6 +631,16 @@
 
   async function dispatchLeadEverywhere(payload) {
     let delivered = false;
+    if (siteConfig.liveApiBaseUrl && siteConfig.liveApiBaseUrl.startsWith("https://")) {
+      try {
+        const tr = await fetch(siteConfig.liveApiBaseUrl.replace(/\/+$/, "") + "/api/order", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        if (tr.ok && (await tr.json()).ok) delivered = true;
+      } catch (e) {}
+    }
     if (siteConfig.leadWebhookUrl && siteConfig.leadWebhookUrl.startsWith("https://")) {
       try {
         await fetch(siteConfig.leadWebhookUrl, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) });
@@ -825,9 +835,92 @@
     document.getElementById("ordersModal").classList.add("open");
   };
 
+  let viralInsightsArticles = (window.DMT_VIRAL_INSIGHTS && window.DMT_VIRAL_INSIGHTS.articles) || [];
+
+  function escHtmlSafe(s) {
+    return String(s || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function renderViralInsights() {
+    const grid = document.getElementById("viralInsightsGrid");
+    const sec = document.getElementById("insights");
+    if (!grid) return;
+    if (!viralInsightsArticles.length) {
+      if (sec) sec.style.display = "none";
+      return;
+    }
+    if (sec) sec.style.display = "";
+    grid.innerHTML = viralInsightsArticles.map((art, idx) => `
+      <article class="tool-card spotlight-card" style="cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;" onclick="window.openInsightModal(${idx})">
+        <div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;">
+            <span class="tool-badge hot">${escHtmlSafe(art.badge || "Xu Hướng AI")}</span>
+            <span style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);">${art.readMin || 2} phút đọc • ${escHtmlSafe(art.updatedAt || "")}</span>
+          </div>
+          <h3 style="font-size:16.5px;font-weight:800;line-height:1.42;margin-bottom:8px;">${escHtmlSafe(art.title)}</h3>
+          <p style="font-size:13.4px;color:var(--text-secondary);line-height:1.6;">${escHtmlSafe(art.summary)}</p>
+        </div>
+        <div style="margin-top:14px;padding-top:11px;border-top:1px dashed var(--border-hairline);display:flex;align-items:center;justify-content:space-between;font-size:12.5px;">
+          <span style="color:#38bdf8;font-weight:700;">Đọc phân tích chi tiết →</span>
+          <span style="font-family:var(--font-mono);font-size:11px;color:#34d399;">● 7-DAY TREND</span>
+        </div>
+      </article>
+    `).join("");
+    bindSpotlightEffect();
+  }
+
+  window.openInsightModal = function (idx) {
+    const art = viralInsightsArticles[idx];
+    if (!art) return;
+    const paras = (art.paragraphs && art.paragraphs.length ? art.paragraphs : String(art.body || art.summary || "").split("\n\n")).filter(Boolean);
+    document.getElementById("solutionModalBody").innerHTML = `
+      <div style="margin-bottom:14px;">
+        <span class="tool-badge hot">${escHtmlSafe(art.badge || "Xu Hướng AI")} • Cập nhật ${escHtmlSafe(art.updatedAt || "")}</span>
+        <h2 style="font-size:21px;font-weight:800;line-height:1.38;margin-top:8px;">${escHtmlSafe(art.title)}</h2>
+      </div>
+      <div style="display:grid;gap:12px;color:var(--text-secondary);font-size:14.4px;line-height:1.72;margin-bottom:20px;">
+        ${paras.map((p) => `<p>${escHtmlSafe(p)}</p>`).join("")}
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;padding-top:12px;border-top:1px solid var(--border-hairline);">
+        <button class="btn btn-glass" onclick="window.closeModal('solutionModal')">Đóng</button>
+        <a href="#order" class="btn btn-primary" onclick="window.closeModal('solutionModal')">Tư Vấn Ứng Dụng Giải Pháp Tương Tự →</a>
+      </div>
+    `;
+    document.getElementById("solutionModal").classList.add("open");
+  };
+
+  async function refreshLiveInsightsFromEdge() {
+    if (!siteConfig.liveApiBaseUrl || !siteConfig.liveApiBaseUrl.startsWith("https://")) return;
+    try {
+      const r = await fetch(siteConfig.liveApiBaseUrl.replace(/\/+$/, "") + "/api/public-insights");
+      if (!r.ok) return;
+      const d = await r.json();
+      if (d.ok && Array.isArray(d.articles) && d.articles.length) {
+        viralInsightsArticles = d.articles;
+        renderViralInsights();
+      }
+    } catch (e) {}
+  }
+
   window.triggerSkillSyncNow = async function () {
     const r = await fetch("/api/admin/sync-skills", { method: "POST" });
     if (r.ok) { showToast("Đã đồng bộ Skills sạch OPSEC!"); setTimeout(() => location.reload(), 700); }
+  };
+
+  window.triggerViralInsightsSyncNow = async function () {
+    showToast("Đang lấy bài Viral 7 ngày & AI biên tập bài SEO...");
+    const r = await fetch("/api/admin/sync-viral-insights", { method: "POST" });
+    const d = await r.json();
+    if (r.ok && d.ok) {
+      showToast(`Đã biên tập ${d.count} bài Xu hướng 7 ngày! Bấm 'Đẩy Lên GitHub Pages' để xuất bản.`);
+      setTimeout(() => location.reload(), 900);
+    } else {
+      showToast("Lỗi đồng bộ Viral: " + (d.error || "Không gọi được API"));
+    }
   };
 
   window.pushToGithubNow = async function () {
@@ -848,11 +941,13 @@
     renderTools();
     renderCaseStudies();
     renderSkills();
+    renderViralInsights();
     renderFaq();
     populateOrderSelect();
     updateRoi();
     applyUnlockState();
     checkRuntimeAndConfig();
+    refreshLiveInsightsFromEdge();
     bindSpotlightEffect();
 
     // Scroll Progress Bar
