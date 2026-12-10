@@ -4,7 +4,7 @@
   let currentLang = localStorage.getItem(LANG_KEY) || "vi";
   let activeCat = "all";
   let activeIndustryId = "spa_clinic";
-  let activeSandboxId = "live_bargein";
+  let activeSandboxId = "antidetect_pc";
   let showAllSolutions = false;
   let searchQuery = "";
   let isLocalOwner = false;
@@ -303,7 +303,7 @@
       ai_media: `Deepfake, Phim & MV (${countOf("ai_media")})`,
       live_affiliate: `Livestream & TMĐT (${countOf("live_affiliate")})`,
       social_crm: `Zalo Auto & FB Auto (${countOf("social_crm")})`,
-      antidetect_mobile: `Antidetect & Mobile Space (${countOf("antidetect_mobile")})`,
+      antidetect_mobile: `Antidetect PC & Mobile (${countOf("antidetect_mobile")})`,
       custom_re: `Gia Công Tool 50× (${countOf("custom_re")})`,
       enterprise_ops: `AI Telesale & Kế Toán (${countOf("enterprise_ops")})`,
       saas_web: `Web SaaS & VietQR (${countOf("saas_web")})`,
@@ -315,7 +315,7 @@
       ai_media: `Deepfake, Film & MV (${countOf("ai_media")})`,
       live_affiliate: `Live & E-Com (${countOf("live_affiliate")})`,
       social_crm: `Zalo Auto & FB Auto (${countOf("social_crm")})`,
-      antidetect_mobile: `Antidetect & Mobile Space (${countOf("antidetect_mobile")})`,
+      antidetect_mobile: `Antidetect PC & Mobile (${countOf("antidetect_mobile")})`,
       custom_re: `Custom 50× Tools (${countOf("custom_re")})`,
       enterprise_ops: `AI Caller & Ops (${countOf("enterprise_ops")})`,
       saas_web: `SaaS & VietQR (${countOf("saas_web")})`,

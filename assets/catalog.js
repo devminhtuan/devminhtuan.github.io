@@ -51,16 +51,16 @@ window.DMT_INDUSTRY_BLUEPRINTS = [
     id: "mmo_global",
     tabVi: "🚀 Đội Nhóm MMO • Affiliate • Quốc Tế",
     tabEn: "🚀 MMO • Affiliate • Cross-Border",
-    headlineVi: "Hạ Tầng Nuôi Đa Tài Khoản, Xưởng Kênh Ngoại & Tool Chạy Ngầm 50×",
-    headlineEn: "Antidetect Browser, Box-Phone Matrix & High-Speed Protocol Tools",
-    impactVi: "Vận hành hàng trăm tài khoản an toàn • Giảm 85% tài nguyên máy tính",
+    headlineVi: "Hạ Tầng Antidetect PC Song Nhân 0đ Phí Tháng, Chuyển Profile Giữ Phiên & Tool 50×",
+    headlineEn: "Dual-Engine Antidetect PC ($0/Mo), Live Session Migrator, Box-Phone & 50× API Tools",
+    impactVi: "Không giới hạn Profile Local 0đ/tháng • Chuyển máy không mất phiên Zalo/FB",
     stages: [
-      { step: "01. Cách Ly Hạ Tầng", name: "Antidetect Browser & Box Phone", desc: "Mỗi tài khoản một thông số phần cứng & IP riêng, không chết chùm" },
-      { step: "02. Sản Xuất Kênh Ngoại", name: "Chuỗi Video AI & Dịch Đổi Môi", desc: "Sản xuất video dài + lồng tiếng Anh/Trung/Hàn kiếm tiền quốc tế" },
-      { step: "03. Tối Ưu Tốc Độ 50×", name: "Gia Công Tool API & Auto-Bidding", desc: "Thay giả lập nặng bằng tool chạy ngầm canh giá, săn đơn từng giây" },
-      { step: "04. Thương Mại Hóa Tool", name: "Web SaaS VietQR & Khóa License", desc: "Đóng gói tool của bạn đi bán thuê bao tự động thu tiền 24/7" }
+      { step: "01. Cách Ly Hạ Tầng PC", name: "Antidetect PC Song Nhân (C++ & Chromium)", desc: "Tạo không giới hạn profile lưu Local, cô lập GPU/Canvas/WebRTC & tự đồng bộ GeoIP" },
+      { step: "02. Di Chuyển & Đội Nhóm", name: "Migrate Giữ Phiên & Nén ZIP Kèm Proxy", desc: "Rút nick từ trình duyệt thuê bao sang nhân C++ không cần quét lại QR, chia máy 1-chạm" },
+      { step: "03. Chống Chết Chùm 0đ", name: "Tách Luồng IPv6 / Chia Ca & Radar Sức Khỏe", desc: "Chống quét liên đới kể cả không mua Proxy, tiết kiệm 80% băng thông & tự nghỉ rửa cờ" },
+      { step: "04. Thương Mại Hóa Tool", name: "Gia Công Tool 50× & Whitelabel SaaS", desc: "Đóng gói phần mềm thương hiệu riêng + Cổng thu tiền tự động VietQR nổ 5 giây" }
     ],
-    bundleIds: ["antidetect-browser-suite", "boxphone-android-automation", "mobile-to-api-desktop", "saas-vietqr-billing-platform"]
+    bundleIds: ["antidetect-browser-suite", "antidetect-profile-migrator-team-sync", "antidetect-zero-proxy-trust-shield", "mobile-to-api-desktop"]
   },
   {
     id: "import_logistics",
@@ -98,7 +98,7 @@ window.DMT_RADAR_AXES = [
   { labelVi: "Video & MV AI", labelEn: "AI Video & MV", score: 98, cat: "ai_media" },
   { labelVi: "Livestream & TMĐT", labelEn: "Live & E-Com", score: 97, cat: "live_affiliate" },
   { labelVi: "Zalo CRM & Săn Khách", labelEn: "CRM & Lead Gen", score: 96, cat: "social_crm" },
-  { labelVi: "Antidetect & Box Phone", labelEn: "Antidetect & Mobile", score: 97, cat: "antidetect_mobile" },
+  { labelVi: "Antidetect PC & Mobile", labelEn: "Antidetect PC & Mobile", score: 98, cat: "antidetect_mobile" },
   { labelVi: "Gia Công Tool API 50×", labelEn: "Fast API Tools", score: 98, cat: "custom_re" },
   { labelVi: "AI Hóa Doanh Nghiệp", labelEn: "Enterprise AI Ops", score: 94, cat: "enterprise_ops" },
   { labelVi: "Web SaaS & VietQR", labelEn: "SaaS & Billing", score: 97, cat: "saas_web" },
@@ -537,27 +537,73 @@ window.DMT_CURATED_SOLUTIONS = [
     tags: ["F&B • Nhà Hàng • Cafe", "Marketing Địa Phương", "Kéo Khách Bán Kính 3km", "QR Lan Truyền"]
   },
 
-  // ================= 4. ANTIDETECT BROWSER, BOX PHONE & MMO (4) =================
+  // ================= 4. ANTIDETECT PC, DI CHUYỂN PROFILE, BOX PHONE & MMO (8) =================
   {
     id: "antidetect-browser-suite",
     cat: "antidetect_mobile",
     icon: "🛡️",
-    badge: "Phần mềm Thương mại",
-    badgeType: "commercial",
-    turnaround: "Có sẵn / Đổi tên riêng 3 ngày",
-    titleVi: "Phần Mềm Quản Lý Đa Tài Khoản Chống Định Danh (Antidetect Browser)",
-    titleEn: "Native-Level Antidetect Multi-Profile Browser Manager",
-    painVi: "Đăng nhập nhiều tài khoản bán hàng, chạy Ads, TMĐT quốc tế trên cùng máy tính bị các sàn phát hiện trùng thông số phần cứng dẫn tới khóa liên hoàn.",
-    summaryVi: "Cô lập hoàn toàn từng hồ sơ trình duyệt ở tầng nhân hệ thống: mỗi tài khoản sở hữu bộ thông số thiết bị, card đồ họa, phông chữ, múi giờ và đường truyền Proxy hoàn toàn độc lập.",
-    summaryEn: "Isolates hundreds of browser profiles with distinct native device fingerprints, WebGL/Canvas/Audio signatures, and dedicated proxy tunnels.",
-    outcomeVi: "Cách ly <strong>100% Thông Số Máy</strong> • Xuất/Chuyển Profile cho nhân viên <strong>Không Mất Đăng Nhập</strong>",
-    outcomeEn: "<strong>100% Isolated</strong> Fingerprints • Seamless Team Profile Sharing",
-    flowSteps: ["Tạo hàng trăm Profile riêng", "Gắn Proxy tự đồng bộ Múi giờ", "Cô lập Vân tay tầng sâu C++", "Vận hành dàn nick bền vững"],
+    badge: "Song Nhân C++ • 0đ Phí Tháng",
+    badgeType: "hot",
+    turnaround: "Bàn giao 24h / Whitelabel 3 ngày",
+    titleVi: "Antidetect PC Pro Song Nhân (C++ Firefox & Chromium 145) — Không Giới Hạn Profile",
+    titleEn: "Dual-Engine Desktop Antidetect Browser (C++ Stealth & Chromium 145 — Unlimited Local Profiles)",
+    painVi: "Thuê trình duyệt ngoại (GoLogin, AdsPower, Multilogin) tốn 2–7 triệu/tháng mà vẫn bị giới hạn số lượng profile, lưu dữ liệu khách trên Cloud bên thứ 3 dễ rò rỉ hoặc sập server không mở được nick, lại hay lộ cờ WebDriver/CDP làm khóa liên hoàn.",
+    summaryVi: "Phần mềm Antidetect PC thế hệ mới tích hợp đồng thời 2 nhân trình duyệt (Nhân C++ chống định danh tầng sâu 0% dấu vết CDP & Nhân Chromium 145 tương thích 100% tiện ích Chrome): tạo không giới hạn Profile lưu Local 100%, kiểm tra Proxy hàng loạt và xếp hàng chục cửa sổ Lưới 1-chạm.",
+    summaryEn: "Desktop dual-engine antidetect suite pairing a C++-patched stealth Firefox engine (0% CDP/WebDriver footprint) with Chromium 145: unlimited local profiles at $0/mo, bulk proxy checker, GeoIP auto-sync, and 1-click multi-window tiling.",
+    outcomeVi: "Tạo <strong>Không Giới Hạn Profile (0đ/Tháng)</strong> • Vượt mượt <strong>Cloudflare / Pixelscan / CreepJS</strong> • Lưu <strong>Local 100%</strong>",
+    outcomeEn: "<strong>Unlimited Profiles ($0/Mo)</strong> • Dual C++ &amp; Chromium 145 Engines • 100% Offline Privacy",
+    flowSteps: ["Nhập lô Tên|Proxy|Nhóm + Cookie", "Chọn Nhân C++ hoặc Chromium 145", "Cô lập GPU/Canvas/WebRTC + GeoIP", "Mở dàn nick & Xếp Lưới 1-chạm"],
     deliverablesVi: [
-      "Hỗ trợ linh hoạt cả hai dòng nhân trình duyệt phổ biến để tương thích mọi nền tảng khó tính",
-      "Cung cấp bản quyền dùng ngay hoặc đóng gói Thương hiệu riêng (Logo, Tên app, Server cấp Key) để bạn tự kinh doanh"
+      "Kiến trúc Song Nhân linh hoạt: Nhân C++ qua mặt các cổng kiểm duyệt gắt nhất (Zalo, FB, TikTok, Amazon, eBay) + Nhân Chromium 145 chạy mượt mọi Extension Chrome",
+      "Giả lập vân tay phần cứng Windows thật: Card đồ họa WebGL (NVIDIA RTX/GTX, AMD, Intel), Canvas, AudioContext, chặn rò IP WebRTC, Font chữ, CPU/RAM và tự đồng bộ Múi giờ theo IP Proxy",
+      "Tự nhận diện mọi chuẩn Proxy (HTTP/HTTPS/SOCKS4/SOCKS5), kiểm tra IP sống & độ trễ ms hàng loạt, nạp Cookie JSON/Netscape, phân nhóm màu sắc và xếp cửa sổ Tile (Lưới) / Cascade (Xếp chồng)",
+      "Bàn giao bản Portable .EXE Tiếng Việt gọn nhẹ có Auto-Update từ xa — hoặc đóng gói Whitelabel Thương Hiệu Riêng (Logo, Tên App, Server cấp/khóa Key theo mã máy) để bạn tự kinh doanh"
     ],
-    tags: ["Antidetect Browser", "Nuôi Đa Tài Khoản", "Làm Việc Đội Nhóm", "Whitelabel Thương Hiệu Riêng"]
+    tags: ["Antidetect PC Song Nhân", "Không Giới Hạn Profile", "0đ Thuê Bao Tháng", "Xếp Cửa Sổ Lưới", "Whitelabel Bán Tool"]
+  },
+  {
+    id: "antidetect-profile-migrator-team-sync",
+    cat: "antidetect_mobile",
+    icon: "🔄",
+    badge: "Độc Quyền Chuyển Máy",
+    badgeType: "hot",
+    turnaround: "Bàn giao 24h",
+    titleVi: "Bộ Chuyển Đổi & Di Chuyển Dàn Profile Antidetect PC Giữ Nguyên 100% Đăng Nhập (Zalo / FB)",
+    titleEn: "1-Click Live Antidetect Engine Migrator & Proxy-Embedded Batch ZIP Team Sync",
+    painVi: "Đang nuôi hàng trăm tài khoản Zalo, Facebook, Shopee trên trình duyệt thuê bao cũ (Orbita / GoLogin) muốn cắt phí chuyển sang phần mềm riêng nhưng sợ mất hết phiên đăng nhập phải quét lại hàng trăm mã QR; hoặc khi bàn giao profile sang máy nhân viên phải ngồi gõ lại từng IP Proxy.",
+    summaryVi: "Công cụ chuyển đổi trực tiếp hàng trăm Profile từ nhân Chromium/Orbita sang Antidetect PC nhân C++ giữ sống 100% phiên đăng nhập (Cookies + LocalStorage Zalo/FB/Web), kết hợp cơ chế nén gói Batch ZIP tự nhúng cấu hình Proxy & Vân tay để chuyển sang máy tính mới chỉ trong 1 cú nhấp chuột.",
+    summaryEn: "Automated batch migrator moving live Chromium/Orbita profiles into C++ antidetect profiles with 100% intact Zalo/FB cookies & localStorage (zero QR re-scan), plus metadata-embedded Batch ZIP export/import across staff PCs.",
+    outcomeVi: "Chuyển đổi <strong>Không Cần Quét Lại QR Zalo / 2FA</strong> • Sang máy mới <strong>Tự Khôi Phục 100% Proxy &amp; Vân Tay</strong>",
+    outcomeEn: "<strong>Zero QR Re-Scan</strong> Live Migration • Instant Multi-PC Batch ZIP Restore with Proxies",
+    flowSteps: ["Chọn lô Profile Orbita / Máy cũ", "Rút nguyên vẹn Cookie + LocalStorage", "Nhúng sẵn Proxy & Vân tay vào ZIP", "Máy nhân viên Import 1-chạm chạy ngay"],
+    deliverablesVi: [
+      "Chế độ Batch Migrator tự động rút trọn bộ phiên Zalo Web (chat.zalo.me), Facebook, Google, sàn TMĐT từ hồ sơ cũ bơm thẳng sang hồ sơ nhân C++ mới",
+      "Xuất/Nhập nhiều file ZIP cùng lúc (Smart Batch ZIP): tự động đọc metadata hoặc fallback trích thẳng cấu hình gốc để tạo lại danh sách + Proxy trên máy tính trắng dữ liệu",
+      "Giải pháp hoàn hảo để doanh nghiệp chia ca tài khoản cho đội Sale/CSKH làm việc tại nhà mà không lộ mật khẩu gốc"
+    ],
+    tags: ["Migrate Orbita Sang C++", "Giữ Phiên Zalo Không Quét QR", "Chuyển Máy Tự Nhận Proxy", "Làm Việc Đội Nhóm"]
+  },
+  {
+    id: "antidetect-zero-proxy-trust-shield",
+    cat: "antidetect_mobile",
+    icon: "⚡",
+    badge: "Công Nghệ Mới 2026",
+    badgeType: "security",
+    turnaround: "2–4 ngày",
+    titleVi: "Antidetect PC Network Shield: Chống Quét Chùm 0đ Proxy, Tách Luồng IPv6 & Radar Sức Khỏe Nick",
+    titleEn: "Zero-Proxy IPv6 Per-Profile Isolation, C++ Network Shield & 24/7 Account Trust Engine",
+    painVi: "Nuôi dàn 50–300 tài khoản trên PC tốn hàng triệu tiền gia hạn Proxy dân cư mỗi tháng, hoặc dùng chung mạng văn phòng bị thuật toán phát hiện trùng IP đánh gậy hạn chế tính năng / bóp tương tác ngầm (Shadowban) cả dàn mà không hề hay biết.",
+    summaryVi: "Tầng phòng thủ mạng nâng cao cho Antidetect PC: tự động tách riêng địa chỉ IPv6 nhà mạng độc lập cho từng Profile (0ms độ trễ), chia ca luân phiên chống trùng IP tương tác chéo, lắng nghe gói tin ngầm 0% dấu vết DOM/CDP để bắt cảnh báo sớm trong 0.1 giây và tự cho nick nghỉ dưỡng phục hồi.",
+    summaryEn: "Advanced PC antidetect network layer featuring 0-cost per-profile IPv6 /64 binding, anti-same-IP cohort scheduling, zero-CDP network penalty detection in 0.1s, auto-rehab cooldowns, and 80% proxy bandwidth savings.",
+    outcomeVi: "Chống khóa chùm <strong>0đ Chi Phí Proxy</strong> • Tiết kiệm <strong>80% Băng Thông 4G/Dân Cư</strong> • Bắt phạt ngầm <strong>0.1 Giây</strong>",
+    outcomeEn: "<strong>$0-Proxy</strong> Cohort &amp; IPv6 Isolation • <strong>80% Bandwidth Saved</strong> • 0.1s Early Penalty Shield",
+    flowSteps: ["Tách đuôi IPv6 riêng / Chia ca IP", "Khiên C++ 0% dấu vết DOM/CDP", "Radar bắt hạn chế ngầm trong 0.1s", "Tự chuyển chế độ Nghỉ rửa cờ an toàn"],
+    deliverablesVi: [
+      "Bộ 3 cơ chế chống chết chùm 0đ: Tách riêng IPv6 /64 nhà mạng cho từng Profile + Chia ca thông minh trên cùng đường mạng + Khóa cứng 2 nick trùng IP không tương tác chung 1 bài",
+      "Chấm điểm độ tin cậy tài khoản (Trust Score 24/7): phát hiện sớm cảnh báo hành vi tự động hoặc bóp hiển thị để tự động chuyển sang chế độ lướt đọc phục hồi (Auto-Rehab)",
+      "Tích hợp bộ lọc chặn luồng video nền dư thừa giúp máy mở nhiều cửa sổ nhẹ tênh và tiết kiệm tới 80% dung lượng gói Proxy tính theo GB"
+    ],
+    tags: ["Chống Quét Chùm 0đ Proxy", "Tách IPv6 Từng Profile", "0% Dấu Vết CDP", "Tiết Kiệm 80% Băng Thông"]
   },
   {
     id: "boxphone-android-automation",
@@ -1081,12 +1127,12 @@ window.DMT_SKILL_DOMAINS = [
   },
   {
     icon: "🛡️",
-    titleVi: "Chốt Đơn Đa Kênh, Antidetect & Tool 50×",
-    titleEn: "Omnichannel Sales, Antidetect & Fast Tools",
+    titleVi: "Antidetect PC Song Nhân, Chốt Đơn & Tool 50×",
+    titleEn: "Dual-Engine Antidetect PC, Sales & Fast Tools",
     bars: [
-      { name: "AI Chốt đơn Fanpage/Zalo (Hiểu ảnh) & Săn khách nóng", pct: 97 },
-      { name: "Zalo CRM Đa tài khoản & Khai thác tệp khách cũ", pct: 96 },
-      { name: "Antidetect Browser & Dàn Box Phone Android không Root", pct: 97 },
+      { name: "Antidetect PC Song Nhân (C++ & Chromium 145) & Di chuyển Profile giữ phiên", pct: 99 },
+      { name: "Chống quét chùm 0đ Proxy (Tách IPv6 /64, Chia ca) & Dàn Box Phone thật", pct: 98 },
+      { name: "AI Chốt đơn Fanpage/Zalo (Hiểu ảnh), Zalo CRM & Săn khách nóng", pct: 97 },
       { name: "Gia công Tool API tốc độ 50× & Đấu giá sàn quốc tế", pct: 98 }
     ]
   },
