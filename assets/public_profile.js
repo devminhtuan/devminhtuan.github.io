@@ -11,7 +11,7 @@ window.DMT_PUBLIC_PROFILE = {
   "zaloGroupUrl": "https://zalo.me/g/capnhatlinknhom",
   "zaloGroupName": "Cộng Đồng AI & Tự Động Hóa Thực Chiến - Dev Minh Tuấn",
   "leadWebhookUrl": "",
-  "liveApiBaseUrl": "https://hats-profiles-lips-designated.trycloudflare.com",
+  "liveApiBaseUrl": "https://inn-hosting-cook-reproductive.trycloudflare.com",
   "web3formsKey": "",
   "telegram": "@devminhtuan",
   "email": "contact@devminhtuan.com",
