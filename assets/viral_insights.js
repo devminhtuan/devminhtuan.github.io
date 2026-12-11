@@ -1,6 +1,6 @@
 // Tự động biên tập bởi Unified Viral Hub 7-Day Engine (OPSEC Sạch 100%)
 window.DMT_VIRAL_INSIGHTS = {
-  "updatedAt": "11/12/2026 04:48",
+  "updatedAt": "11/12/2026 08:53",
   "windowDays": 7,
   "articles": [
     {

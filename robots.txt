@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devminhtuan.github.io/sitemap.xml
