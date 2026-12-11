@@ -1,4 +1,4 @@
-// Thông tin hiển thị công khai (Đã loại bỏ 100% khóa mật nội bộ)
+// Hồ sơ hiển thị công khai (Đã kiểm duyệt sạch 100% thông tin nội bộ)
 window.DMT_PUBLIC_PROFILE = {
   "brandShort": "MT",
   "fullName": "DEV MINH TUẤN",
@@ -9,7 +9,6 @@ window.DMT_PUBLIC_PROFILE = {
   "zaloGroupUrl": "",
   "zaloGroupName": "Cộng Đồng Giải Pháp Tự Động Hóa - Dev Minh Tuấn",
   "leadWebhookUrl": "",
-  "liveApiBaseUrl": "https://inn-hosting-cook-reproductive.trycloudflare.com",
   "web3formsKey": "",
   "telegram": "@devminhtuan",
   "email": "contact@devminhtuan.com",

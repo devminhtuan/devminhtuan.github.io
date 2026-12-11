@@ -1,1150 +1,798 @@
-// Danh mục 36 Giải pháp Thực chiến & Bản đồ Ngành hàng cho devminhtuan.com
-// Chuẩn hóa OPSEC 100%: Không lộ đường dẫn, tên dự án nội bộ, cổng hay mã nguồn nhạy cảm.
+// Danh mục 35 Giải pháp Thương mại B2B & Lộ trình 6 Ngành Kinh doanh (Biên tập chuẩn mực, 0% lộ thông tin kỹ thuật nội bộ)
 
 window.DMT_INDUSTRY_BLUEPRINTS = [
   {
     id: "spa_clinic",
-    tabVi: "💆‍♀️ Spa • Thẩm Mỹ • Nha Khoa",
-    tabEn: "💆‍♀️ Clinics • Beauty • Dental",
-    headlineVi: "Hệ Sinh Thái Hút Khách Địa Phương & Né 100% Vi Phạm Quảng Cáo",
-    headlineEn: "Zero-Ad-Ban Short Drama & Local O2O Booking Engine for Clinics",
-    impactVi: "Giảm 65% chi phí Ads • Tăng 3.2× lượng khách đặt lịch đến cơ sở",
+    tabVi: "Thẩm Mỹ • Spa • Nha Khoa",
+    headlineVi: "Hệ Sinh Thái Thu Hút Khách Địa Phương & Chăm Sóc Đặt Lịch Tự Động",
+    impactVi: "Giảm 65% chi phí quảng cáo • Tăng 3.2× lượng khách đặt hẹn đến cơ sở",
     stages: [
-      { step: "01. Kéo Khách Tự Nhiên", name: "Phim Ngắn Tình Huống Khóa Mặt", desc: "Kể chuyện lột xác khéo léo không dính từ cấm y khoa/thẩm mỹ" },
-      { step: "02. Trực Tư Vấn 24/7", name: "Nhân Viên AI Trực Page & Zalo", desc: "Xem ảnh tình trạng khách gửi, tư vấn khéo xin SĐT đặt lịch hẹn" },
-      { step: "03. Lan Truyền Tại Quán", name: "Mã QR Check-in Kéo Khách Quanh 3km", desc: "Khách làm đẹp xong quét QR tự đăng video giới thiệu bạn bè" },
-      { step: "04. Khai Thác Khách Cũ", name: "AI Đánh Thức SĐT Bỏ Quên", desc: "Tự động nhắc lịch tái khám & ưu đãi sinh nhật theo chu kỳ 1-3-7-30" }
+      { step: "BƯỚC 01 • THU HÚT TỰ NHIÊN", name: "Phim Ngắn Tình Huống Đồng Bộ Nhân Vật", desc: "Kể chuyện trải nghiệm khách hàng khéo léo, tránh vi phạm từ khóa nhạy cảm" },
+      { step: "BƯỚC 02 • TƯ VẤN TỨC THÌ 24/7", name: "Trợ Lý Trực Fanpage & Zalo Hiểu Hình Ảnh", desc: "Xem ảnh tình trạng khách gửi, giải đáp tự nhiên và xin SĐT lên lịch hẹn" },
+      { step: "BƯỚC 03 • LAN TRUYỀN TẠI ĐIỂM BÁN", name: "Mã QR Chia Sẻ Kéo Khách Quanh 3km", desc: "Khách làm dịch vụ xong quét mã nhận ưu đãi & chia sẻ clip giới thiệu bạn bè" },
+      { step: "BƯỚC 04 • KHAI THÁC TỆP KHÁCH CŨ", name: "Hệ Thống Chăm Sóc & Nhắc Lịch Tái Khám", desc: "Tự động hỏi thăm cá nhân hóa cho danh sách khách cũ theo chu kỳ thông minh" }
     ],
-    bundleIds: ["ai-short-drama-studio", "ai-omnichannel-closer", "qr-local-viral-matrix", "crm-database-reactivation"]
+    bundleIds: ["brand-short-drama-studio", "omnichannel-sales-assistant", "qr-local-referral-system", "dormant-customer-reactivation"]
   },
   {
     id: "fashion_ecom",
-    tabVi: "👗 Thời Trang • TikTok / Shopee",
-    tabEn: "👗 Fashion • TikTok / E-Com",
-    headlineVi: "Xưởng Nội Dung & Livestream Bán Hàng Không Ngủ Cho Chủ Shop",
-    headlineEn: "24/7 AI Livestream, Virtual Try-On & Affiliate Video Matrix",
-    impactVi: "Tiết kiệm 90% phí thuê mẫu/MC • Phủ sóng 500+ video bán hàng/tháng",
+    tabVi: "Thời Trang • Sàn TMĐT",
+    headlineVi: "Xưởng Nội Dung Sản Phẩm & Phòng Livestream Bán Hàng Xuyên Đêm",
+    impactVi: "Tiết kiệm 90% chi phí thuê mẫu/MC • Phủ sóng 400+ video sản phẩm/tháng",
     stages: [
-      { step: "01. Ra Mẫu Siêu Tốc", name: "Mặc Thử Đồ AI (Virtual Try-On)", desc: "Từ ảnh chụp áo phẳng xuất ngay bộ ảnh & clip người mẫu sang trọng" },
-      { step: "02. Phủ Sóng Affiliate", name: "Nhân Bản Vạn Video Chống Trùng", desc: "Tạo hàng nghìn biến thể video gắn giỏ hàng phủ kín kênh vệ tinh" },
-      { step: "03. Bán Xuyên Đêm", name: "MC AI Livestream 24/7", desc: "Đọc bình luận <0.3s, báo giá/size chính xác, giơ ảnh sản phẩm tự động" },
-      { step: "04. Giữ Vững Thị Phần", name: "Radar Canh Giá & Sản Phẩm Hot", desc: "Theo dõi đối thủ giảm giá hay lên mẫu hot để điều chỉnh tức thì" }
+      { step: "BƯỚC 01 • LÊN MẪU NHANH", name: "Phòng Thử Đồ & Ảnh Mẫu Thời Trang Số", desc: "Từ ảnh chụp trang phục phẳng tạo ngay bộ ảnh & video người mẫu sang trọng" },
+      { step: "BƯỚC 02 • PHỦ SÓNG KÊNH VỆ TINH", name: "Nhân Bản Hàng Nghìn Video Độc Bản", desc: "Trộn phân đoạn thông minh tạo kho clip gắn giỏ hàng không bị trùng lặp" },
+      { step: "BƯỚC 03 • BÁN HÀNG 24/7", name: "Nhân Vật Dẫn Chương Trình Trực Đêm", desc: "Đọc bình luận khách hỏi size/giá trong tích tắc và tư vấn chốt đơn chuẩn kho" },
+      { step: "BƯỚC 04 • THEO DÕI THỊ TRƯỜNG", name: "Hệ Thống Cảnh Báo Giá & Sản Phẩm Mới", desc: "Báo động ngay khi đối thủ điều chỉnh giá bán hoặc tung mặt hàng đang hút đơn" }
     ],
-    bundleIds: ["virtual-tryon-studio", "affiliate-anti-dedup-factory", "ai-livestream-247", "ecom-competitor-radar"]
+    bundleIds: ["fashion-virtual-lookbook", "affiliate-video-variation-studio", "autonomous-livestream-host", "ecommerce-market-monitor"]
   },
   {
     id: "realestate_interior",
-    tabVi: "🏙️ Bất Động Sản • Nội Thất",
-    tabEn: "🏙️ Real Estate • Architecture",
-    headlineVi: "Đội Quân Xây Nhân Hiệu Chuyên Gia & Săn Khách Đầu Tư Nóng",
-    headlineEn: "AI Executive Twin, Property Video Dubbing & High-Intent Lead Radar",
-    impactVi: "Xuất 10 video chuyên gia/ngày không cần quay • Bắt khách hỏi mua tức thì",
+    tabVi: "Bất Động Sản • Nội Thất",
+    headlineVi: "Xây Dựng Nhân Hiệu Chuyên Gia & Đón Đầu Khách Hàng Đang Tìm Mua",
+    impactVi: "Xuất 10 video chuyên gia/ngày không cần quay • Tiếp cận khách nóng trong phút đầu",
     stages: [
-      { step: "01. Nhân Hiệu Chủ Sàn", name: "Phân Thân Số CEO (AI Twin)", desc: "Nhân bản mặt & giọng sếp phân tích thị trường mỗi ngày không cần quay" },
-      { step: "02. Video Dự Án Tự Động", name: "Săn Tin Quy Hoạch & Lồng Tiếng", desc: "Tự động ghép giọng chuyên gia chuẩn xác vào video flycam thực địa" },
-      { step: "03. Bắt Khách Hỏi Mua", name: "Radar Quét Bình Luận BĐS", desc: "Lọc ngay khách đang tìm mua dự án trên các hội nhóm/fanpage lớn" },
-      { step: "04. Đào Tạo Sàn Sale", name: "Web Luyện Phản Xạ Chốt Cọc 45s", desc: "Giúp sale mới thuộc làu pháp lý, bảng hàng & xử lý chê giá cao" }
+      { step: "BƯỚC 01 • NHÂN HIỆU LÃNH ĐẠO", name: "Phân Thân Số Chủ Doanh Nghiệp", desc: "Tạo video chuyên gia phân tích thị trường mỗi ngày từ văn bản không cần đứng quay" },
+      { step: "BƯỚC 02 • VIDEO DỰ ÁN NHANH", name: "Tự Động Biên Tập & Lồng Tiếng Dự Án", desc: "Ghép giọng thuyết minh truyền cảm và phụ đề sắc nét vào tư liệu quay thực địa" },
+      { step: "BƯỚC 03 • ĐÓN KHÁCH CÓ NHU CẦU", name: "Hệ Thống Phát Hiện Bình Luận Hỏi Mua", desc: "Lọc chính xác khách hàng thật đang tìm dự án/thiết kế trên các cộng đồng ngành" },
+      { step: "BƯỚC 04 • HUẤN LUYỆN ĐỘI KINH DOANH", name: "Cổng Đào Tạo & Luyện Phản Xạ Tư Vấn", desc: "Giúp nhân sự mới nắm vững pháp lý, bảng hàng và tình huống xử lý từ chối" }
     ],
-    bundleIds: ["ceo-ai-avatar-twin", "autonews-voice-marketing", "social-lead-radar", "edtech-o2o-funnel-packaging"]
+    bundleIds: ["executive-digital-twin", "podcast-narrated-video-studio", "high-intent-buyer-detector", "interactive-sales-academy"]
   },
   {
-    id: "mmo_global",
-    tabVi: "🚀 Đội Nhóm MMO • Affiliate • Quốc Tế",
-    tabEn: "🚀 MMO • Affiliate • Cross-Border",
-    headlineVi: "Hạ Tầng Antidetect PC Song Nhân 0đ Phí Tháng, Chuyển Profile Giữ Phiên & Tool 50×",
-    headlineEn: "Dual-Engine Antidetect PC ($0/Mo), Live Session Migrator, Box-Phone & 50× API Tools",
-    impactVi: "Không giới hạn Profile Local 0đ/tháng • Chuyển máy không mất phiên Zalo/FB",
+    id: "multi_account_agency",
+    tabVi: "Đội Kinh Doanh Đa Kênh • Đại Lý",
+    headlineVi: "Hạ Tầng Quản Lý Đa Hồ Sơ Độc Lập 0đ Phí Tháng & Phần Mềm Tốc Độ Cao",
+    impactVi: "Không giới hạn hồ sơ lưu tại máy • Chuyển máy không mất đăng nhập Zalo/FB",
     stages: [
-      { step: "01. Cách Ly Hạ Tầng PC", name: "Antidetect PC Song Nhân (C++ & Chromium)", desc: "Tạo không giới hạn profile lưu Local, cô lập GPU/Canvas/WebRTC & tự đồng bộ GeoIP" },
-      { step: "02. Di Chuyển & Đội Nhóm", name: "Migrate Giữ Phiên & Nén ZIP Kèm Proxy", desc: "Rút nick từ trình duyệt thuê bao sang nhân C++ không cần quét lại QR, chia máy 1-chạm" },
-      { step: "03. Chống Chết Chùm 0đ", name: "Tách Luồng IPv6 / Chia Ca & Radar Sức Khỏe", desc: "Chống quét liên đới kể cả không mua Proxy, tiết kiệm 80% băng thông & tự nghỉ rửa cờ" },
-      { step: "04. Thương Mại Hóa Tool", name: "Gia Công Tool 50× & Whitelabel SaaS", desc: "Đóng gói phần mềm thương hiệu riêng + Cổng thu tiền tự động VietQR nổ 5 giây" }
+      { step: "BƯỚC 01 • TÁCH BIỆT MÔI TRƯỜNG", name: "Trình Duyệt Quản Lý Đa Hồ Sơ PC", desc: "Tạo không giới hạn hồ sơ làm việc độc lập tại máy, xếp hàng chục cửa sổ 1 chạm" },
+      { step: "BƯỚC 02 • PHỐI HỢP ĐỘI NHÓM", name: "Di Chuyển Hồ Sơ Giữ Nguyên Phiên Đăng Nhập", desc: "Đóng gói chuyển máy cho nhân viên giữ nguyên tài khoản Zalo/FB kèm cấu hình mạng" },
+      { step: "BƯỚC 03 • VẬN HÀNH BỀN VỮNG", name: "Lá Chắn Tách Luồng Mạng & Bảo Vệ Tài Khoản", desc: "Ngăn chặn ảnh hưởng liên đới giữa các tài khoản và tiết kiệm 80% lưu lượng mạng" },
+      { step: "BƯỚC 04 • TỰ ĐỘNG HÓA TỐC ĐỘ CAO", name: "Gia Công Phần Mềm Chạy Ngầm & Web SaaS", desc: "Chuyển quy trình lặp lại sang phần mềm siêu nhẹ hoặc đóng gói thương hiệu riêng" }
     ],
-    bundleIds: ["antidetect-browser-suite", "antidetect-profile-migrator-team-sync", "antidetect-zero-proxy-trust-shield", "mobile-to-api-desktop"]
+    bundleIds: ["multi-profile-browser-suite", "profile-session-migrator", "network-account-safety-shield", "high-speed-workflow-software"]
   },
   {
     id: "import_logistics",
-    tabVi: "📦 Nhập Hàng Trung • Kho Vận • Sỉ",
-    tabEn: "📦 Cross-Border Sourcing • Logistics",
-    headlineVi: "Tự Động Hóa Nhập Hàng, Việt Hóa Video Sản Phẩm & Đối Soát Sổ Sách",
-    headlineEn: "Sourcing Calculation, Video Localization & Automated Invoice OCR",
-    impactVi: "Việt hóa 100 video nguồn hàng/ngày • Giảm 80% nhân sự nhập liệu đơn",
+    tabVi: "Nhập Hàng Quốc Tế • Kho Vận",
+    headlineVi: "Tự Động Hóa Nguồn Hàng, Việt Hóa Video Sản Phẩm & Đối Soát Chứng Từ",
+    impactVi: "Việt hóa hàng chục video mẫu/ngày • Giảm 85% thời gian nhập liệu chứng từ",
     stages: [
-      { step: "01. Lấy Tư Liệu Gốc", name: "Tải Hàng Loạt Video & Cloud Quốc Tế", desc: "Tải nguyên kho video mẫu không logo & tài liệu nặng tốc độ tối đa" },
-      { step: "02. Việt Hóa Bán Sỉ", name: "Dịch Video & Đổi Khẩu Hình AI", desc: "Chuyển video tiếng Trung sang giọng Việt tự nhiên để chào sỉ/lẻ ngay" },
-      { step: "03. Quản Lý Vận Đơn", name: "Phần Mềm Tính Giá Vốn & Mã Kiện", desc: "Tự quy đổi tỷ giá, cân nặng, theo dõi hành trình và báo khách qua Zalo" },
-      { step: "04. Kế Toán Tự Động", name: "AI Đọc Phiếu Giao Hàng & Sao Kê", desc: "Chụp ảnh hóa đơn/bill viết tay tự bóc số liệu đổ thẳng vào phần mềm" }
+      { step: "BƯỚC 01 • THU THẬP TƯ LIỆU", name: "Tải Hàng Loạt Video Mẫu & Kho Lưu Trữ", desc: "Tải nguyên kênh video chất lượng gốc không dính logo và tệp dung lượng lớn" },
+      { step: "BƯỚC 02 • BẢN ĐỊA HÓA BÁN SỈ", name: "Dịch Video Đa Ngôn Ngữ & Đồng Bộ Khẩu Hình", desc: "Chuyển video ngoại ngữ sang tiếng Việt tự nhiên giữ nguyên âm sắc người nói" },
+      { step: "BƯỚC 03 • ĐIỀU PHỐI VẬN ĐƠN", name: "Phần Mềm Tính Giá Vốn & Quản Lý Kiện Kho", desc: "Quy đổi tỷ giá, cân khối tự động và gửi thông báo Zalo khi kiện hàng cập bến" },
+      { step: "BƯỚC 04 • ĐỐI SOÁT KẾ TOÁN", name: "Đọc Hóa Đơn, Phiếu Kho & Sao Kê Tự Động", desc: "Chụp ảnh phiếu giao hàng bóc tách ngay từng dòng mặt hàng sang bảng kế toán" }
     ],
-    bundleIds: ["bulk-media-cloud-downloader", "ai-multilingual-video-dubbing", "china-sourcing-logistics-erp", "ai-invoice-accounting-ocr"]
+    bundleIds: ["bulk-media-archive-downloader", "multilingual-video-localization", "crossborder-logistics-system", "automated-invoice-accounting"]
   },
   {
-    id: "sme_academy",
-    tabVi: "💼 Doanh Nghiệp SME • Học Viện",
-    tabEn: "💼 SME Operations • EdTech",
-    headlineVi: "AI Hóa Toàn Bộ Phòng Ban: Kho Tri Thức Mật, Giám Sát Sale & Tổng Đài",
-    headlineEn: "Private Enterprise RAG, Call QA Scoring & Multilingual Voice Hotline",
-    impactVi: "Bảo mật 100% tài liệu nội bộ • Kiểm soát 100% chất lượng cuộc gọi Sale",
+    id: "sme_enterprise",
+    tabVi: "Doanh Nghiệp SME • Học Viện",
+    headlineVi: "Số Hóa Liên Phòng Ban: Kho Tri Thức Nội Bộ, Giám Sát Tư Vấn & Tổng Đài",
+    impactVi: "Bảo mật 100% tài liệu công ty • Kiểm soát 100% chất lượng cuộc gọi tư vấn",
     stages: [
-      { step: "01. Trí Tuệ Nội Bộ", name: "Trợ Lý Tra Cứu Quy Chế & Hợp Đồng", desc: "Chạy trên máy chủ riêng công ty, nhân viên hỏi đáp quy trình trong 2 giây" },
-      { step: "02. Kiểm Soát Chất Lượng", name: "AI Nghe & Chấm Điểm Cuộc Gọi Sale", desc: "Tự động phát hiện nhân viên báo sai giá, bỏ quên khách hoặc thái độ kém" },
-      { step: "03. Chăm Sóc Đa Ngôn Ngữ", name: "Tổng Đài AI Quét QR Dịch 2 Chiều", desc: "Khách quốc tế/nội địa gọi trực tiếp trên web không cần cài ứng dụng" },
-      { step: "04. Liên Thông Dữ Liệu", name: "Tự Động Hóa Liên Phòng Ban", desc: "Đồng bộ tức thì Đơn hàng ↔ Kế toán ↔ Kho ↔ Tin nhắn Zalo ZNS" }
+      { step: "BƯỚC 01 • TRI THỨC NỘI BỘ", name: "Kho Tra Cứu Quy Chế & Hợp Đồng Riêng Tư", desc: "Vận hành trên máy chủ công ty, nhân viên hỏi đáp quy trình kèm trích dẫn trang gốc" },
+      { step: "BƯỚC 02 • KIỂM SOÁT CHẤT LƯỢNG", name: "Chấm Điểm 100% Cuộc Gọi Tư Vấn Tự Động", desc: "Phát hiện sớm cuộc gọi báo sai chính sách, bỏ sót nhu cầu khách và lọc hồ sơ ứng viên" },
+      { step: "BƯỚC 03 • TỔNG ĐÀI ĐA NGÔN NGỮ", name: "Tổng Đài Gọi Trực Tiếp Qua Mã QR Trên Web", desc: "Khách quét mã gọi thẳng không cần cài ứng dụng, hỗ trợ phiên dịch 2 chiều tức thì" },
+      { step: "BƯỚC 04 • LIÊN THÔNG PHÒNG BAN", name: "Đồng Bộ Đơn Hàng ↔ Kho ↔ Kế Toán ↔ Zalo", desc: "Loại bỏ hoàn toàn thao tác chép tay rời rạc, cảnh báo đơn trễ chưa xử lý" }
     ],
-    bundleIds: ["enterprise-private-rag", "ai-hr-call-qa-auditor", "ai-voice-pbx-rag-chatbot", "cross-dept-workflow-sync"]
+    bundleIds: ["private-enterprise-knowledge", "sales-call-quality-auditor", "qr-multilingual-web-hotline", "cross-department-sync-engine"]
   }
-];
-
-window.DMT_RADAR_AXES = [
-  { labelVi: "Video & MV AI", labelEn: "AI Video & MV", score: 98, cat: "ai_media" },
-  { labelVi: "Livestream & TMĐT", labelEn: "Live & E-Com", score: 97, cat: "live_affiliate" },
-  { labelVi: "Zalo CRM & Săn Khách", labelEn: "CRM & Lead Gen", score: 96, cat: "social_crm" },
-  { labelVi: "Antidetect PC & Mobile", labelEn: "Antidetect PC & Mobile", score: 98, cat: "antidetect_mobile" },
-  { labelVi: "Gia Công Tool API 50×", labelEn: "Fast API Tools", score: 98, cat: "custom_re" },
-  { labelVi: "AI Hóa Doanh Nghiệp", labelEn: "Enterprise AI Ops", score: 94, cat: "enterprise_ops" },
-  { labelVi: "Web SaaS & VietQR", labelEn: "SaaS & Billing", score: 97, cat: "saas_web" },
-  { labelVi: "Đội Quân AI 24/7", labelEn: "Multi-Agent 24/7", score: 96, cat: "growth_agent" }
 ];
 
 window.DMT_CURATED_SOLUTIONS = [
-  // ================= 1. AI VIDEO, MV & NHÂN VẬT THƯƠNG HIỆU (6) =================
+  // ================= 1. VIDEO, PHIM THƯƠNG HIỆU & NHÂN VẬT SỐ (8) =================
   {
-    id: "ai-short-drama-studio",
+    id: "brand-short-drama-studio",
     cat: "ai_media",
-    icon: "🎬",
     badge: "Bàn giao Trọn gói",
     badgeType: "hot",
     turnaround: "Lắp đặt 1–2 ngày",
-    titleVi: "Dây Chuyền Phim Ngắn AI Khóa Mặt (Sảng Kịch 2–10 Phút FHD)",
-    titleEn: "Multi-Character FHD AI Short Drama Production Pipeline",
-    painVi: "Thuê đoàn quay tốn 20–50 triệu/tập; chạy quảng cáo trực diện dễ vi phạm chính sách sàn; dùng AI thường thì mỗi cảnh nhảy ra một mặt khác nhau.",
-    summaryVi: "Sản xuất trọn bộ phim tình huống cuốn hút giữ chuẩn 100% gương mặt dàn diễn viên qua 60+ góc máy, lồng tiếng diễn xuất 6 cảm xúc và nhép môi Tiếng Việt tự nhiên với 0đ phí Cloud.",
-    summaryEn: "End-to-end 2–10 min FHD AI short drama pipeline locking 100% cast facial identity across 60+ shots with emotional Vietnamese voice acting at $0 cloud cost.",
-    outcomeVi: "Chi phí <strong>0đ API/tháng</strong> • Khóa chuẩn <strong>100% Khuôn Mặt</strong> (kể cả Trước &amp; Sau thẩm mỹ)",
-    outcomeEn: "<strong>$0 Monthly API</strong> • <strong>100% Face Consistency</strong> • Full HD 1080×1920",
-    flowSteps: ["Kịch bản & 5 ảnh mẫu", "Lồng tiếng 6 cảm xúc", "Dựng 60 cảnh khóa mặt", "Phim FHD + Phụ đề"],
+    titleVi: "Xưởng Sản Xuất Phim Ngắn Thương Hiệu Đồng Bộ Diễn Viên (2–10 Phút)",
+    painVi: "Thuê đoàn quay truyền thống tốn 20–50 triệu mỗi tập và mất nhiều ngày chờ dựng; trong khi các công cụ tạo video phổ thông lại bị biến đổi gương mặt nhân vật ở mỗi cảnh quay.",
+    summaryVi: "Hệ thống sản xuất phim tình huống trọn gói ngay tại doanh nghiệp: giữ nguyên 100% diện mạo dàn diễn viên xuyên suốt 60+ góc máy, giọng thoại diễn xuất giàu cảm xúc và khẩu hình Tiếng Việt tự nhiên với 0đ phí thuê bao.",
+    outcomeVi: "Chi phí <strong>0đ thuê bao tháng</strong> • Đồng nhất <strong>100% Diện Mạo Nhân Vật</strong> qua mọi phân cảnh",
+    flowSteps: ["Kịch bản & Ảnh chân dung mẫu", "Lồng tiếng diễn xuất đa cảm xúc", "Dựng 60+ cảnh đồng bộ mặt", "Xuất phim Full HD + Phụ đề"],
     deliverablesVi: [
-      "Cài đặt trọn bộ phần mềm điều khiển Tiếng Việt chạy trực tiếp trên máy của khách hàng",
-      "Thiết lập Kho Nhân Vật thương hiệu riêng (hỗ trợ cả vai Trước & Sau khi làm đẹp/thẩm mỹ)",
-      "Tự động hòa âm nhạc phim thông minh, đóng phụ đề nổi bật và xuất chuẩn TikTok/Reels/YouTube"
-    ],
-    tags: ["Phim Ngắn Thương Hiệu", "Né Vi Phạm Quảng Cáo", "Khóa Mặt 100%", "0đ Duy Trì"]
+      "Cài đặt trọn bộ giao diện điều khiển Tiếng Việt trực quan ngay trên máy của khách hàng",
+      "Thiết lập Hồ sơ dàn diễn viên riêng của thương hiệu (hỗ trợ cả hình tượng Trước & Sau khi sử dụng dịch vụ)",
+      "Tự động cân bằng nhạc nền điện ảnh, căn chỉnh phụ đề hai dòng rõ nét chuẩn tỷ lệ 9:16 và 16:9"
+    ]
   },
   {
-    id: "ceo-ai-avatar-twin",
+    id: "executive-digital-twin",
     cat: "ai_media",
-    icon: "👔",
-    badge: "Nhu Cầu Cực Nóng",
+    badge: "Xây Nhân Hiệu B2B",
     badgeType: "hot",
     turnaround: "24–48 giờ",
-    titleVi: "Nhân Bản Chủ Doanh Nghiệp / Chuyên Gia Thành Phân Thân Số (AI Twin)",
-    titleEn: "Executive AI Digital Twin for Effortless Personal Branding",
-    painVi: "Sếp/Chuyên gia muốn xây kênh TikTok/Facebook chia sẻ kiến thức để hút khách giá trị cao nhưng quá bận họp hành, ngại đứng trước máy quay học thuộc kịch bản.",
-    summaryVi: "Chỉ cần quay mẫu 2 phút một lần duy nhất: hệ thống nhân bản chính xác gương mặt, thần thái và màu giọng thật của bạn để tự động xuất 5–10 video chuyên gia mỗi ngày chỉ từ văn bản.",
-    summaryEn: "Clones an executive's real face, natural gestures, and authentic voice from a single 2-minute recording to generate daily authority videos from text scripts.",
-    outcomeVi: "Quay mẫu <strong>1 Lần Duy Nhất</strong> • Xuất <strong>10+ Video Nhân Hiệu/Ngày</strong> không cần lên hình",
-    outcomeEn: "<strong>Zero Filming Time</strong> • <strong>10+ Authority Videos/Day</strong> in Your Real Voice &amp; Face",
-    flowSteps: ["Video mẫu 2 phút", "Nhân bản Giọng & Khẩu hình", "Nhập bài viết / Ý tưởng", "Video Chuyên Gia FHD"],
+    titleVi: "Xây Dựng Phân Thân Số Chủ Doanh Nghiệp & Chuyên Gia (Quay Mẫu 1 Lần)",
+    painVi: "Chủ doanh nghiệp muốn xuất hiện đều đặn trên video ngắn để chia sẻ chuyên môn thu hút khách hàng lớn nhưng lịch họp dày đặc, không có thời gian đứng trước máy quay mỗi ngày.",
+    summaryVi: "Chỉ cần quay mẫu 2 phút một lần duy nhất: hệ thống tái tạo chân thực diện mạo, phong thái và âm sắc giọng nói chính chủ để xuất 5–10 video chia sẻ chuyên môn mỗi ngày chỉ từ nội dung văn bản.",
+    outcomeVi: "Quay mẫu <strong>1 Lần Duy Nhất</strong> • Đều đặn <strong>5–10 Video Chuyên Gia/Ngày</strong> không tốn giờ quay",
+    flowSteps: ["Quay mẫu chuẩn 2 phút", "Thiết lập hồ sơ Hình ảnh & Giọng nói", "Nhập nội dung bài chia sẻ", "Xuất video chuyên gia sắc nét"],
     deliverablesVi: [
-      "Hồ sơ Phân thân số độc quyền (Gương mặt + Giọng nói chính chủ) chạy riêng tư 100%",
-      "Đa dạng bối cảnh ngồi phòng làm việc sang trọng, cầm mic podcast hoặc đứng thuyết trình",
-      "Tự động thêm tiêu đề thu hút, hiệu ứng chuyển cảnh và chữ chạy phụ đề chuẩn chỉnh"
-    ],
-    tags: ["Xây Kênh Chủ Doanh Nghiệp", "Phân Thân Số AI", "Không Cần Quay Phim", "Tăng Uy Tín B2B"]
+      "Hồ sơ nhân vật số độc quyền của lãnh đạo, lưu trữ và vận hành riêng tư 100% nội bộ",
+      "Đa dạng bối cảnh văn phòng điều hành, phòng thu trò chuyện hoặc sân khấu thuyết trình",
+      "Tự động trình bày tiêu đề điểm nhấn và phụ đề đồng bộ từng câu chữ"
+    ]
   },
   {
-    id: "ai-mv-karaoke-studio",
+    id: "music-video-vocal-studio",
     cat: "ai_media",
-    icon: "🎤",
-    badge: "Độc Quyền Mới",
+    badge: "Khớp Từng Âm Tiết",
     badgeType: "hot",
     turnaround: "24–48 giờ",
-    titleVi: "Xưởng Sản Xuất MV Ca Nhạc & Ca Sĩ AI Hát Nhép Chuẩn Từng Chữ",
-    titleEn: "AI Music Video & Syllable-Exact Singing Lip-Sync Studio",
-    painVi: "Muốn làm kênh nhạc Cover, ca sĩ ảo hoặc MV vừa lái xe vừa hát nhưng quay thật tốn kém, còn AI thông thường làm mặt bóng nhựa và há miệng lệch nhịp trống.",
-    summaryVi: "Tách lọc giọng hát khô sạch để điều khiển cơ môi khớp từng âm tiết theo bất kỳ bài nhạc MP3 nào, giữ làn da chân thật tự nhiên và tự động chạy chữ Karaoke theo giai điệu.",
-    summaryEn: "Vocal-isolated syllable-accurate singing lip-sync turning portraits and MP3 songs into multi-angle FHD music videos with synchronized Karaoke lyrics.",
-    outcomeVi: "Khớp môi <strong>Từng Âm Tiết</strong> • Da người <strong>Thật Không Bóng Nhựa</strong> • Kèm <strong>Karaoke Tự Động</strong>",
-    outcomeEn: "<strong>Syllable-Exact</strong> Singing • Realistic Skin Pores • Auto Karaoke Lyrics",
-    flowSteps: ["File nhạc MP3 + Ảnh mẫu", "Tách lọc Vocal chuẩn nhịp", "Quay đa góc lái xe/phòng thu", "MV FHD + Chữ Karaoke"],
+    titleVi: "Xưởng Sản Xuất MV Ca Nhạc & Ca Sĩ Số Hát Khớp Chuẩn Từng Nhịp Nhạc",
+    painVi: "Sản xuất video âm nhạc, bản hát lại (cover) hoặc bối cảnh vừa lái xe vừa hát theo cách quay truyền thống rất tốn kém, còn công cụ thông thường làm da nhân vật bóng nhựa và lệch nhịp hát.",
+    summaryVi: "Tách lọc đường giọng hát tinh khiết để điều khiển chuyển động môi khớp chính xác từng âm tiết bài nhạc, giữ chi tiết làn da tự nhiên và tự động trình chiếu lời bài hát Karaoke theo giai điệu.",
+    outcomeVi: "Khớp khẩu hình <strong>Từng Âm Tiết</strong> • Bề mặt da <strong>Chân Thật Tự Nhiên</strong> • Kèm <strong>Lời Bài Hát Tự Động</strong>",
+    flowSteps: ["Bản thu âm + Chân dung ca sĩ", "Phân tích nhịp & Tách giọng hát", "Dựng đa góc lái xe / sân khấu", "Xuất MV hoàn chỉnh + Chữ chạy"],
     deliverablesVi: [
-      "Bối cảnh triệu view: Lái siêu xe đêm mưa thành phố, phòng trà Acoustic, sân khấu ca nhạc",
-      "Khắc phục triệt để lỗi nhòe răng và lỗi da sáp nhựa cho cả ca sĩ Nam lẫn Nữ",
-      "Chuyển giao trọn bộ xưởng tự làm MV không giới hạn hoặc nhận sản xuất MV trọn gói theo bài"
-    ],
-    tags: ["MV Ca Nhạc AI", "Ca Sĩ Ảo", "Hát Nhép Khớp Nhạc", "Xây Kênh Âm Nhạc"]
+      "Bộ bối cảnh thẩm mỹ cao: lái xe dưới phố đêm, phòng trà ấm cúng, sân khấu biểu diễn trực tiếp",
+      "Giữ trọn chi tiết tự nhiên cho cả nhân vật Nam lẫn Nữ, không bị hiện tượng bệt mờ vùng miệng",
+      "Bàn giao trọn gói xưởng tự sản xuất không giới hạn hoặc nhận gia công hoàn thiện theo bài hát"
+    ]
   },
   {
-    id: "ai-multilingual-video-dubbing",
+    id: "realtime-virtual-presenter",
     cat: "ai_media",
-    icon: "🌍",
-    badge: "Bán Hàng Xuyên Biên Giới",
+    badge: "Nhu Cầu Cao 2026",
+    badgeType: "hot",
+    turnaround: "1–2 ngày",
+    titleVi: "Hoán Đổi Diện Mạo & Giọng Nói Thời Gian Thực Cho Phát Trực Tiếp / Video Call",
+    painVi: "Cần lên sóng bán hàng, đào tạo hoặc trò chuyện trực tuyến với hình ảnh đại diện chỉn chu nhưng các ứng dụng phổ thông bị trễ hình, giật khung hoặc biến dạng khi đưa tay ngang mặt.",
+    summaryVi: "Hệ thống chuyển đổi diện mạo và màu giọng trực tiếp ở tốc độ 25–30 khung hình/giây qua ống kính ảo, giữ khung hình mượt mà tự nhiên ngay cả khi đeo kính, xoay nghiêng hoặc cử động tay trước mặt.",
+    outcomeVi: "Xử lý mượt <strong>25–30 Khung Hình/Giây</strong> • Tự nhiên ngay cả khi <strong>Đeo Kính / Chuyển Động Tay</strong>",
+    flowSteps: ["Chọn chân dung đại diện", "Thu hình & giọng trực tiếp", "Chuyển đổi tức thì độ trễ thấp", "Phát lên sóng trực tuyến"],
+    deliverablesVi: [
+      "Cài đặt hoàn chỉnh ống kính ảo Tiếng Việt tương thích ngay với các phần mềm phát sóng và họp trực tuyến",
+      "Tinh chỉnh sẵn ánh sáng da chân thật và đồng bộ âm thanh khớp chuyển động môi"
+    ]
+  },
+  {
+    id: "multilingual-video-localization",
+    cat: "ai_media",
+    badge: "Thương Mại Quốc Tế",
     badgeType: "commercial",
     turnaround: "1–3 ngày",
-    titleVi: "Dịch Video Đa Ngôn Ngữ & Đổi Khẩu Hình Tự Nhiên (Việt ↔ Anh/Trung/Hàn)",
-    titleEn: "AI Video Translation, Voice-Preserving Dubbing & Lip Re-Sync",
-    painVi: "Muốn Việt hóa kho video nguồn hàng Trung Quốc để bán trong nước, hoặc mang video sản phẩm Việt Nam đi bán thị trường Mỹ/Đông Nam Á nhưng thuê phiên dịch lồng tiếng quá đắt.",
-    summaryVi: "Tự động nhận diện lời nói gốc, dịch sang ngôn ngữ đích mượt mà đúng thuật ngữ ngành, giữ nguyên âm sắc người nói và điều chỉnh lại chuyển động môi khớp khít ngôn ngữ mới.",
-    summaryEn: "Translates product and training videos across Vietnamese, Chinese, English, Korean, and Japanese while preserving speaker timbre and re-syncing lip movements.",
-    outcomeVi: "Hỗ trợ <strong>30+ Ngôn Ngữ</strong> • Xử lý nhanh <strong>Hàng Chục Video/Ngày</strong> • Khớp lại khẩu hình",
-    outcomeEn: "<strong>30+ Languages</strong> • Preserves Speaker Voice • Natural Lip Re-Sync",
-    flowSteps: ["Video gốc ngoại ngữ", "Tách chữ & Dịch chuyên ngành", "Nhân bản giọng ngôn ngữ mới", "Đồng bộ lại môi & Xuất file"],
+    titleVi: "Dịch Thuật Video Đa Ngôn Ngữ & Đồng Bộ Lại Khẩu Hình (Việt ↔ Trung/Anh/Hàn)",
+    painVi: "Doanh nghiệp nhập khẩu cần Việt hóa nhanh kho video giới thiệu sản phẩm nước ngoài, hoặc nhà bán hàng Việt muốn đưa video ra thị trường quốc tế nhưng thuê lồng tiếng thủ công quá chậm.",
+    summaryVi: "Tự động chuyển ngữ chuẩn xác thuật ngữ ngành hàng, giữ nguyên màu giọng đặc trưng của người thuyết minh gốc và điều chỉnh lại khẩu hình khớp tự nhiên với ngôn ngữ mới.",
+    outcomeVi: "Hỗ trợ <strong>30+ Ngôn Ngữ</strong> • Bản địa hóa nhanh <strong>Hàng Chục Video/Ngày</strong> • Giữ nguyên nhạc nền gốc",
+    flowSteps: ["Video sản phẩm ngoại ngữ", "Chuyển ngữ chuẩn văn phong ngành", "Tái tạo giọng nói ngôn ngữ đích", "Đồng bộ khẩu hình & Phụ đề mới"],
     deliverablesVi: [
-      "Tự động xóa chữ cứng/phụ đề ngoại ngữ cũ và đóng lại phụ đề mới sắc nét",
-      "Giữ nguyên nhạc nền và tiếng động hiệu ứng của video gốc, chỉ thay phần lời thoại",
-      "Cực kỳ hiệu quả cho dân nhập hàng Trung Quốc, bán hàng Global (Amazon/TikTok US) và Học viện"
-    ],
-    tags: ["Việt Hóa Video Trung", "Bán Hàng Quốc Tế", "Dịch Đổi Khẩu Hình", "Đa Ngôn Ngữ"]
+      "Làm sạch dòng phụ đề ngoại ngữ cũ và trình bày lại phụ đề mới cân đối, dễ đọc",
+      "Bảo toàn âm thanh hiệu ứng sản phẩm của bản gốc, chỉ thay thế mượt mà phần lời thoại"
+    ]
   },
   {
-    id: "code-motion-reels",
+    id: "automated-motion-graphics-factory",
     cat: "ai_media",
-    icon: "⚡",
     badge: "100+ Video / Ngày",
     badgeType: "default",
     turnaround: "1–3 ngày",
-    titleVi: "Xưởng Video Đồ Họa Chuyển Động Tự Động Từ File Excel (0% Bản Quyền)",
-    titleEn: "Automated 1080p Motion-Graphics Video Factory from Spreadsheets",
-    painVi: "Xây kênh Tài chính, Bảng giá vàng/coin, Kiến thức, Tin tức cần đăng đều đặn 30–100 clip/ngày nhưng đội ngũ dựng CapCut thủ công quá tải.",
-    summaryVi: "Hệ thống tự động biến dữ liệu bảng tính/văn bản thành hàng trăm video đồ họa chuyển động 1080p mượt mà với 140+ giao diện hiện đại và kho âm thanh tổng hợp không bao giờ dính bản quyền.",
-    summaryEn: "Turns spreadsheet rows and articles into hundreds of crisp 1080p motion-graphics videos daily with 140+ templates and 100% copyright-safe synthesized audio.",
-    outcomeVi: "Xuất <strong>100+ Video FHD/Ngày</strong> • Chạy nhẹ trên <strong>Máy Tính Văn Phòng</strong> • 0% gậy bản quyền",
-    outcomeEn: "<strong>100+ FHD Clips/Day</strong> • Runs on Standard CPU • 100% Copyright-Safe",
-    flowSteps: ["Bảng nội dung / Giá cả", "Chọn trong 140+ Mẫu đẹp", "Tự dựng Đồ họa + Âm thanh", "Hàng trăm MP4 sẵn sàng đăng"],
+    titleVi: "Xưởng Video Đồ Họa Chuyển Động Tự Động Từ Bảng Tính Excel (Sạch Bản Quyền)",
+    painVi: "Các kênh tin tức thị trường, tài chính, bảng giá, kiến thức chuyên ngành cần xuất bản 30–100 video đồ họa mỗi ngày nhưng dựng thủ công từng clip gây quá tải nhân sự.",
+    summaryVi: "Biến dữ liệu từ bảng Excel hoặc bài viết thành hàng trăm video đồ họa chuyển động 1080p sắc nét với hơn 140 bố cục hiện đại cùng kho hiệu ứng âm thanh tổng hợp sạch bản quyền 100%.",
+    outcomeVi: "Sản xuất <strong>100+ Video 1080p/Ngày</strong> • Vận hành nhẹ trên <strong>Máy Tính Văn Phòng</strong> • 0% lỗi bản quyền",
+    flowSteps: ["Nhập bảng số liệu / Nội dung", "Chọn từ 140+ giao diện thương hiệu", "Tự động kết xuất đồ họa & âm thanh", "Kho video MP4 sẵn sàng đăng tải"],
     deliverablesVi: [
-      "Tùy biến bộ nhận diện màu sắc, logo và phông chữ Tiếng Việt sắc nét riêng cho thương hiệu của bạn",
-      "Kèm công cụ tự cắt khoảng nghỉ/câu nói vấp cho video quay người thật chỉ trong vài giây"
-    ],
-    tags: ["Motion Graphics", "Xây Kênh Tự Động", "Tài Chính & Tin Tức", "Sạch Bản Quyền 100%"]
+      "Thiết lập sẵn bộ màu sắc, biểu trưng và kiểu chữ Tiếng Việt chuẩn nhận diện riêng của doanh nghiệp",
+      "Tặng kèm công cụ tự động cắt bỏ khoảng lặng và câu nói vấp cho video quay người thật"
+    ]
   },
   {
-    id: "viral-outlier-video-cloner",
+    id: "viral-video-remake-studio",
     cat: "ai_media",
-    icon: "🔥",
-    badge: "Xây Kênh Triệu View",
+    badge: "Giữ Chân Người Xem",
     badgeType: "hot",
     turnaround: "1–3 ngày",
-    titleVi: "Xưởng Săn Trend & Đúc Mới 1:1 Video Độc – Lạ Dính Mắt (ASMR, 3D X-Quang, Vật Thể Sống)",
-    titleEn: "Viral Outlier Radar & 1:1 High-Retention AI Short-Video Cloner",
-    painVi: "Làm video người đứng nói thông thường khách lướt qua trong 1 giây; muốn làm các dạng video triệu view quốc tế (Người tí hon nấu ăn ASMR, Giải phẫu 3D X-Quang, Đồ vật biết nói, Camera đêm) nhưng không biết quy trình dựng.",
-    summaryVi: "Hệ thống tự động quét các video đột biến triệu view toàn cầu theo chu kỳ, tự giải phẫu từng khung cảnh – nhịp âm thanh của bản gốc và đúc lại phiên bản mới Full HD mang kịch bản/sản phẩm của bạn.",
-    summaryEn: "Automatically hunts global outlier shorts, decomposes shot-by-shot timing and sound design, and remakes crisp 1080×1920 originals for high-retention channels.",
-    outcomeVi: "Giữ chân người xem <strong>Trên 85%</strong> • Đúc mới <strong>100% Không Dính Bản Quyền</strong>",
-    outcomeEn: "<strong>85%+ Viewer Retention</strong> • 100% Fresh FHD Remake • Automated Trend Radar",
-    flowSteps: ["Radar quét Video đột biến view", "Giải phẫu tự động Cảnh & Âm thanh", "Đúc mới 1:1 chuẩn Full HD", "Kênh triệu view bật kiếm tiền"],
+    titleVi: "Hệ Thống Phân Tích & Sản Xuất Mới 1:1 Các Dòng Video Ngắn Sáng Tạo Đột Biến",
+    painVi: "Video nói chuyện đơn điệu dễ bị người xem lướt qua sau 2 giây đầu; muốn sản xuất các dòng video thu hút cao (Mô hình tí hon, Giải phẫu cắt lớp 3D, Đồ vật nhân hóa) nhưng thiếu quy trình chuẩn.",
+    summaryVi: "Tự động rà soát các mẫu video có tỷ lệ giữ chân cao trên thế giới, bóc tách chi tiết nhịp dựng – bố cục cảnh – thiết kế âm thanh và tái sản xuất phiên bản mới hoàn toàn mang sản phẩm của bạn.",
+    outcomeVi: "Tỷ lệ xem hết video <strong>Vượt Trội</strong> • Sản xuất mới <strong>100% Độc Bản Sắc Nét</strong>",
+    flowSteps: ["Rà soát mẫu video tăng trưởng nóng", "Phân tích chi tiết Nhịp cảnh & Âm thanh", "Tái sản xuất bản mới chuẩn 9:16", "Xuất bản đa kênh thu hút khách hàng"],
     deliverablesVi: [
-      "Bàn giao Trạm duyệt chọn video xu hướng tự động cập nhật định kỳ trong ngày",
-      "Làm chủ các ngách cực hút view trẻ em & quốc tế: Người tí hon ASMR, Mặt cắt 3D X-Quang, Đồ ăn/Đồ vật biểu cảm, Cảnh quay bí ẩn"
-    ],
-    tags: ["Video Triệu View Quốc Tế", "Người Tí Hon ASMR", "Giải Phẫu Video Mẫu", "Bật Kiếm Tiền Đa Kênh"]
+      "Bàn giao bảng tổng hợp ý tưởng video nổi bật cập nhật định kỳ hàng ngày",
+      "Chuẩn hóa sẵn quy trình sản xuất 4 dòng nội dung hút mắt nhất kèm hòa âm sống động"
+    ]
   },
   {
-    id: "virtual-tryon-studio",
+    id: "fashion-virtual-lookbook",
     cat: "ai_media",
-    icon: "👗",
     badge: "Cho Xưởng May & Shop",
     badgeType: "default",
     turnaround: "Lắp đặt trong ngày",
-    titleVi: "Trạm AI Thời Trang: Mặc Thử Đồ Lên Mẫu Ảo & Phóng Nét Ảnh 4K",
-    titleEn: "AI Virtual Garment Try-On & 4K Lookbook Studio",
-    painVi: "Shop quần áo ra mẫu mới liên tục mỗi tuần, thuê mẫu tây/mẫu ta và studio tốn tiền triệu mỗi bộ mà vẫn chậm tiến độ lên sàn.",
-    summaryVi: "Chỉ cần chụp phẳng chiếc váy/áo bằng điện thoại: phần mềm Tiếng Việt 1-chạm tự động mặc bộ đồ đó lên người mẫu AI sang trọng, giữ chuẩn từng nếp gấp vải và tạo clip catwalk cuốn hút.",
-    summaryEn: "Dresses photorealistic AI fashion models with flat-lay garment photos in one click while preserving fabric patterns and generating catwalk lookbook clips.",
-    outcomeVi: "Tiết kiệm <strong>90% Chi Phí Chụp Mẫu</strong> • Nhân viên dùng thành thạo ngay sau <strong>5 Phút</strong>",
-    outcomeEn: "Cuts Photoshoot Budget by <strong>90%</strong> • 5-Minute Staff Onboarding",
-    flowSteps: ["Ảnh chụp quần áo phẳng", "Chọn dáng mẫu & Bối cảnh", "AI mặc đồ chuẩn form vải", "Bộ ảnh 4K + Video dạo phố"],
+    titleVi: "Phòng Thử Đồ Thời Trang Số: Lên Dáng Người Mẫu Từ Ảnh Chụp Phẳng & Nâng Nét 4K",
+    painVi: "Thương hiệu thời trang ra thiết kế mới mỗi tuần, chi phí thuê người mẫu và phòng chụp tốn kém hàng triệu đồng mỗi bộ mà vẫn chậm tiến độ mở bán.",
+    summaryVi: "Chỉ cần chụp phẳng sản phẩm bằng điện thoại: phần mềm Tiếng Việt tự động mặc trang phục lên người mẫu phù hợp, giữ nguyên chất liệu hoa văn vải và xuất kèm đoạn video sải bước tự nhiên.",
+    outcomeVi: "Tiết kiệm <strong>90% Ngân Sách Chụp Mẫu</strong> • Bảo mật <strong>100% Thiết Kế Mới</strong> trước ngày mở bán",
+    flowSteps: ["Ảnh chụp trang phục trải phẳng", "Chọn phong cách mẫu & Không gian", "Tái tạo chuẩn phom dáng & Nếp vải", "Xuất bộ ảnh 4K & Clip chuyển động"],
     deliverablesVi: [
-      "Giao diện Tiếng Việt gọn gàng chạy nội bộ, giữ kín 100% mẫu thiết kế mới trước khi tung ra thị trường",
-      "Tích hợp tính năng khôi phục ảnh mờ, phóng nét 4K cho ảnh sản phẩm TMĐT"
-    ],
-    tags: ["Mặc Thử Đồ AI", "Shop Thời Trang", "Ảnh Mẫu Lookbook", "Tiết Kiệm 90%"]
+      "Phần mềm vận hành nội bộ giúp giữ kín mẫu mã mới, không lo bị sao chép trước khi tung ra sàn",
+      "Tích hợp công cụ làm nét và phục hồi chi tiết ảnh sản phẩm độ phân giải cao"
+    ]
   },
   {
-    id: "deepfake-realtime-webcam",
+    id: "podcast-narrated-video-studio",
     cat: "ai_media",
-    icon: "🎭",
-    badge: "Hot Trend 2026",
-    badgeType: "hot",
-    turnaround: "1–2 ngày",
-    titleVi: "Deepfake AI Thời Gian Thực: Đổi Mặt & Giọng Nói Trên Video Call / Livestream",
-    titleEn: "Real-Time Deepfake AI Face-Swap & Live Voice Changer (30 FPS)",
-    painVi: "Muốn xuất hiện livestream, quay video hoặc họp trực tuyến với diện mạo mẫu ảnh đẹp/nhân vật ảo nhưng các app đổi mặt phổ thông bị giật lag, méo miệng hoặc vỡ hình khi đưa tay chạm mặt/đeo kính.",
-    summaryVi: "Công nghệ hoán đổi khuôn mặt thời gian thực 25–30fps độ trễ siêu thấp ngay trên luồng Camera ảo, tích hợp mặt nạ chống lem tay che mặt/gọng kính và bộ lọc biến đổi giọng nói tự nhiên khớp khẩu hình.",
-    summaryEn: "Ultra-low-latency 30 FPS real-time face swap and voice conversion over virtual webcam feeds, featuring occlusion shielding for hands, hair, and eyewear.",
-    outcomeVi: "Mượt <strong>25–30 FPS Thời Gian Thực</strong> • Không lem khi <strong>Tay Che Mặt / Đeo Kính</strong>",
-    outcomeEn: "Smooth <strong>30 FPS Real-Time</strong> • Zero Artifacts with Hands or Glasses",
-    flowSteps: ["1 Ảnh chân dung mẫu", "Camera thật + Giọng nói của bạn", "AI đổi mặt & giọng tức thì", "Phát trực tiếp qua Camera ảo"],
-    deliverablesVi: [
-      "Cài đặt hoàn chỉnh phần mềm Camera ảo Tiếng Việt kết nối mượt với OBS, TikTok Live, Zoom, Facebook",
-      "Tích hợp bộ khiên bảo vệ răng miệng tự nhiên và giữ chi tiết da thật không bị mờ nhựa"
-    ],
-    tags: ["Deepfake AI Live", "Đổi Mặt Thời Gian Thực", "Camera Ảo Livestream", "Biến Đổi Giọng Nói"]
-  },
-  {
-    id: "ai-podcast-story-channel",
-    cat: "ai_media",
-    icon: "🎙️",
-    badge: "Trend Kênh Kiếm Tiền",
+    badge: "Xây Kênh Chuyên Môn",
     badgeType: "default",
     turnaround: "2–3 ngày",
-    titleVi: "Xưởng Tạo Kênh Podcast, Sách Nói & Review Phim / Kể Chuyện AI Tự Động 100%",
-    titleEn: "100% Automated AI Dual-Voice Podcast, Audiobook & Storytelling Channel Studio",
-    painVi: "Các kênh Podcast đối thoại, tóm tắt sách, kể chuyện đêm khuya và review phim đang lên xu hướng mạnh nhưng thu âm 2 người nói chuyện tung hứng và cắt ghép hình minh họa tốn cả ngày cho 1 tập.",
-    summaryVi: "Nhập 1 đường link bài báo/chủ đề/câu chuyện: AI tự động biên soạn kịch bản đối thoại 2 nhân vật tự nhiên (có tiếng cười, ngập ngừng, ngắt lời), lồng giọng đôi và ghép hình minh họa xuất video hoàn chỉnh.",
-    summaryEn: "Turns any topic or document into an engaging dual-host AI podcast or narrated story video with natural banter, emotional breathing, and synced B-roll visuals.",
-    outcomeVi: "Xuất <strong>Video Podcast 10–30 Phút</strong> chỉ sau vài phút • Giọng đôi <strong>Đối Thoại Tự Nhiên</strong>",
-    outcomeEn: "Produces <strong>10–30 Min Episodes</strong> in Minutes • Natural Dual-Host Banter",
-    flowSteps: ["Chủ đề / Tài liệu gốc", "AI viết kịch bản đối thoại 2 vai", "Lồng giọng cảm xúc + Nhạc nền", "Video Podcast & Phụ đề chuẩn"],
+    titleVi: "Xưởng Sản Xuất Kênh Đối Thoại Podcast, Sách Nói & Video Thuyết Minh Tự Động",
+    painVi: "Muốn phát triển hệ thống kênh trò chuyện chuyên đề, tóm tắt sách hoặc thuyết minh dự án dài 15–30 phút nhưng khâu thu âm hai người tung hứng và biên tập hình ảnh mất cả ngày.",
+    summaryVi: "Từ một chủ đề hoặc tài liệu chuyên môn, hệ thống tự biên tập kịch bản trò chuyện hai vai tự nhiên, phối giọng đối đáp truyền cảm và lồng ghép hình ảnh minh họa xuất thành tập video hoàn chỉnh.",
+    outcomeVi: "Hoàn thiện <strong>Tập Podcast 10–30 Phút</strong> nhanh chóng • Giọng đối thoại <strong>Tung Hứng Tự Nhiên</strong>",
+    flowSteps: ["Tài liệu / Chủ đề đầu vào", "Biên tập kịch bản đối thoại 2 nhân vật", "Phối âm giọng đọc & Nhạc nền", "Ghép hình minh họa & Phụ đề chuẩn"],
     deliverablesVi: [
-      "Hỗ trợ cả Tiếng Việt lẫn Tiếng Anh để làm hệ thống kênh YouTube/Spotify kiếm tiền quảng cáo quốc tế"
-    ],
-    tags: ["Podcast AI Tự Động", "Kênh Kể Chuyện / Sách Nói", "Review Phim Tự Động", "YouTube Automation"]
+      "Hỗ trợ sản xuất cả Tiếng Việt và Tiếng Anh phục vụ phát triển kênh thương hiệu trong nước và quốc tế"
+    ]
   },
 
-  // ================= 2. LIVESTREAM 24/7 & AFFILIATE TMĐT (4) =================
+  // ================= 2. LIVESTREAM 24/7 & THƯƠNG MẠI ĐIỆN TỬ (4) =================
   {
-    id: "ai-livestream-247",
+    id: "autonomous-livestream-host",
     cat: "live_affiliate",
-    icon: "📡",
-    badge: "Bán Chạy Nhất",
+    badge: "Đặt Triển Khai Nhiều",
     badgeType: "hot",
     turnaround: "Lắp đặt trong ngày",
-    titleVi: "Hệ Thống MC AI Livestream Bán Hàng Tự Động Xuyên Đêm 24/7",
-    titleEn: "24/7 Autonomous AI Livestream Host & Instant Comment Closer",
-    painVi: "Thuê MC live tốn 15–25 triệu/tháng, ca khuya (22h–6h sáng) bỏ trống mất khách, nhân viên mới hay lỡ miệng nói từ cấm làm sập phòng Live.",
-    summaryVi: "Nhân vật số lên sóng bền bỉ 24/7: tự thuyết trình giỏ hàng, bắt bình luận khách hỏi giá/size trong chớp mắt và tự dừng kịch bản nền để gọi tên khách tư vấn chốt đơn như người thật.",
-    summaryEn: "Unmanned 24/7 virtual livestream host reading viewer comments in real time, interrupting scripts smoothly to answer sizing/pricing, and enforcing platform compliance.",
-    outcomeVi: "Phản hồi bình luận <strong>&lt; 0.3 giây</strong> • Vận hành <strong>24/7 Không Mệt Mỏi</strong> • Chống quét vi phạm",
-    outcomeEn: "<strong>&lt; 0.3s</strong> Live Comment Reply • <strong>24/7</strong> Shift Coverage • Anti-Ban Shield",
-    flowSteps: ["Khách bình luận phòng Live", "AI hiểu ý & Khóa chuẩn giá", "Ngắt lời tư vấn <0.3 giây", "Giơ ảnh SP & Chốt đơn"],
+    titleVi: "Hệ Thống Nhân Vật Số Trực Livestream Bán Hàng & Giải Đáp Bình Luận 24/7",
+    painVi: "Chi phí thuê nhân sự dẫn chương trình 15–25 triệu/tháng, khung giờ đêm bỏ trống mất lượng lớn khách mua ngẫu hứng, người mới dễ nói nhầm giá hoặc phạm từ khóa hạn chế của sàn.",
+    summaryVi: "Nhân vật đại diện trực sóng bền bỉ 24/7: thuyết trình lần lượt từng mã hàng, nhận diện ngay bình luận hỏi giá/kích cỡ của người xem để tạm dừng kịch bản nền, gọi tên khách và tư vấn chốt đơn tức thì.",
+    outcomeVi: "Phản hồi bình luận <strong>Dưới 0.3 Giây</strong> • Phủ kín <strong>Ca Đêm 24/7</strong> • Tuân thủ từ vựng an toàn sàn",
+    flowSteps: ["Khách để lại bình luận hỏi mua", "Đối chiếu đúng bảng giá & Tồn kho", "Gọi tên khách & Tư vấn tức thì", "Hiển thị thẻ sản phẩm & Thúc đẩy chốt đơn"],
     deliverablesVi: [
-      "Kho 10+ giọng bán hàng Bắc – Trung – Nam truyền cảm hoặc nhân bản giọng thật của chủ shop",
-      "Chốt chặn thông minh tuyệt đối không báo nhầm giá khuyến mãi và tự lọc sạch từ nhạy cảm của sàn",
-      "Hỗ trợ xuất qua Camera ảo trên máy tính hoặc truyền qua cáp phần cứng sang điện thoại phát Live"
-    ],
-    tags: ["Livestream 24/7", "Tự Động Chốt Đơn", "TikTok / Shopee Live", "Giảm Chi Phí Nhân Sự"]
+      "Tích hợp sẵn hơn 10 giọng tư vấn Bắc – Trung – Nam giàu năng lượng hoặc đồng bộ màu giọng riêng của chủ shop",
+      "Cơ chế khóa chuẩn giá bán khuyến mãi (tuyệt đối không báo sai giá) kèm bộ lọc từ ngữ vi phạm chính sách sàn",
+      "Kết nối linh hoạt qua ống kính ảo trên máy tính hoặc truyền tín hiệu sang điện thoại phát sóng"
+    ]
   },
   {
-    id: "affiliate-anti-dedup-factory",
+    id: "affiliate-video-variation-studio",
     cat: "live_affiliate",
-    icon: "🔀",
-    badge: "Vũ Khí Dân Affiliate",
+    badge: "Phủ Sóng Giỏ Hàng",
     badgeType: "hot",
     turnaround: "1–2 ngày",
-    titleVi: "Phần Mềm Nhân Bản & Xào Nấu Hàng Vạn Video Affiliate Không Trùng Lặp",
-    titleEn: "Mass Affiliate Video Remixing & Anti-Deduplication Matrix",
-    painVi: "Xây dàn 20–100 kênh gắn giỏ hàng Affiliate nhưng đăng lại video cũ bị thuật toán sàn quét trùng lặp (Reup) bóp 0 view hoặc tắt quyền kiếm tiền.",
-    summaryVi: "Công cụ trộn thông minh theo công thức 5 phân đoạn (Mở đầu – Nỗi đau – Cận cảnh – Trải nghiệm – Kêu gọi) kết hợp biến thiên vi điểm hình ảnh/âm thanh tạo ra hàng nghìn video độc bản 100%.",
-    summaryEn: "5-slot combinatorial video mixer and perceptual-hash randomizer generating thousands of algorithmically unique affiliate videos from a small clip pool.",
-    outcomeVi: "Tạo <strong>10.000+ Biến Thể Độc Bản</strong> từ 20 clip ngắn • Vượt kiểm duyệt <strong>Trùng Lặp Nội Dung</strong>",
-    outcomeEn: "<strong>10,000+ Unique Variants</strong> • Defeats Reused-Content Throttling",
-    flowSteps: ["Quay 15–20 đoạn clip ngắn", "Trộn tổ hợp 5 khe kịch bản", "Biến thiên mã hình/tiếng/chữ", "Kho nghìn video phủ đa kênh"],
+    titleVi: "Phần Mềm Tổ Hợp & Nhân Bản Hàng Nghìn Video Bán Hàng Không Trùng Lặp",
+    painVi: "Vận hành hệ thống 20–100 kênh vệ tinh gắn giỏ hàng nhưng đăng lại cùng một tệp video bị nền tảng đánh giá nội dung trùng lặp làm giảm lượt tiếp cận.",
+    summaryVi: "Tổ hợp thông minh từ 5 nhóm cảnh quay ngắn (Mở đầu – Vấn đề – Cận cảnh – Trải nghiệm – Kêu gọi) kết hợp làm mới khung hình, nhịp dựng, giọng đọc và tiêu đề tạo ra hàng nghìn video độc bản.",
+    outcomeVi: "Xuất <strong>Hàng Nghìn Biến Thể Độc Bản</strong> từ 20 đoạn quay ngắn • Duy trì <strong>Độ Phân Phối Tự Nhiên</strong>",
+    flowSteps: ["Quay 15–20 đoạn cận cảnh sản phẩm", "Phối trộn tổ hợp 5 mạch kịch bản", "Đa dạng hóa giọng đọc, màu sắc & chữ", "Kho video độc bản phủ hệ thống kênh"],
     deliverablesVi: [
-      "Tự động thay đổi câu tiêu đề mở đầu, màu sắc vi điểm, tốc độ nhịp và lồng giọng đọc đa dạng cho từng bản xuất",
-      "Xuất hàng trăm video mỗi giờ để đội ngũ Affiliate rải đều khắp hệ thống kênh vệ tinh"
-    ],
-    tags: ["Affiliate Shopee/TikTok", "Chống Quét Reup", "Nhân Bản Video", "Xây Dàn Kênh Vệ Tinh"]
+      "Tự động biến tấu tiêu đề thu hút 3 giây đầu và đồng bộ phụ đề mới cho từng phiên bản xuất ra",
+      "Tốc độ xử lý hàng trăm video mỗi giờ, giao diện gọn nhẹ cho đội ngũ cộng tác viên vận hành"
+    ]
   },
   {
-    id: "ecom-competitor-radar",
+    id: "ecommerce-market-monitor",
     cat: "live_affiliate",
-    icon: "📊",
-    badge: "Tình Báo Sàn TMĐT",
+    badge: "Giám Sát Thị Trường",
     badgeType: "commercial",
     turnaround: "2–4 ngày",
-    titleVi: "Hệ Thống Theo Dõi Giá Bán, Doanh Số Đối Thủ & Cảnh Báo Sàn TMĐT",
-    titleEn: "E-Commerce Competitor Price, Flash-Sale & Review Intelligence Bot",
-    painVi: "Đối thủ âm thầm tung mã giảm giá sâu lúc nửa đêm làm đơn của shop bạn tụt dốc, hoặc gian hàng dính đánh giá 1 sao xấu mà không phát hiện kịp để xử lý.",
-    summaryVi: "Trợ lý tự động quét 24/7 các gian hàng đối thủ chỉ định trên sàn: báo động ngay về điện thoại khi đối thủ đổi giá, lên sản phẩm mới bán chạy hoặc khi shop bạn phát sinh đánh giá tiêu cực.",
-    summaryEn: "24/7 automated monitoring of competitor pricing, bestseller velocity, stockouts, and instant negative-review alerts for e-commerce sellers.",
-    outcomeVi: "Cảnh báo biến động giá <strong>Tức Thì Qua Điện Thoại</strong> • Bắt trọn <strong>Sản Phẩm Đang Lên Trend</strong>",
-    outcomeEn: "<strong>Real-Time</strong> Price &amp; Trend Alerts • Instant 1-Star Review Warning",
-    flowSteps: ["Danh sách Shop đối thủ", "Quét tự động Giá & Lượt bán", "Phân tích biến động bất thường", "Báo cáo nóng về Zalo/Tele"],
+    titleVi: "Hệ Thống Theo Dõi Biến Động Giá Đối Thủ, Sản Phẩm Bán Chạy & Cảnh Báo Gian Hàng",
+    painVi: "Đối thủ cạnh tranh tung chương trình giảm giá sâu vào ban đêm khiến doanh số sụt giảm, hoặc gian hàng phát sinh đánh giá tiêu cực nhưng bộ phận chăm sóc không biết kịp thời.",
+    summaryVi: "Theo dõi tự động 24/7 danh sách gian hàng chỉ định trên sàn thương mại điện tử: gửi cảnh báo ngay về điện thoại khi đối thủ đổi giá, lên mã hàng mới tăng trưởng nóng hoặc khi có phản hồi xấu cần xử lý.",
+    outcomeVi: "Cảnh báo biến động <strong>Tức Thì Về Điện Thoại</strong> • Phân tích rõ <strong>Điểm Yếu Sản Phẩm Đối Thủ</strong>",
+    flowSteps: ["Chọn danh sách gian hàng theo dõi", "Giám sát định kỳ Giá bán & Sản lượng", "Phát hiện thay đổi bất thường", "Gửi báo cáo trực tiếp cho Quản lý"],
     deliverablesVi: [
-      "Bảng tổng hợp trực quan so sánh giá bán thực tế sau áp mã giữa shop bạn và 10 đối thủ lớn nhất",
-      "Tự động gom nhóm lý do khách chê ở phần bình luận của đối thủ để bạn cải tiến sản phẩm thắng thế"
-    ],
-    tags: ["Shopee / TikTok Shop", "Theo Dõi Đối Thủ", "Bắt Trend Sản Phẩm", "Bảo Vệ Gian Hàng"]
+      "Bảng đối chiếu trực quan mức giá thực tế sau ưu đãi giữa gian hàng của bạn và nhóm đối thủ chính",
+      "Tổng hợp các phàn nàn phổ biến của người mua ở gian hàng đối thủ để bạn tối ưu sản phẩm vượt lên"
+    ]
   },
   {
-    id: "batch-chain-video-tool",
+    id: "long-video-batch-producer",
     cat: "live_affiliate",
-    icon: "🎞️",
     badge: "Phần mềm Có sẵn",
     badgeType: "commercial",
     turnaround: "Bàn giao 24h",
-    titleVi: "Phần Mềm Tạo Chuỗi Video AI Dài Hàng Loạt Đa Tài Khoản",
-    titleEn: "Multi-Account Batch AI Video Chaining Desktop Software",
-    painVi: "Làm video kể chuyện dài trên các nền tảng tạo video AI phải ngồi canh bấm từng đoạn 5–8 giây và tải về ghép tay cực kỳ mệt mỏi.",
-    summaryVi: "Phần mềm máy tính tự động chia tải nhiều tài khoản chạy hàng trăm cảnh liên tiếp, tự động nối khung hình cuối cảnh trước sang cảnh sau mượt mà và tự động khôi phục khi đứt mạng.",
-    summaryEn: "Desktop queue manager running hundreds of sequential AI video scenes across multiple sessions with seamless frame-to-frame chaining and crash recovery.",
-    outcomeVi: "Treo máy chạy <strong>Hàng Trăm Cảnh Đêm</strong> • Mất mạng <strong>Tự Chạy Tiếp</strong> đúng cảnh đang dở",
-    outcomeEn: "<strong>Hands-Free Overnight Queue</strong> • Resilient State Recovery • Auto MP4 Merge",
-    flowSteps: ["Nhập danh sách kịch bản", "Chia luồng đa tài khoản", "Tự nối cảnh Frame-to-Frame", "Xuất phim dài hoàn chỉnh"],
+    titleVi: "Phần Mềm Sản Xuất & Nối Mạch Chuỗi Video Dài Tự Động Đa Luồng",
+    painVi: "Sản xuất phim hoạt hình, video kể chuyện dài phải ngồi thao tác thủ công từng đoạn ngắn 5–8 giây rồi tải về cắt ghép bằng tay rất mất thời gian.",
+    summaryVi: "Phần mềm máy tính tự động điều phối hàng trăm phân cảnh liên tiếp, nối mượt khung hình cuối cảnh trước sang đầu cảnh sau và tự động chạy tiếp đúng vị trí đang dở nếu gián đoạn mạng.",
+    outcomeVi: "Vận hành tự động <strong>Hàng Trăm Cảnh Qua Đêm</strong> • Gián đoạn mạng <strong>Tự Khôi Phục Chạy Tiếp</strong>",
+    flowSteps: ["Nhập danh sách phân cảnh kịch bản", "Phân bổ xử lý song song đa luồng", "Nối mạch chuyển cảnh liền lạc", "Xuất tệp video dài hoàn chỉnh"],
     deliverablesVi: [
-      "Bàn giao ngay bộ cài đặt trên Windows, giao diện rõ ràng dễ quản lý tiến độ từng cảnh",
-      "Phù hợp hoàn hảo cho các team xây kênh YouTube quốc tế, kênh phim hoạt hình và review sản phẩm"
-    ],
-    tags: ["Xây Kênh YouTube Ngoại", "Nối Cảnh Tự Động", "Chạy Hàng Loạt", "Bàn Giao Ngay 24h"]
+      "Bàn giao bộ cài đặt hoàn chỉnh trên Windows, theo dõi trực quan trạng thái hoàn thành của từng cảnh",
+      "Giải pháp tối ưu cho các đội ngũ xây dựng kênh video dài thị trường quốc tế và phim kể chuyện"
+    ]
   },
 
-  // ================= 3. CHỐT ĐƠN ĐA KÊNH, ZALO CRM & SĂN KHÁCH (5) =================
+  // ================= 3. CHĂM SÓC KHÁCH HÀNG ZALO, FANPAGE & KHAI THÁC DỮ LIỆU (6) =================
   {
-    id: "ai-omnichannel-closer",
+    id: "omnichannel-sales-assistant",
     cat: "social_crm",
-    icon: "💬",
-    badge: "Thay Thế 5 Nhân Viên Trực",
+    badge: "Thay Thế Ca Trực Đêm",
     badgeType: "hot",
     turnaround: "2–4 ngày",
-    titleVi: "Nhân Viên AI Trực Fanpage, Zalo & Web Chốt Đơn 24/7 (Hiểu Ảnh & Thoại)",
-    titleEn: "24/7 Omnichannel AI Sales Closer (Understands Photos & Voice Notes)",
-    painVi: "Khách nhắn tin lúc 11h đêm hỏi giá không ai trả lời là sang mua shop khác; chatbot kịch bản cứng nhắc chỉ biết bấm nút làm khách bực mình thoát ra.",
-    summaryVi: "Trợ lý bán hàng thế hệ mới giao tiếp tự nhiên như nhân viên kỳ cựu: nhìn hiểu ảnh mẫu khách chụp gửi, nghe hiểu tin nhắn thoại, tra cứu đúng tồn kho và khéo léo xin SĐT lên đơn tự động.",
-    summaryEn: "Human-like AI sales rep across Facebook, Zalo, and Web that inspects customer-sent product photos, understands voice notes, checks live stock, and creates orders.",
-    outcomeVi: "Phản hồi <strong>Trong 3 Giây 24/7</strong> • Tăng <strong>35–50% Tỷ Lệ Chốt Đơn</strong> ca tối &amp; cuối tuần",
-    outcomeEn: "<strong>3-Second</strong> 24/7 Response • Lifts After-Hours Conversion by <strong>35–50%</strong>",
-    flowSteps: ["Khách gửi Ảnh / Thoại / Chữ", "AI hiểu nhu cầu & Tra tồn kho", "Tư vấn khéo + Chốt SĐT/Địa chỉ", "Đẩy đơn vào POS / Báo Sale"],
+    titleVi: "Trợ Lý Bán Hàng Trực Fanpage, Zalo & Website 24/7 (Đọc Hiểu Ảnh Khách Gửi)",
+    painVi: "Khách nhắn tin hỏi hàng buổi tối phản hồi chậm là rời sang bên khác; còn kịch bản trả lời tự động kiểu bấm nút máy móc làm khách hàng khó chịu thoát cuộc trò chuyện.",
+    summaryVi: "Trợ lý tư vấn tự nhiên như nhân viên giàu kinh nghiệm: nhận biết đúng mẫu sản phẩm qua bức ảnh khách chụp gửi, nghe hiểu tin nhắn thoại, kiểm tra tồn kho thực tế và khéo léo xin thông tin lên đơn.",
+    outcomeVi: "Phản hồi <strong>Trong 3 Giây 24/7</strong> • Nâng <strong>35–50% Tỷ Lệ Chốt Đơn</strong> ngoài giờ hành chính",
+    flowSteps: ["Khách gửi Ảnh mẫu / Thoại / Tin nhắn", "Nhận diện sản phẩm & Kiểm tra kho", "Tư vấn tự nhiên & Xin SĐT giao hàng", "Đồng bộ đơn về Phần mềm bán hàng"],
     deliverablesVi: [
-      "Huấn luyện riêng theo đúng văn phong, bảng giá và chính sách bảo hành của shop bạn (cam kết không bịa giá)",
-      "Chế độ chuyển giao mượt mà: gặp ca khiếu nại khó tự động gắn thẻ gọi nhân viên thật vào tiếp quản ngay",
-      "Đồng bộ đơn hàng tự động sang Google Sheets, Pancake, Sapo, KiotViet hoặc nhóm điều hành"
-    ],
-    tags: ["AI Chốt Đơn Fanpage", "Hiểu Ảnh Khách Gửi", "Trực Chat 24/7", "Đồng Bộ Phần Mềm Bán Hàng"]
+      "Thiết lập chuẩn xác theo bảng giá, chính sách ưu đãi và văn phong riêng của thương hiệu (không bao giờ báo sai giá)",
+      "Chuyển tiếp thông minh: gặp tình huống bảo hành phức tạp tự động thông báo nhân viên thật vào tiếp nhận",
+      "Đẩy đơn hàng trực tiếp sang Google Sheets, phần mềm quản lý bán hàng hoặc nhóm điều phối nội bộ"
+    ]
   },
   {
-    id: "social-lead-radar",
+    id: "zalo-enterprise-crm",
     cat: "social_crm",
-    icon: "🎯",
-    badge: "Vũ Khí Săn Khách",
-    badgeType: "hot",
-    turnaround: "2–4 ngày",
-    titleVi: "Radar Quét Khách Hàng Tiềm Năng Thời Gian Thực Trên Hội Nhóm & Ads",
-    titleEn: "Real-Time High-Intent Social Lead Mining & Account Safety Radar",
-    painVi: "Giá thầu quảng cáo ngày càng đắt đỏ, trong khi hàng nghìn khách thật đang bình luận tìm mua sản phẩm mỗi giờ trên các hội nhóm/fanpage cùng ngành.",
-    summaryVi: "Hệ thống tự động canh gác các hội nhóm và bài viết mục tiêu 24/7: dùng AI lọc ra đúng bình luận hỏi mua thật (loại bỏ seeder ảo), trích xuất SĐT ẩn và gợi ý câu chào hàng chốt ngay.",
-    summaryEn: "Monitors niche groups and pages in real time, filtering genuine buyer inquiries with AI, extracting obfuscated phone numbers, and protecting account health.",
-    outcomeVi: "Bắt khách nóng <strong>Ngay Phút Đầu Tiên</strong> • Tiết kiệm <strong>70% Chi Phí Tìm Khách</strong> so với chỉ chạy Ads",
-    outcomeEn: "Captures Buyers in <strong>Under 60s</strong> • Cuts Lead Acquisition Cost by <strong>70%</strong>",
-    flowSteps: ["Theo dõi Nhóm & Bài cùng ngành", "AI chấm điểm nhu cầu mua thật", "Tách SĐT & Gợi ý câu tư vấn", "Đổ về Bảng Săn Khách cho Sale"],
-    deliverablesVi: [
-      "Tích hợp lá chắn bảo vệ tài khoản: phát hiện sớm dấu hiệu hạn chế tương tác để tự cho nick nghỉ an toàn",
-      "Chặn tải video thừa giúp tiết kiệm tới 80% dung lượng băng thông Proxy vận hành"
-    ],
-    tags: ["Săn Khách Tự Động", "Quét Bình Luận Mua Hàng", "Lọc SĐT Khách Nóng", "Tiết Kiệm Chi Phí Ads"]
-  },
-  {
-    id: "zalo-crm-automation",
-    cat: "social_crm",
-    icon: "📱",
-    badge: "Quản Trị Đội Sale",
+    badge: "Bảo Vệ Tài Sản Khách",
     badgeType: "commercial",
     turnaround: "3–5 ngày",
-    titleVi: "Hệ Thống Zalo CRM Đa Tài Khoản: Lọc Nhóm VIP & Giữ Tài Sản Khách Hàng",
-    titleEn: "Centralized Multi-Account Zalo CRM, VIP Group Filter & Archive",
-    painVi: "Công ty giao khách cho 10 bạn Sale chăm trên Zalo cá nhân: chủ không kiểm soát được chất lượng tư vấn, tin nhắn khách VIP bị trôi mất, nhân viên nghỉ là mất trắng tệp khách.",
-    summaryVi: "Quản lý tập trung toàn bộ tài khoản Zalo kinh doanh trên một bảng điều khiển duy nhất gắn Proxy riêng: lưu trữ vĩnh viễn lịch sử chat, lọc tin nhắn nhóm quan trọng và chăm khách tự động an toàn.",
-    summaryEn: "Unifies multiple sales Zalo accounts with isolated proxies, full-text Vietnamese chat archiving, VIP group keyword alerts, and zero-session-kick sync.",
-    outcomeVi: "Đồng bộ mượt <strong>Không Đá Văng Zalo Web</strong> • Bảo toàn <strong>100% Dữ Liệu Khách</strong> của công ty",
-    outcomeEn: "<strong>Zero-Kick</strong> Dual Sync • 100% Company-Owned Lead Archive",
-    flowSteps: ["Kết nối dàn Zalo kinh doanh", "Lọc tin Nhóm VIP & Từ khóa", "Lưu trữ & Tìm kiếm tức thì", "Báo nóng Quản lý + Chăm tự động"],
+    titleVi: "Hệ Thống Quản Trị Zalo Kinh Doanh Tập Trung: Lưu Trữ Hội Thoại & Lọc Nhóm VIP",
+    painVi: "Giao khách hàng cho nhiều nhân viên chăm sóc trên tài khoản Zalo riêng lẻ khiến cấp quản lý không nắm được chất lượng tư vấn, tin nhắn khách quan trọng dễ trôi mất và nhân sự nghỉ việc là mất dữ liệu.",
+    summaryVi: "Quản lý tập trung toàn bộ tài khoản Zalo bán hàng trên một giao diện điều hành duy nhất với đường truyền độc lập: lưu trữ toàn vẹn lịch sử trao đổi, lọc từ khóa nhóm VIP và đồng bộ êm ái không làm văng phiên đăng nhập.",
+    outcomeVi: "Đồng bộ ổn định <strong>Không Gián Đoạn Phiên Làm Việc</strong> • Doanh nghiệp giữ <strong>100% Dữ Liệu Khách Hàng</strong>",
+    flowSteps: ["Kết nối danh sách Zalo kinh doanh", "Theo dõi từ khóa Nhóm VIP & Khách lớn", "Lưu trữ & Tra cứu hội thoại tức thì", "Cảnh báo Quản lý & Chăm sóc theo lịch"],
     deliverablesVi: [
-      "Tìm kiếm Tiếng Việt có dấu/không dấu siêu tốc trong hàng trăm nghìn tin nhắn cũ",
-      "Cơ chế giãn nhịp gửi tin nhắn và mô phỏng đang gõ phím tự nhiên, tuân thủ an toàn chống khóa tài khoản"
-    ],
-    tags: ["Zalo CRM Đa Nick", "Chống Mất Tệp Khách", "Lọc Tin Nhắn Nhóm VIP", "Quản Lý Đội Kinh Doanh"]
+      "Tra cứu Tiếng Việt siêu tốc trong hàng trăm nghìn tin nhắn lịch sử để kiểm tra cam kết với khách hàng",
+      "Nhịp gửi tin nhắn tự nhiên, phân quyền rõ ràng cho từng nhân viên phụ trách"
+    ]
   },
   {
-    id: "zalo-auto-marketing-suite",
+    id: "zalo-customer-care-suite",
     cat: "social_crm",
-    icon: "💬",
     badge: "Đặt Hàng Nhiều",
     badgeType: "hot",
     turnaround: "2–4 ngày",
-    titleVi: "Zalo Auto Pro: Kết Bạn SĐT, Kéo Thành Viên Nhóm & Nhắn Tin Chăm Khách Tự Động",
-    titleEn: "Zalo Auto Pro: Smart Friend Requests, Group Outreach & Safe Broadcasts",
-    painVi: "Có danh sách hàng nghìn SĐT khách hàng hoặc muốn kéo khách từ nhóm Zalo cộng đồng sang nhóm riêng của mình nhưng bấm kết bạn và nhắn tin từng người quá chậm, dễ bị khóa tính năng.",
-    summaryVi: "Bộ công cụ tự động hóa Zalo chuyên nghiệp chạy đa tài khoản gắn Proxy riêng: tự lọc SĐT có dùng Zalo, gửi lời mời kết bạn cá nhân hóa, kéo thành viên về nhóm và nhắn tin CSKH theo nhịp điệu an toàn.",
-    summaryEn: "Multi-account Zalo automation suite with dedicated proxies: verifies active Zalo numbers, sends personalized friend requests, invites members, and paces outreach safely.",
-    outcomeVi: "Mỗi nick xử lý <strong>An Toàn Đều Đặn Hàng Ngày</strong> • Tích hợp <strong>Chống Khóa &amp; Giãn Nhịp Thông Minh</strong>",
-    outcomeEn: "<strong>Safe Daily Outreach</strong> • Smart Jitter Pacing &amp; Multi-Account Proxy Isolation",
-    flowSteps: ["Danh sách SĐT / Nhóm nguồn", "Lọc nick hoạt động & Gắn Proxy", "Kết bạn & Nhắn tin giãn nhịp", "Phân loại & Mời vào Nhóm VIP"],
+    titleVi: "Bộ Công Cụ Chăm Sóc & Mở Rộng Kết Nối Khách Hàng Zalo Đa Tài Khoản An Toàn",
+    painVi: "Doanh nghiệp có sẵn danh sách hàng nghìn SĐT khách hàng cần kết nối chăm sóc qua Zalo nhưng thao tác thủ công từng số quá mất thời gian và dễ bị giới hạn tính năng nếu làm dồn dập.",
+    summaryVi: "Tự động kiểm tra SĐT đang sử dụng Zalo, gửi lời chào kết nối cá nhân hóa theo tên khách hàng, phân nhóm thẻ chăm sóc và điều tiết nhịp độ tương tác an toàn trên nhiều tài khoản song song.",
+    outcomeVi: "Mở rộng kết nối <strong>Đều Đặn &amp; An Toàn Mỗi Ngày</strong> • Cá nhân hóa <strong>100% Lời Chào Theo Khách</strong>",
+    flowSteps: ["Danh sách SĐT khách hàng của bạn", "Lọc tài khoản hoạt động & Phân luồng", "Gửi lời chào cá nhân hóa giãn nhịp", "Gắn thẻ phân loại & Chăm sóc định kỳ"],
     deliverablesVi: [
-      "Hỗ trợ kết nối song song nhiều nick Zalo mà không làm đá văng phiên đăng nhập trên điện thoại/máy tính",
-      "Tự động đổi nội dung câu chào theo tên khách và dừng ngay khi phát hiện ngưỡng cảnh báo"
-    ],
-    tags: ["Zalo Auto", "Kết Bạn Hàng Loạt", "Kéo Thành Viên Nhóm", "Nhắn Tin Chăm Khách"]
+      "Vận hành song song nhiều tài khoản gắn đường mạng riêng biệt mà không ảnh hưởng phiên làm việc chính",
+      "Tự động điều chỉnh tốc độ nghỉ thông minh bảo vệ độ bền tài khoản lâu dài"
+    ]
   },
   {
-    id: "fb-auto-nurture-seeding",
+    id: "high-intent-buyer-detector",
     cat: "social_crm",
-    icon: "📘",
-    badge: "Chuẩn Xưởng Nuôi Nick",
+    badge: "Đón Khách Đang Cần Mua",
+    badgeType: "hot",
+    turnaround: "2–4 ngày",
+    titleVi: "Hệ Thống Phát Hiện Khách Hàng Hỏi Mua Thời Gian Thực Trên Cộng Đồng Ngành",
+    painVi: "Chi phí đấu thầu quảng cáo ngày càng cao, trong khi mỗi giờ có hàng trăm khách hàng thật đang để lại bình luận hỏi tìm nhà cung cấp ngay trên các hội nhóm và trang cộng đồng cùng lĩnh vực.",
+    summaryVi: "Theo dõi liên tục 24/7 các cộng đồng mục tiêu của ngành hàng: tự động phân biệt bình luận hỏi mua thật với tài khoản quảng cáo rác, chuẩn hóa thông tin liên hệ và báo ngay cho đội kinh doanh tiếp cận.",
+    outcomeVi: "Tiếp cận người mua <strong>Ngay Trong Phút Đầu</strong> • Giảm <strong>70% Chi Phí Tìm Khách Mới</strong>",
+    flowSteps: ["Chọn danh sách Cộng đồng cùng ngành", "Sàng lọc bình luận có nhu cầu mua thật", "Trích xuất thông tin & Gợi ý lời tư vấn", "Đẩy thẳng về Bảng điều phối Kinh doanh"],
+    deliverablesVi: [
+      "Tích hợp cơ chế tự điều tiết nhịp nghỉ thông minh và tiết kiệm 80% dung lượng mạng vận hành",
+      "Giao diện bảng khách hàng tiềm năng gọn gàng giúp nhân viên gọi tư vấn ngay không trùng chéo"
+    ]
+  },
+  {
+    id: "social-account-nurture-matrix",
+    cat: "social_crm",
+    badge: "Phủ Sóng Cộng Đồng",
     badgeType: "hot",
     turnaround: "2–5 ngày",
-    titleVi: "FB Auto Master: Nuôi Dàn Nick Tự Nhiên, Đăng Reels & Seeding Đẩy Top 1.000+ Nhóm",
-    titleEn: "Facebook Auto Master: 14-Day Account Warming, Reels & Smart Group Seeding",
-    painVi: "Mua hoặc lập dàn nick Facebook chạy bán hàng nhưng vừa đăng bài/đi bình luận là dính checkpoint khóa nick hàng loạt hoặc bị bóp hiển thị xuống đáy.",
-    summaryVi: "Hệ thống tự động hóa Facebook kết hợp trình duyệt sạch & thị giác máy tính: nuôi nick 14 ngày lướt tin/xem video như người thật, đăng bài/Reels tự động biến hóa nội dung và seeding tung hứng đẩy Top.",
-    summaryEn: "Human-mimicking Facebook automation suite: 14-day progressive warming, spin-varied post/Reels publishing, cross-account comment boosting, and moderation avoidance.",
-    outcomeVi: "Tỷ lệ sống <strong>Cao Gấp 5× Tool Thường</strong> • Tự phát hiện <strong>Checkpoint &amp; Nhóm Gắt Để Né</strong>",
-    outcomeEn: "<strong>5× Higher Survival</strong> • Early Penalty Detection &amp; Auto-Blacklist Strict Groups",
-    flowSteps: ["Nạp dàn nick + Proxy riêng", "Chạy quy trình làm ấm 14 ngày", "Đăng bài/Reels biến hóa không trùng", "Tung hứng bình luận & Quét khách"],
+    titleVi: "Hệ Thống Chăm Sóc Hệ Sinh Thái Tài Khoản, Đăng Video Ngắn & Phủ Sóng Cộng Đồng",
+    painVi: "Xây dựng hệ thống tài khoản vệ tinh đăng bài giới thiệu sản phẩm lên các nhóm cộng đồng bằng nội dung sao chép giống nhau dễ bị đánh dấu bài rác hoặc kẹt ở mục chờ duyệt.",
+    summaryVi: "Vận hành quy trình chăm sóc tài khoản tự nhiên 14 ngày như người dùng thật, tự động biên tập mới văn phong từng bài đăng – làm mới hình ảnh và ưu tiên phân phối vào các cộng đồng tương tác tốt nhất.",
+    outcomeVi: "Mỗi bài xuất bản là <strong>1 Phiên Bản Độc Lập</strong> • Thống kê rõ <strong>Nhóm Cộng Đồng Hiệu Quả Cao</strong>",
+    flowSteps: ["Thiết lập tài khoản & Đường mạng riêng", "Quy trình tương tác tự nhiên 14 ngày", "Biên tập đa dạng nội dung & Hình ảnh", "Đăng tải đúng khung giờ & Thống kê duyệt"],
     deliverablesVi: [
-      "Tự động lách từ khóa nhạy cảm, làm mới mã ảnh và xác thực kết quả bài đăng thật từ máy chủ",
-      "Báo cáo rõ nick nào khỏe, nhóm nào dễ duyệt công khai để tập trung khai thác"
-    ],
-    tags: ["FB Auto", "Nuôi Nick Facebook", "Seeding Hội Nhóm", "Đăng Reels Tự Động"]
+      "Báo cáo minh bạch tỷ lệ bài hiển thị thành công tại từng cộng đồng để tập trung nguồn lực đúng chỗ",
+      "Tự động nhận biết các nhóm kiểm duyệt quá khắt khe để chuyển hướng sang nhóm hiệu quả hơn"
+    ]
   },
   {
-    id: "crm-database-reactivation",
+    id: "dormant-customer-reactivation",
     cat: "social_crm",
-    icon: "💎",
-    badge: "Tạo Tiền Từ Data Cũ",
-    badgeType: "hot",
+    badge: "Doanh Thu Từ Tệp Cũ",
+    badgeType: "default",
     turnaround: "2–3 ngày",
-    titleVi: "Hệ Thống AI Đánh Thức Tệp Khách Hàng Cũ Bỏ Quên (Tạo Đơn Không Tốn Ads)",
-    titleEn: "AI Database Reactivation Engine Turning Dormant Leads into Sales",
-    painVi: "Hầu hết shop/phòng khám có sẵn file Excel 2.000–50.000 SĐT khách từng mua hoặc từng hỏi giá nằm im phủ bụi, trong khi hàng ngày vẫn đốt tiền tìm khách lạ mới.",
-    summaryVi: "Phân loại lịch sử mua hàng cũ của từng người và dùng AI soạn thông điệp hỏi thăm cá nhân hóa tự nhiên (không spam rác hàng loạt) để kéo khách cũ quay lại mua tiếp ngay trong tuần đầu.",
-    summaryEn: "Segments dormant customer lists and orchestrates personalized, conversational follow-up sequences across Zalo/SMS to generate zero-ad-spend repeat orders.",
-    outcomeVi: "Khơi thông mỏ vàng <strong>Khách Cũ Sẵn Có</strong> • Chi phí quảng cáo <strong>0 Đồng</strong>",
-    outcomeEn: "Unlocks Immediate Revenue from <strong>Existing Leads</strong> at <strong>$0 Ad Spend</strong>",
-    flowSteps: ["Danh sách SĐT khách cũ", "AI phân nhóm & Cá nhân hóa lời chào", "Gửi giãn nhịp tự nhiên an toàn", "AI phản hồi & Chốt lịch/Đơn mới"],
+    titleVi: "Hệ Thống Đánh Thức Danh Sách Khách Hàng Cũ Bỏ Quên (Tạo Đơn 0đ Quảng Cáo)",
+    painVi: "Hầu hết cửa hàng và phòng khám đều có danh sách hàng nghìn khách từng mua hoặc từng hỏi giá nằm im trong file Excel, trong khi mỗi tháng vẫn phải chi lớn cho quảng cáo tìm người lạ.",
+    summaryVi: "Phân nhóm lịch sử nhu cầu của từng khách cũ và biên soạn lời hỏi thăm tự nhiên, tinh tế (không gửi tin rác đại trà) để khơi gợi nhu cầu quay lại sử dụng dịch vụ ngay trong tuần đầu.",
+    outcomeVi: "Khai thác doanh thu từ <strong>Tài Sản Khách Sẵn Có</strong> • Ngân sách quảng cáo mới <strong>0 Đồng</strong>",
+    flowSteps: ["Danh sách khách từng mua / từng hỏi", "Phân nhóm nhu cầu & Cá nhân hóa lời hỏi thăm", "Gửi chăm sóc giãn nhịp lịch sự", "Tiếp nhận phản hồi & Chốt lịch hẹn mới"],
     deliverablesVi: [
-      "Bộ kịch bản 'Đánh thức khách ngủ đông' tỷ lệ phản hồi cao cho Spa, Nha khoa, Thời trang, Bảo hiểm, BĐS",
-      "Tự động dừng làm phiền ngay khi khách từ chối và chuyển ngay cho Sale khi khách quan tâm"
-    ],
-    tags: ["Khai Thác Khách Cũ", "0đ Quảng Cáo", "Chăm Sóc Cá Nhân Hóa", "Tăng Vòng Đời Khách Hàng"]
+      "Bộ kịch bản chăm sóc lại tỷ lệ phản hồi cao chuyên biệt cho Nha khoa, Spa, Thời trang, BĐS, Giáo dục",
+      "Tự động ngừng làm phiền khi khách chưa có nhu cầu và báo ngay cho nhân viên khi khách quan tâm"
+    ]
   },
   {
-    id: "qr-local-viral-matrix",
+    id: "qr-local-referral-system",
     cat: "social_crm",
-    icon: "📍",
     badge: "Đông Khách Điểm Bán",
     badgeType: "default",
     turnaround: "2–4 ngày",
-    titleVi: "Hệ Thống QR Lan Truyền Địa Phương (Biến Khách Tại Quán Thành Kênh Quảng Cáo)",
-    titleEn: "In-Store QR Viral Check-In & Local Word-of-Mouth Amplifier",
-    painVi: "Mở quán ăn, cafe, tiệm làm tóc, nha khoa, showroom ở mặt phố tốn tiền thuê mặt bằng đắt đỏ nhưng người dân sống ngay bán kính 3km xung quanh vẫn không biết tới.",
-    summaryVi: "Đặt bảng mã QR ưu đãi tại quầy: khách chỉ cần quét mã 3 giây, AI tự động ghép sẵn video/bài review chân thật đẹp mắt để khách bấm đăng chia sẻ lên mạng xã hội, kéo bạn bè quanh khu vực đến quán.",
-    summaryEn: "Tabletop QR system generating ready-to-post AI review clips and localized posts for walk-in customers to unlock instant rewards and drive neighborhood traffic.",
-    outcomeVi: "Mỗi ngày có <strong>30–100 Khách Thật Đăng Bài</strong> giới thiệu quán tới bạn bè cùng khu vực",
-    outcomeEn: "Turns Every Walk-In Customer into a <strong>Local Micro-Ambassador</strong>",
-    flowSteps: ["Khách tại quán quét mã QR", "AI cấp sẵn Video/Bài review riêng", "Khách bấm 1 chạm chia sẻ & Nhận quà", "Bạn bè quanh 3km thấy & Ghé quán"],
+    titleVi: "Hệ Thống Mã QR Lan Truyền Tại Quán: Biến Khách Đến Trải Nghiệm Thành Người Giới Thiệu",
+    painVi: "Cửa hàng ăn uống, salon, phòng khám đầu tư mặt bằng đẹp nhưng cư dân và dân văn phòng trong bán kính 3km xung quanh vẫn chưa biết đến.",
+    summaryVi: "Đặt bảng mã QR nhận quà/ưu đãi ngay tại quầy: khách quét mã trong 3 giây sẽ nhận sẵn đoạn video hoặc bài cảm nhận đẹp mắt không trùng lặp để chia sẻ lên trang cá nhân, kéo bạn bè cùng khu vực ghé quán.",
+    outcomeVi: "Tạo <strong>30–100 Lượt Giới Thiệu Thật/Ngày</strong> từ chính khách hàng đang có mặt tại cơ sở",
+    flowSteps: ["Khách tại cửa hàng quét mã QR", "Hệ thống tạo sẵn Video / Bài chia sẻ riêng", "Khách chia sẻ 1 chạm & Nhận mã ưu đãi", "Bạn bè quanh khu vực biết tới & Ghé quán"],
     deliverablesVi: [
-      "Kho video ngắn/hình ảnh món ăn, không gian quán được AI trộn tự động không khách nào trùng khách nào",
-      "Trang quản trị thống kê số lượt quét, lượt đăng thành công và phát mã voucher tự động"
-    ],
-    tags: ["F&B • Nhà Hàng • Cafe", "Marketing Địa Phương", "Kéo Khách Bán Kính 3km", "QR Lan Truyền"]
+      "Kho hình ảnh và video ngắn về không gian quán được phối trộn tự động cho từng lượt quét",
+      "Trang thống kê lượt quét, lượt chia sẻ thành công và cấp phát phiếu quà tặng tự động"
+    ]
   },
 
-  // ================= 4. ANTIDETECT PC, DI CHUYỂN PROFILE, BOX PHONE & MMO (8) =================
+  // ================= 4. QUẢN LÝ ĐA HỒ SƠ PC, ĐIỆN THOẠI & ĐA KÊNH (6) =================
   {
-    id: "antidetect-browser-suite",
+    id: "multi-profile-browser-suite",
     cat: "antidetect_mobile",
-    icon: "🛡️",
-    badge: "Song Nhân C++ • 0đ Phí Tháng",
+    badge: "0đ Thuê Bao Tháng",
     badgeType: "hot",
-    turnaround: "Bàn giao 24h / Whitelabel 3 ngày",
-    titleVi: "Antidetect PC Pro Song Nhân (C++ Firefox & Chromium 145) — Không Giới Hạn Profile",
-    titleEn: "Dual-Engine Desktop Antidetect Browser (C++ Stealth & Chromium 145 — Unlimited Local Profiles)",
-    painVi: "Thuê trình duyệt ngoại (GoLogin, AdsPower, Multilogin) tốn 2–7 triệu/tháng mà vẫn bị giới hạn số lượng profile, lưu dữ liệu khách trên Cloud bên thứ 3 dễ rò rỉ hoặc sập server không mở được nick, lại hay lộ cờ WebDriver/CDP làm khóa liên hoàn.",
-    summaryVi: "Phần mềm Antidetect PC thế hệ mới tích hợp đồng thời 2 nhân trình duyệt (Nhân C++ chống định danh tầng sâu 0% dấu vết CDP & Nhân Chromium 145 tương thích 100% tiện ích Chrome): tạo không giới hạn Profile lưu Local 100%, kiểm tra Proxy hàng loạt và xếp hàng chục cửa sổ Lưới 1-chạm.",
-    summaryEn: "Desktop dual-engine antidetect suite pairing a C++-patched stealth Firefox engine (0% CDP/WebDriver footprint) with Chromium 145: unlimited local profiles at $0/mo, bulk proxy checker, GeoIP auto-sync, and 1-click multi-window tiling.",
-    outcomeVi: "Tạo <strong>Không Giới Hạn Profile (0đ/Tháng)</strong> • Vượt mượt <strong>Cloudflare / Pixelscan / CreepJS</strong> • Lưu <strong>Local 100%</strong>",
-    outcomeEn: "<strong>Unlimited Profiles ($0/Mo)</strong> • Dual C++ &amp; Chromium 145 Engines • 100% Offline Privacy",
-    flowSteps: ["Nhập lô Tên|Proxy|Nhóm + Cookie", "Chọn Nhân C++ hoặc Chromium 145", "Cô lập GPU/Canvas/WebRTC + GeoIP", "Mở dàn nick & Xếp Lưới 1-chạm"],
+    turnaround: "Bàn giao 24h / Thương hiệu riêng 3 ngày",
+    titleVi: "Trình Duyệt Quản Lý Đa Hồ Sơ Độc Lập Trên PC — Không Giới Hạn Số Lượng Hồ Sơ",
+    painVi: "Thuê phần mềm quản lý nhiều tài khoản của nước ngoài tốn 2–7 triệu/tháng mà vẫn bị giới hạn số hồ sơ, dữ liệu đăng nhập lưu trên đám mây bên thứ ba tiềm ẩn rủi ro gián đoạn công việc.",
+    summaryVi: "Phần mềm quản lý đa tài khoản chuyên nghiệp trên máy tính tích hợp song song 2 chế độ trình duyệt linh hoạt: tạo không giới hạn hồ sơ lưu trữ 100% tại máy nội bộ, kiểm tra đường mạng hàng loạt và sắp xếp hàng chục cửa sổ dạng lưới chỉ với 1 chạm.",
+    outcomeVi: "Tạo <strong>Không Giới Hạn Hồ Sơ (0đ/Tháng)</strong> • Tách biệt <strong>100% Môi Trường</strong> • Lưu trữ <strong>Nội Bộ An Toàn</strong>",
+    flowSteps: ["Nhập danh sách Hồ sơ & Đường mạng", "Tách biệt hoàn toàn thông số môi trường", "Tự đồng bộ Múi giờ & Vị trí theo IP", "Mở đồng loạt & Xếp lưới cửa sổ 1 chạm"],
     deliverablesVi: [
-      "Kiến trúc Song Nhân linh hoạt: Nhân C++ qua mặt các cổng kiểm duyệt gắt nhất (Zalo, FB, TikTok, Amazon, eBay) + Nhân Chromium 145 chạy mượt mọi Extension Chrome",
-      "Giả lập vân tay phần cứng Windows thật: Card đồ họa WebGL (NVIDIA RTX/GTX, AMD, Intel), Canvas, AudioContext, chặn rò IP WebRTC, Font chữ, CPU/RAM và tự đồng bộ Múi giờ theo IP Proxy",
-      "Tự nhận diện mọi chuẩn Proxy (HTTP/HTTPS/SOCKS4/SOCKS5), kiểm tra IP sống & độ trễ ms hàng loạt, nạp Cookie JSON/Netscape, phân nhóm màu sắc và xếp cửa sổ Tile (Lưới) / Cascade (Xếp chồng)",
-      "Bàn giao bản Portable .EXE Tiếng Việt gọn nhẹ có Auto-Update từ xa — hoặc đóng gói Whitelabel Thương Hiệu Riêng (Logo, Tên App, Server cấp/khóa Key theo mã máy) để bạn tự kinh doanh"
-    ],
-    tags: ["Antidetect PC Song Nhân", "Không Giới Hạn Profile", "0đ Thuê Bao Tháng", "Xếp Cửa Sổ Lưới", "Whitelabel Bán Tool"]
+      "Tương thích hoàn hảo cho quản lý dàn tài khoản Zalo, Mạng xã hội, Gian hàng thương mại điện tử trong nước và quốc tế",
+      "Tích hợp kiểm tra tốc độ mạng hàng loạt, phân nhóm màu sắc trực quan theo nhân viên và sắp xếp cửa sổ làm việc gọn gàng",
+      "Bàn giao bản chạy Tiếng Việt gọn nhẹ có cập nhật từ xa — hoặc đóng gói Thương hiệu riêng kèm hệ thống cấp mã bản quyền để bạn tự kinh doanh"
+    ]
   },
   {
-    id: "antidetect-profile-migrator-team-sync",
+    id: "profile-session-migrator",
     cat: "antidetect_mobile",
-    icon: "🔄",
-    badge: "Độc Quyền Chuyển Máy",
+    badge: "Chuyển Máy Không Quét Lại QR",
     badgeType: "hot",
     turnaround: "Bàn giao 24h",
-    titleVi: "Bộ Chuyển Đổi & Di Chuyển Dàn Profile Antidetect PC Giữ Nguyên 100% Đăng Nhập (Zalo / FB)",
-    titleEn: "1-Click Live Antidetect Engine Migrator & Proxy-Embedded Batch ZIP Team Sync",
-    painVi: "Đang nuôi hàng trăm tài khoản Zalo, Facebook, Shopee trên trình duyệt thuê bao cũ (Orbita / GoLogin) muốn cắt phí chuyển sang phần mềm riêng nhưng sợ mất hết phiên đăng nhập phải quét lại hàng trăm mã QR; hoặc khi bàn giao profile sang máy nhân viên phải ngồi gõ lại từng IP Proxy.",
-    summaryVi: "Công cụ chuyển đổi trực tiếp hàng trăm Profile từ nhân Chromium/Orbita sang Antidetect PC nhân C++ giữ sống 100% phiên đăng nhập (Cookies + LocalStorage Zalo/FB/Web), kết hợp cơ chế nén gói Batch ZIP tự nhúng cấu hình Proxy & Vân tay để chuyển sang máy tính mới chỉ trong 1 cú nhấp chuột.",
-    summaryEn: "Automated batch migrator moving live Chromium/Orbita profiles into C++ antidetect profiles with 100% intact Zalo/FB cookies & localStorage (zero QR re-scan), plus metadata-embedded Batch ZIP export/import across staff PCs.",
-    outcomeVi: "Chuyển đổi <strong>Không Cần Quét Lại QR Zalo / 2FA</strong> • Sang máy mới <strong>Tự Khôi Phục 100% Proxy &amp; Vân Tay</strong>",
-    outcomeEn: "<strong>Zero QR Re-Scan</strong> Live Migration • Instant Multi-PC Batch ZIP Restore with Proxies",
-    flowSteps: ["Chọn lô Profile Orbita / Máy cũ", "Rút nguyên vẹn Cookie + LocalStorage", "Nhúng sẵn Proxy & Vân tay vào ZIP", "Máy nhân viên Import 1-chạm chạy ngay"],
+    titleVi: "Bộ Chuyển Đổi & Bàn Giao Hàng Loạt Hồ Sơ Giữ Nguyên 100% Phiên Đăng Nhập Zalo / FB",
+    painVi: "Đang quản lý hàng trăm tài khoản trên nền tảng thuê bao cũ muốn chuyển sang hệ thống tự chủ để cắt chi phí nhưng ngại mất phiên đăng nhập phải quét lại hàng trăm mã QR; hoặc khi giao hồ sơ sang máy nhân viên phải cài lại cấu hình mạng từng cái.",
+    summaryVi: "Công cụ di chuyển hàng loạt hồ sơ sang hệ thống mới giữ nguyên vẹn 100% trạng thái đang đăng nhập (Zalo, Mạng xã hội, Gian hàng), kèm tính năng đóng gói tệp nén nhúng sẵn cấu hình mạng để bàn giao sang máy nhân viên chỉ bằng 1 cú nhấp chuột.",
+    outcomeVi: "Di chuyển <strong>Không Cần Đăng Nhập Lại / Quét QR</strong> • Sang máy mới <strong>Tự Nhận Đủ Cấu Hình Mạng</strong>",
+    flowSteps: ["Chọn lô hồ sơ từ máy cũ", "Bảo toàn nguyên trạng phiên đăng nhập sống", "Đóng gói kèm sẵn thông số đường mạng", "Máy nhân viên nhập 1 chạm làm việc ngay"],
     deliverablesVi: [
-      "Chế độ Batch Migrator tự động rút trọn bộ phiên Zalo Web (chat.zalo.me), Facebook, Google, sàn TMĐT từ hồ sơ cũ bơm thẳng sang hồ sơ nhân C++ mới",
-      "Xuất/Nhập nhiều file ZIP cùng lúc (Smart Batch ZIP): tự động đọc metadata hoặc fallback trích thẳng cấu hình gốc để tạo lại danh sách + Proxy trên máy tính trắng dữ liệu",
-      "Giải pháp hoàn hảo để doanh nghiệp chia ca tài khoản cho đội Sale/CSKH làm việc tại nhà mà không lộ mật khẩu gốc"
-    ],
-    tags: ["Migrate Orbita Sang C++", "Giữ Phiên Zalo Không Quét QR", "Chuyển Máy Tự Nhận Proxy", "Làm Việc Đội Nhóm"]
+      "Chuyển đổi mượt mà hàng trăm tài khoản làm việc trong vài phút mà không làm gián đoạn phiên chat khách hàng",
+      "Giải pháp lý tưởng để doanh nghiệp phân bổ tài khoản cho đội ngũ làm việc từ xa mà không cần tiết lộ mật khẩu gốc"
+    ]
   },
   {
-    id: "antidetect-zero-proxy-trust-shield",
+    id: "network-account-safety-shield",
     cat: "antidetect_mobile",
-    icon: "⚡",
-    badge: "Công Nghệ Mới 2026",
+    badge: "Tiết Kiệm 80% Băng Thông",
     badgeType: "security",
     turnaround: "2–4 ngày",
-    titleVi: "Antidetect PC Network Shield: Chống Quét Chùm 0đ Proxy, Tách Luồng IPv6 & Radar Sức Khỏe Nick",
-    titleEn: "Zero-Proxy IPv6 Per-Profile Isolation, C++ Network Shield & 24/7 Account Trust Engine",
-    painVi: "Nuôi dàn 50–300 tài khoản trên PC tốn hàng triệu tiền gia hạn Proxy dân cư mỗi tháng, hoặc dùng chung mạng văn phòng bị thuật toán phát hiện trùng IP đánh gậy hạn chế tính năng / bóp tương tác ngầm (Shadowban) cả dàn mà không hề hay biết.",
-    summaryVi: "Tầng phòng thủ mạng nâng cao cho Antidetect PC: tự động tách riêng địa chỉ IPv6 nhà mạng độc lập cho từng Profile (0ms độ trễ), chia ca luân phiên chống trùng IP tương tác chéo, lắng nghe gói tin ngầm 0% dấu vết DOM/CDP để bắt cảnh báo sớm trong 0.1 giây và tự cho nick nghỉ dưỡng phục hồi.",
-    summaryEn: "Advanced PC antidetect network layer featuring 0-cost per-profile IPv6 /64 binding, anti-same-IP cohort scheduling, zero-CDP network penalty detection in 0.1s, auto-rehab cooldowns, and 80% proxy bandwidth savings.",
-    outcomeVi: "Chống khóa chùm <strong>0đ Chi Phí Proxy</strong> • Tiết kiệm <strong>80% Băng Thông 4G/Dân Cư</strong> • Bắt phạt ngầm <strong>0.1 Giây</strong>",
-    outcomeEn: "<strong>$0-Proxy</strong> Cohort &amp; IPv6 Isolation • <strong>80% Bandwidth Saved</strong> • 0.1s Early Penalty Shield",
-    flowSteps: ["Tách đuôi IPv6 riêng / Chia ca IP", "Khiên C++ 0% dấu vết DOM/CDP", "Radar bắt hạn chế ngầm trong 0.1s", "Tự chuyển chế độ Nghỉ rửa cờ an toàn"],
+    titleVi: "Lá Chắn Tách Luồng Mạng Độc Lập, Chia Ca Chống Liên Đới & Giám Sát Sức Khỏe Tài Khoản",
+    painVi: "Vận hành 50–300 tài khoản tốn kém chi phí gia hạn đường mạng riêng hàng tháng, hoặc dùng chung mạng văn phòng dễ bị nền tảng nhận diện trùng địa chỉ dẫn đến hạn chế hiển thị hàng loạt.",
+    summaryVi: "Tầng điều phối mạng thông minh cho máy tính: tách luồng địa chỉ mạng riêng biệt cho từng hồ sơ, xếp lịch chia ca tự động ngăn hai tài khoản trùng mạng tương tác chéo và phát hiện sớm dấu hiệu giảm tương tác để tự chuyển sang chế độ nghỉ phục hồi.",
+    outcomeVi: "Ngăn chặn <strong>Hạn Chế Liên Đới Giữa Các Hồ Sơ</strong> • Tiết kiệm <strong>80% Lưu Lượng Mạng Tính Phí</strong>",
+    flowSteps: ["Tách luồng mạng riêng & Chia ca thông minh", "Khóa tương tác trùng lặp cùng địa chỉ", "Theo dõi chỉ số an toàn tài khoản 24/7", "Tự động điều tiết nhịp nghỉ dưỡng an toàn"],
     deliverablesVi: [
-      "Bộ 3 cơ chế chống chết chùm 0đ: Tách riêng IPv6 /64 nhà mạng cho từng Profile + Chia ca thông minh trên cùng đường mạng + Khóa cứng 2 nick trùng IP không tương tác chung 1 bài",
-      "Chấm điểm độ tin cậy tài khoản (Trust Score 24/7): phát hiện sớm cảnh báo hành vi tự động hoặc bóp hiển thị để tự động chuyển sang chế độ lướt đọc phục hồi (Auto-Rehab)",
-      "Tích hợp bộ lọc chặn luồng video nền dư thừa giúp máy mở nhiều cửa sổ nhẹ tênh và tiết kiệm tới 80% dung lượng gói Proxy tính theo GB"
-    ],
-    tags: ["Chống Quét Chùm 0đ Proxy", "Tách IPv6 Từng Profile", "0% Dấu Vết CDP", "Tiết Kiệm 80% Băng Thông"]
+      "Cơ chế lọc bỏ luồng tải video nền không cần thiết giúp mở hàng chục cửa sổ vẫn nhẹ máy và giảm 80% cước dung lượng mạng",
+      "Bảng theo dõi trạng thái sức khỏe từng tài khoản rõ ràng, trực quan cho người quản lý"
+    ]
   },
   {
-    id: "boxphone-android-automation",
+    id: "physical-phone-farm-controller",
     cat: "antidetect_mobile",
-    icon: "📲",
     badge: "Phần cứng + Phần mềm",
     badgeType: "hot",
     turnaround: "3–7 ngày",
-    titleVi: "Hệ Thống Điều Khiển Dàn Điện Thoại Android & Box Phone Không Cần Root",
-    titleEn: "Rootless Physical Android Box-Phone Farm & Natural Touch Controller",
-    painVi: "Giả lập trên PC dễ bị quét chặn, còn điều khiển điện thoại qua phần mềm chiếu màn hình thông thường để lộ dấu vết thao tác máy móc làm giảm tương tác kênh.",
-    summaryVi: "Điều phối đồng loạt 20–200 máy Android thật không cần can thiệp Root: kết hợp AI đọc hiểu giao diện thông minh và tín hiệu chạm vuốt phần cứng tự nhiên y hệt ngón tay người dùng.",
-    summaryEn: "Orchestrates physical Android phone farms without root using Vision-AI screen navigation and hardware-grade natural touch input signals.",
-    outcomeVi: "An toàn <strong>Không Cần Root Máy</strong> • Tín hiệu chạm <strong>Chuẩn Phần Cứng</strong> • Không sợ App đổi giao diện",
-    outcomeEn: "<strong>100% Rootless</strong> • Hardware-Authentic Touch • Layout-Change Resilient",
-    flowSteps: ["Kết nối dàn Box Phone / Máy thật", "AI nhìn hiểu màn hình trực tiếp", "Truyền thao tác chạm tự nhiên", "Tự động nuôi kênh & Đăng bài"],
+    titleVi: "Hệ Thống Điều Phối Tập Trung Dàn Điện Thoại Android Thật & Hộp Điện Thoại (Box Phone)",
+    painVi: "Phần mềm giả lập trên máy tính dễ bị các nền tảng video ngắn hạn chế phân phối, trong khi thao tác tay trên từng chiếc điện thoại vật lý lại tốn quá nhiều nhân công.",
+    summaryVi: "Điều khiển đồng bộ 20–200 thiết bị Android vật lý nguyên bản (không cần can thiệp sâu hệ điều hành): nhận diện giao diện màn hình thông minh kết hợp tín hiệu chạm vuốt tự nhiên trên một bàn điều khiển trung tâm.",
+    outcomeVi: "Giữ nguyên <strong>Thiết Bị Nguyên Bản An Toàn</strong> • Thao tác chạm <strong>Tự Nhiên Chuẩn Xác</strong>",
+    flowSteps: ["Kết nối dàn điện thoại / Box Phone", "Nhận diện bố cục ứng dụng thông minh", "Thực thi kịch bản chạm vuốt tự nhiên", "Lên lịch đăng tải & Chăm kênh tập trung"],
     deliverablesVi: [
-      "Tư vấn giải pháp nhân bản không gian ứng dụng sạch (đã gỡ bỏ hoàn toàn mã thu thập dữ liệu ngầm)",
-      "Bảng điều khiển trung tâm trên máy tính giao việc theo lịch trình cho từng máy hoặc cả dàn máy"
-    ],
-    tags: ["Box Phone Farm", "Android Không Root", "Nuôi Kênh TikTok/Reels", "Tín Hiệu Phần Cứng"]
+      "Thiết lập phân vùng ứng dụng độc lập sạch sẽ trên từng máy kèm bảng giao việc theo lịch trình trực quan",
+      "Tự thích ứng linh hoạt khi ứng dụng thay đổi nhẹ vị trí nút bấm mà không bị treo quy trình"
+    ]
   },
   {
-    id: "mobile-isolated-spaces-pro",
+    id: "mobile-multi-space-pro",
     cat: "antidetect_mobile",
-    icon: "🧬",
-    badge: "Mới Cập Nhật",
+    badge: "Tiết Kiệm Thiết Bị",
     badgeType: "hot",
     turnaround: "2–5 ngày",
-    titleVi: "Hệ Thống Đa Không Gian Độc Lập Cấp Sâu Trên Điện Thoại Thật (Multi-Space Pro)",
-    titleEn: "Deep Hardware-Isolated Multi-Space Environment on Real Smartphones",
-    painVi: "Một chiếc điện thoại thật chỉ đăng nhập được vài tài khoản là đầy hoặc bị ứng dụng phát hiện dùng chung thiết bị đánh dấu liên đới.",
-    summaryVi: "Biến 1 chiếc điện thoại vật lý thành hàng chục thiết bị độc lập hoàn toàn về định danh phần cứng, cảm biến, mạng riêng và phân vùng dữ liệu — chuyển đổi không gian trong 1 chạm siêu mượt.",
-    summaryEn: "Partitions a single physical smartphone into dozens of deeply isolated hardware-identity spaces with independent network routing and 1-tap profile switching.",
-    outcomeVi: "1 Điện thoại thay thế <strong>20–50 Máy Lẻ</strong> • Tách biệt <strong>100% Định Danh Thiết Bị</strong>",
-    outcomeEn: "1 Phone Replaces <strong>20–50 Devices</strong> • 100% Deep Identity Isolation",
-    flowSteps: ["Điện thoại Android vật lý", "Tạo hàng chục Không gian riêng", "Độc lập Thông số máy & Proxy", "Chuyển đổi & Nuôi nick an toàn"],
+    titleVi: "Hệ Thống Đa Không Gian Làm Việc Độc Lập Trên Điện Thoại Thật (1 Máy Thay Hàng Chục Máy)",
+    painVi: "Đầu tư hàng chục chiếc điện thoại rời để vận hành nhiều tài khoản bán hàng vừa tốn hàng chục triệu đồng tiền máy, vừa cồng kềnh dây sạc và khó sao lưu khi hỏng thiết bị.",
+    summaryVi: "Phân chia 1 chiếc điện thoại vật lý thành hàng chục không gian làm việc hoàn toàn tách biệt về môi trường thiết bị, vùng lưu trữ dữ liệu và đường mạng riêng — chuyển đổi qua lại chỉ trong 1 chạm kèm sao lưu an toàn.",
+    outcomeVi: "1 Thiết bị thay thế <strong>20–40 Điện Thoại Rời</strong> • Tách biệt <strong>100% Dữ Liệu &amp; Đường Mạng</strong>",
+    flowSteps: ["Thiết bị điện thoại vật lý", "Khởi tạo hàng chục Không gian riêng biệt", "Gắn đường mạng riêng cho từng Không gian", "Chuyển đổi 1 chạm & Sao lưu khôi phục nhanh"],
     deliverablesVi: [
-      "Cài đặt trọn gói hệ thống quản lý Không gian độc lập kèm giao diện chuyển đổi nhanh 1 chạm",
-      "Giúp tiết kiệm hàng chục triệu đồng tiền mua thêm điện thoại và tủ nguồn cồng kềnh"
-    ],
-    tags: ["Đa Không Gian Độc Lập", "Tiết Kiệm Tiền Mua Máy", "Cách Ly Tầng Sâu", "Nuôi Nick Bền Vững"]
+      "Bàn giao hệ thống quản lý không gian Tiếng Việt mượt mà, tiết kiệm lớn chi phí đầu tư tủ máy vật lý",
+      "Tích hợp tính năng đóng băng sao lưu trạng thái tài khoản giúp khôi phục nhanh khi cần chuyển máy"
+    ]
   },
   {
-    id: "multi-group-seeding-matrix",
+    id: "bulk-media-archive-downloader",
     cat: "antidetect_mobile",
-    icon: "🌐",
-    badge: "Phủ Sóng Cộng Đồng",
-    badgeType: "default",
-    turnaround: "2–4 ngày",
-    titleVi: "Hệ Thống Đăng Bài & Tương Tác Chéo Thông Minh Trên 1.000+ Hội Nhóm",
-    titleEn: "AI-Varied Multi-Group Publishing & Cross-Account Engagement Matrix",
-    painVi: "Đi đăng bài bán hàng vào các hội nhóm bằng nội dung copy-paste giống hệt nhau bị đánh dấu spam xóa bài ngay, hoặc đăng nhầm vào nhóm duyệt gắt nằm chờ vô ích.",
-    summaryVi: "Tự động viết lại biến hóa nội dung và làm mới thông số bức ảnh trước mỗi lần đăng, tự động ghi nhớ né các nhóm kiểm duyệt gắt và phối hợp tung hứng bình luận đẩy bài lên đầu nhóm.",
-    summaryEn: "Rewrites post copy and refreshes image hashes uniquely per group, auto-blacklists strict moderation groups, and coordinates natural cross-account engagement.",
-    outcomeVi: "Mỗi bài đăng là <strong>1 Nội Dung Độc Bản</strong> • Tự lọc ra danh sách <strong>Nhóm Mỏ Vàng Dễ Duyệt</strong>",
-    outcomeEn: "<strong>Zero Duplicate Spam</strong> • Auto-Ranks High-Conversion Groups",
-    flowSteps: ["Ý tưởng bài bán hàng gốc", "AI biến hóa Chữ & Làm mới Ảnh", "Đăng rải đều + Tự né nhóm gắt", "Tương tác chéo đẩy bài lên Top"],
-    deliverablesVi: [
-      "Báo cáo trực quan tỷ lệ bài được duyệt công khai so với bài chờ duyệt ở từng hội nhóm",
-      "Quy trình khởi động làm ấm tài khoản 14 ngày an toàn chuẩn xưởng chuyên nghiệp"
-    ],
-    tags: ["Phủ Sóng Hội Nhóm", "Seeding Đẩy Top Bài", "AI Biến Hóa Nội Dung", "Bán Hàng Cộng Đồng"]
-  },
-  {
-    id: "bulk-media-cloud-downloader",
-    cat: "antidetect_mobile",
-    icon: "📥",
     badge: "Bàn Giao Nhanh 24h",
     badgeType: "default",
     turnaround: "Bàn giao 24h",
-    titleVi: "Bộ Công Cụ Tải Nguyên Kênh Video Không Logo & Kho Đám Mây Quốc Tế",
-    titleEn: "Watermark-Free Bulk Channel Downloader & Cloud Drive Accelerator",
-    painVi: "Cần tải cả trăm video mẫu từ kênh nước ngoài về làm tư liệu mà tải lẻ từng link quá lâu; tải file thiết kế/model nặng từ các ổ đám mây Trung Quốc bị bóp tốc độ chờ cả ngày.",
-    summaryVi: "Quét và tải trọn bộ video/ảnh chất lượng gốc của cả trang chỉ bằng 1 cú nhấp chuột, kết hợp trình tăng tốc tải 16 luồng trực tiếp từ các kho lưu trữ quốc tế giữ nguyên cây thư mục.",
-    summaryEn: "One-click watermark-free bulk social channel downloader paired with a 16-thread direct download accelerator for major Asian and global cloud drives.",
-    outcomeVi: "Tải <strong>16 Luồng Tối Đa Băng Thông</strong> • Nguyên gốc <strong>Không Dính Logo</strong> • Giữ chuẩn thư mục",
-    outcomeEn: "<strong>16-Thread Max Speed</strong> • Original Quality No Watermark • Folder Tree Intact",
-    flowSteps: ["Dán link Kênh hoặc Kho lưu trữ", "Quét toàn bộ danh sách file gốc", "Tăng tốc tải 16 luồng song song", "Lưu gọn gàng theo đúng thư mục"],
+    titleVi: "Bộ Công Cụ Tải Trọn Kênh Video Gốc Không Dính Logo & Tăng Tốc Tải Kho Đám Mây Quốc Tế",
+    painVi: "Đội ngũ sáng tạo cần tải hàng trăm video mẫu từ kênh nước ngoài về nghiên cứu nhưng lưu từng link rất lâu; tải tệp thiết kế lớn từ các ổ lưu trữ quốc tế thường bị bóp băng thông chờ cả ngày.",
+    summaryVi: "Quét và tải trọn bộ kho video/hình ảnh độ phân giải gốc của cả kênh chỉ với 1 thao tác, kết hợp trình tải đa luồng tốc độ tối đa từ các nền tảng lưu trữ quốc tế giữ nguyên cấu trúc thư mục.",
+    outcomeVi: "Tải song song <strong>16 Luồng Tối Đa Đường Truyền</strong> • Chất lượng gốc <strong>Sạch Logo Đè</strong>",
+    flowSteps: ["Dán liên kết Kênh hoặc Thư mục lưu trữ", "Quét danh sách toàn bộ tệp gốc", "Tăng tốc tải 16 luồng đồng thời", "Tự sắp xếp đúng cây thư mục trên máy"],
     deliverablesVi: [
-      "Giao diện Tiếng Việt dễ dùng kèm tiện ích trình duyệt bắt link trực tiếp không giới hạn số lượng",
-      "Tự động nối file dung lượng lớn khi rớt mạng mà không phải tải lại từ đầu"
-    ],
-    tags: ["Tải Nguyên Kênh Video", "Tải Tài Nguyên Quốc Tế", "Không Watermark", "Đa Luồng Siêu Tốc"]
+      "Phần mềm Tiếng Việt gọn nhẹ, tự động nối tiếp tệp dung lượng lớn nếu rớt mạng giữa chừng"
+    ]
   },
   {
-    id: "tiktok-threads-auto-matrix",
+    id: "short-video-multichannel-publisher",
     cat: "antidetect_mobile",
-    icon: "📱",
-    badge: "Trend Đa Kênh 2026",
+    badge: "Phủ Đa Nền Tảng",
     badgeType: "hot",
     turnaround: "2–4 ngày",
-    titleVi: "Auto Phủ Sóng TikTok, Threads & YouTube Shorts Đa Tài Khoản (Kéo Traffic Về Zalo)",
-    titleEn: "Multi-Account TikTok, Threads & Shorts Auto-Publisher & Traffic Funnel",
-    painVi: "Muốn phủ thương hiệu đồng thời trên TikTok, Threads và YouTube Shorts bằng 10–50 kênh vệ tinh nhưng nhân sự ngồi đăng tay, trả lời bình luận và gắn link dẫn khách về Zalo quá mất sức.",
-    summaryVi: "Tự động lên lịch đăng video ngắn đa nền tảng theo khung giờ vàng, nuôi độ tin cậy kênh tự nhiên và tự động trả lời bình luận điều hướng khách hàng quan tâm sang Zalo hoặc giỏ hàng.",
-    summaryEn: "Cross-platform short-video scheduler and multi-account engagement engine driving automated comment replies toward your sales funnel or Zalo group.",
-    outcomeVi: "Phủ sóng <strong>3 Nền Tảng Đồng Thời</strong> • Tự động <strong>Điều Hướng Khách Về Zalo / Giỏ Hàng</strong>",
-    outcomeEn: "<strong>3-Platform Reach</strong> • Automated Bio/Comment Funnel Traffic Routing",
-    flowSteps: ["Kho video ngắn đã chuẩn bị", "Chia lịch đăng giờ vàng đa kênh", "Tương tác nuôi kênh tự nhiên", "Ghim bình luận kéo khách về Zalo"],
+    titleVi: "Hệ Thống Lên Lịch Phủ Sóng Video Ngắn Đa Nền Tảng & Điều Hướng Khách Về Zalo",
+    painVi: "Doanh nghiệp muốn xuất hiện đồng bộ trên cả 3 nền tảng video ngắn lớn nhất với hàng chục kênh vệ tinh nhưng nhân sự ngồi đăng tay và ghim bình luận từng kênh quá tốn công.",
+    summaryVi: "Quản lý lịch xuất bản video ngắn đồng loạt theo khung giờ vàng trên nhiều nền tảng, duy trì tương tác tự nhiên và tự động phản hồi bình luận hướng dẫn khách hàng quan tâm kết nối về Zalo tư vấn.",
+    outcomeVi: "Phủ thương hiệu <strong>3 Nền Tảng Cùng Lúc</strong> • Tự động <strong>Dẫn Luồng Khách Quan Tâm Về Zalo</strong>",
+    flowSteps: ["Kho video ngắn đã biên tập", "Lên lịch đăng khung giờ vàng đa kênh", "Duy trì tương tác kênh tự nhiên", "Phản hồi bình luận dẫn khách về phễu tư vấn"],
     deliverablesVi: [
-      "Quản lý tập trung lịch sử đăng bài, lượt xem và các kênh vệ tinh đang lên xu hướng trên một màn hình"
-    ],
-    tags: ["TikTok Auto", "Threads Auto", "Kéo Traffic Về Zalo", "Dàn Kênh Vệ Tinh"]
+      "Bảng theo dõi tổng hợp lịch đăng, hiệu suất lượt xem và các video đang tăng trưởng tốt trên một màn hình"
+    ]
   },
 
-  // ================= 5. GIA CÔNG TOOL API 50× & PHẦN MỀM RIÊNG (4) =================
+  // ================= 5. GIA CÔNG PHẦN MỀM TỐC ĐỘ CAO & ỨNG DỤNG RIÊNG (4) =================
   {
-    id: "mobile-to-api-desktop",
+    id: "high-speed-workflow-software",
     cat: "custom_re",
-    icon: "⚙️",
-    badge: "Đặt Hàng Nhiều Nhất",
+    badge: "Đặt Thiết Kế Nhiều Nhất",
     badgeType: "hot",
     turnaround: "3–7 ngày",
-    titleVi: "Chuyển Đổi Mọi Thao Tác Trên App/Web Thành Phần Mềm Chạy Ngầm Siêu Tốc",
-    titleEn: "Custom High-Speed Direct-Protocol Desktop Automation (50× Faster)",
-    painVi: "Nhân viên phải click lặp đi lặp lại trên web hoặc treo 10 cửa sổ giả lập Android ngốn sạch RAM chỉ để canh đơn, tra cứu mã, đặt lịch hay đồng bộ dữ liệu.",
-    summaryVi: "Giải phẫu luồng truyền tải dữ liệu ngầm để đúc thành phần mềm máy tính gọn nhẹ: xử lý trực tiếp hàng trăm tài khoản/tác vụ mỗi giây dưới nền mà không cần bật trình duyệt hay giả lập.",
-    summaryEn: "Transforms slow UI/emulator workflows into sleek native Windows applications executing hundreds of concurrent tasks directly at network speed.",
-    outcomeVi: "Nhanh gấp <strong>50× – 100× Giả Lập</strong> • Siêu nhẹ chỉ tốn <strong>&lt; 2% RAM</strong> máy văn phòng",
-    outcomeEn: "<strong>50×–100× Faster</strong> Execution • Uses <strong>&lt; 2% Memory</strong> on Any Office PC",
-    flowSteps: ["Quy trình thủ công trên App/Web", "Phân tích giao thức dữ liệu chuẩn", "Xây dựng phần mềm đa luồng + Proxy", "File .EXE gọn nhẹ chạy 24/7"],
+    titleVi: "Chuyển Hóa Mọi Thao Tác Lặp Lại Trên Web / Ứng Dụng Thành Phần Mềm Chạy Ngầm 50×",
+    painVi: "Nhân sự phải bấm chuột lặp đi lặp lại hàng giờ trên trình duyệt hoặc mở hàng chục cửa sổ giả lập nặng nề chỉ để canh đơn, tra cứu dữ liệu, đặt lịch hay đồng bộ kho.",
+    summaryVi: "Thiết kế phần mềm máy tính chuyên biệt thực thi trực tiếp quy trình nghiệp vụ dưới nền với tốc độ gấp 50–100 lần thao tác tay, tiêu tốn chưa tới 2% bộ nhớ máy tính văn phòng.",
+    outcomeVi: "Tốc độ gấp <strong>50× – 100× Thao Tác Thủ Công</strong> • Vận hành êm nhẹ <strong>24/7 Trên Mọi Máy Văn Phòng</strong>",
+    flowSteps: ["Khảo sát thao tác thủ công hiện tại", "Chuẩn hóa luồng trao đổi dữ liệu trực tiếp", "Xây dựng phần mềm đa luồng Tiếng Việt", "Bàn giao tệp chạy gọn nhẹ kèm nhập/xuất Excel"],
     deliverablesVi: [
-      "Giao diện bảng biểu Tiếng Việt trực quan, hỗ trợ nhập/xuất Excel và xoay IP Proxy tự động",
-      "Đóng gói mã máy độc lập, bảo mật tuyệt đối ý tưởng kinh doanh riêng của khách đặt hàng"
-    ],
-    tags: ["Viết Tool Theo Yêu Cầu", "Nhanh Gấp 50 Lần", "Thay Thế Giả Lập", "Tự Động Hóa Nghiệp Vụ"]
+      "Giao diện bảng biểu Tiếng Việt sáng rõ, hỗ trợ nhập/xuất Excel 1 chạm và phân luồng mạng độc lập",
+      "Bảo mật tuyệt đối quy trình và bí quyết kinh doanh riêng của đơn vị đặt hàng"
+    ]
   },
   {
-    id: "cleanroom-software-reconstruction",
+    id: "cleanroom-software-rebuild",
     cat: "custom_re",
-    icon: "🔬",
-    badge: "Làm Chủ Phần Mềm",
+    badge: "Sở Hữu Mã Nguồn 100%",
     badgeType: "security",
     turnaround: "5–14 ngày",
-    titleVi: "Phân Tích & Viết Lại Phần Mềm Theo Mẫu Mang Thương Hiệu Của Bạn",
-    titleEn: "Clean-Room Software Reconstruction & Custom Feature Cloning",
-    painVi: "Đang phụ thuộc vào phần mềm nước ngoài thu phí thuê bao quá đắt, hoặc phần mềm nội bộ cũ của công ty bị mất mã nguồn gốc không ai sửa chữa nâng cấp được.",
-    summaryVi: "Bóc tách chính xác toàn bộ quy tắc tính toán, luồng trạng thái và hiệu ứng của phần mềm mẫu (trên Windows, Android hoặc Web) để viết mới 100% mã nguồn sạch thuộc toàn quyền sở hữu của bạn.",
-    summaryEn: "Extracts exact business logic and workflows from reference desktop, mobile, or web apps to build a 100% clean-room, custom-branded replacement you own forever.",
-    outcomeVi: "Sở hữu <strong>100% Mã Nguồn Sạch</strong> • Đối chiếu kiểm thử khớp <strong>100% Tính Năng</strong>",
-    outcomeEn: "<strong>100% Source Ownership</strong> • Verified Behavioral Parity • Zero Monthly Rent",
-    flowSteps: ["Phần mềm mẫu / App cũ cần làm lại", "Lập bản đặc tả logic chi tiết", "Viết mới 100% giao diện & Lõi sạch", "Kiểm thử khớp kết quả & Bàn giao"],
+    titleVi: "Phân Tích & Xây Dựng Mới Phần Mềm Theo Mẫu Mang Thương Hiệu Độc Quyền Của Bạn",
+    painVi: "Doanh nghiệp đang tốn phí thuê bao đắt đỏ cho phần mềm nước ngoài nhiều tính năng thừa, hoặc phần mềm nội bộ cũ bị thất lạc mã nguồn không thể bảo trì nâng cấp.",
+    summaryVi: "Khảo sát chi tiết toàn bộ quy tắc tính toán, luồng nghiệp vụ và trải nghiệm của phần mềm mẫu để thiết kế & viết mới 100% mã nguồn sạch, Việt hóa tối ưu và thuộc toàn quyền sở hữu của doanh nghiệp bạn.",
+    outcomeVi: "Làm chủ <strong>100% Mã Nguồn Sạch</strong> • Kiểm thử đối chiếu <strong>Khớp Trọn Vẹn Nghiệp Vụ</strong>",
+    flowSteps: ["Khảo sát phần mềm mẫu / Hệ thống cũ", "Lập bản đặc tả tính năng chi tiết", "Viết mới 100% mã nguồn & Giao diện hiện đại", "Kiểm thử đối xứng & Chuyển giao toàn quyền"],
     deliverablesVi: [
-      "Việt hóa hoàn chỉnh, loại bỏ các phần rườm rà và gắn thêm tính năng mới sát với nhu cầu riêng của bạn",
-      "Bàn giao toàn bộ mã nguồn sạch kèm tài liệu hướng dẫn để đội ngũ của bạn làm chủ lâu dài"
-    ],
-    tags: ["Viết Lại Phần Mềm Theo Mẫu", "Khôi Phục App Cũ", "Sở Hữu Mã Nguồn", "Việt Hóa Tối Ưu"]
+      "Loại bỏ hoàn toàn chi phí thuê bao hàng tháng, tùy biến thêm các báo cáo sát thực tế vận hành tại Việt Nam",
+      "Bàn giao trọn bộ mã nguồn sạch kèm tài liệu kiến trúc để đội ngũ của bạn chủ động phát triển lâu dài"
+    ]
   },
   {
-    id: "auto-bidding-price-bot",
+    id: "automated-repricing-bidding-bot",
     cat: "custom_re",
-    icon: "📈",
-    badge: "Sàn Quốc Tế & Săn Đơn",
+    badge: "Sàn Quốc Tế & Canh Giá",
     badgeType: "commercial",
     turnaround: "3–5 ngày",
-    titleVi: "Phần Mềm Tự Động Đấu Giá, Săn Hàng Hiếm & Giữ Top Giá Bán Sàn Quốc Tế",
-    titleEn: "Real-Time Algorithmic Repricing, Auto-Bidding & Inventory Sniper",
-    painVi: "Kinh doanh hàng hiệu, linh kiện, vé hoặc tài sản số trên các sàn quốc tế bị đối thủ ép giá từng giây lúc nửa đêm; chỉnh tay không kịp là mất vị trí hiển thị đầu tiên.",
-    summaryVi: "Canh gác biến động giá thị trường 24/7 theo từng mã hàng/kích cỡ, tự động hạ hoặc nâng giá tối ưu trong biên lợi nhuận an toàn cài trước để luôn giành quyền chốt đơn.",
-    summaryEn: "Tracks live marketplace asks/bids every second, automatically adjusting prices within your profit floor/ceiling with built-in IP rotation.",
-    outcomeVi: "Phản xạ chỉnh giá <strong>Từng Giây 24/7</strong> • Khóa chặt <strong>Giá Sàn Chống Lỗ Vốn</strong>",
-    outcomeEn: "<strong>Sub-Second</strong> Repricing • Hard Profit-Floor Guard • Auto Proxy Rotation",
-    flowSteps: ["Cài đặt Giá sàn & Biên lãi", "Canh giá thị trường từng giây", "Thuật toán giữ Top thông minh", "Xoay IP bền bỉ & Thống kê lãi"],
+    titleVi: "Phần Mềm Tự Động Cân Chỉnh Giá Bán, Đấu Giá & Giữ Vị Trí Ưu Tiên Trên Sàn Quốc Tế",
+    painVi: "Kinh doanh hàng hóa, linh kiện hoặc sản phẩm sưu tầm trên các sàn quốc tế bị đối thủ cạnh tranh chỉnh giá từng giây vào ban đêm làm mất vị trí hiển thị mua ngay.",
+    summaryVi: "Theo dõi biến động giá thị trường theo từng giây trên hàng nghìn mã hàng, tự động điều chỉnh mức giá tối ưu nằm trong ngưỡng biên lợi nhuận an toàn đã khóa cứng để luôn giữ ưu thế chốt đơn.",
+    outcomeVi: "Phản xạ điều chỉnh <strong>Từng Giây 24/7</strong> • Khóa chặt <strong>Ngưỡng Giá Sàn Chống Lỗ Vốn</strong>",
+    flowSteps: ["Thiết lập Giá sàn & Biên lợi nhuận", "Theo dõi biến động giá thị trường 24/7", "Tự động tối ưu vị trí hiển thị đầu", "Nhật ký minh bạch & Nút dừng khẩn cấp"],
     deliverablesVi: [
-      "Quản lý đồng thời hàng nghìn sản phẩm trên một màn hình, có nút dừng khẩn cấp và nhật ký thay đổi giá minh bạch"
-    ],
-    tags: ["Đấu Giá Tự Động", "Bán Hàng Quốc Tế", "Canh Đơn Từng Giây", "Bảo Vệ Biên Lợi Nhuận"]
+      "Bảng điều khiển quản lý đồng thời hàng nghìn mã sản phẩm/kích cỡ kèm thống kê biên lãi thực tế"
+    ]
   },
   {
-    id: "custom-android-apk-dev",
+    id: "custom-internal-mobile-app",
     cat: "custom_re",
-    icon: "📱",
-    badge: "App Android Gọn Nhẹ",
+    badge: "Ứng Dụng Tác Nghiệp",
     badgeType: "default",
     turnaround: "3–7 ngày",
-    titleVi: "Thiết Kế Ứng Dụng Android (APK) Chuyên Biệt Cho Tác Nghiệp Nội Bộ",
-    titleEn: "Custom Lightweight Native Android APK Engineering",
-    painVi: "App tải trên mạng dính đầy quảng cáo, nặng máy, tự gửi dữ liệu ra ngoài hoặc thiếu tính năng chạy nền/lưu trữ kín đáo phục vụ đội ngũ thị trường, kiểm kho.",
-    summaryVi: "Viết mới ứng dụng Android gốc bằng Kotlin chuẩn mực: siêu nhẹ, tiết kiệm pin, cửa sổ thu nhỏ thông minh, lưu trữ dữ liệu an toàn trong vùng nhớ riêng và đồng bộ thẳng về máy chủ công ty.",
-    summaryEn: "Builds clean, ad-free native Kotlin Android apps featuring resilient background operation, private internal vaults, and direct company server sync.",
-    outcomeVi: "Sạch <strong>0% Quảng Cáo / Theo Dõi</strong> • Chạy nền <strong>Bền Bỉ Tiết Kiệm Pin</strong>",
-    outcomeEn: "<strong>Zero Third-Party Tracking</strong> • Reliable Background Service • Signed APK",
-    flowSteps: ["Chốt tính năng tác nghiệp cần có", "Thiết kế App Kotlin tối giản", "Mã hóa vùng lưu trữ riêng tư", "Bàn giao file .APK cài đặt ngay"],
+    titleVi: "Thiết Kế Ứng Dụng Di Động Android Chuyên Biệt Cho Đội Ngũ Hiện Trường & Kiểm Kho",
+    painVi: "Các ứng dụng miễn phí trên mạng chứa nhiều quảng cáo, làm chậm máy, tự ý thu thập dữ liệu hoặc thiếu tính năng lưu trữ riêng tư cho nhân viên thị trường, giao nhận.",
+    summaryVi: "Xây dựng ứng dụng Android gốc siêu nhẹ theo đúng nghiệp vụ nội bộ: tiết kiệm pin, không quảng cáo, mã hóa dữ liệu trong vùng nhớ riêng và đồng bộ tức thì về hệ thống quản lý của công ty.",
+    outcomeVi: "Sạch <strong>0% Quảng Cáo &amp; Theo Dõi Ngoài</strong> • Gọn nhẹ <strong>Bền Bỉ Cho Nhân Sự Hiện Trường</strong>",
+    flowSteps: ["Chốt nghiệp vụ tác nghiệp cần thiết", "Thiết kế giao diện di động tối giản", "Bảo mật vùng lưu trữ & Đồng bộ máy chủ", "Bàn giao bộ cài đặt nội bộ triển khai ngay"],
     deliverablesVi: [
-      "File cài đặt .APK đã ký chuẩn an toàn, cài nhanh lên dàn điện thoại nhân viên không cần đưa lên chợ ứng dụng công cộng"
-    ],
-    tags: ["Viết App Android Riêng", "Ứng Dụng Tác Nghiệp", "Lưu Trữ Nội Bộ An Toàn", "Không Quảng Cáo"]
+      "Bộ cài đặt đã ký bảo mật chuẩn, triển khai nhanh lên dàn máy nhân viên không phụ thuộc chợ ứng dụng công cộng"
+    ]
   },
 
-  // ================= 6. AI HÓA VẬN HÀNH DOANH NGHIỆP SME (4) =================
+  // ================= 6. SỐ HÓA KẾ TOÁN, TỔNG ĐÀI & NỘI BỘ DOANH NGHIỆP (7) =================
   {
-    id: "ai-invoice-accounting-ocr",
+    id: "automated-invoice-accounting",
     cat: "enterprise_ops",
-    icon: "🧾",
-    badge: "Thực Tế Cho Mọi Công Ty",
+    badge: "Thiết Thực Cho Mọi Công Ty",
     badgeType: "hot",
     turnaround: "3–5 ngày",
-    titleVi: "AI Đọc Hóa Đơn, Phiếu Giao Hàng & Đối Soát Sao Kê Kế Toán Tự Động",
-    titleEn: "AI Invoice, Handwritten Receipt OCR & Automated Bank Reconciliation",
-    painVi: "Kế toán và kho mất hàng giờ mỗi ngày gõ tay từng tờ hóa đơn mua vào, phiếu xuất kho chụp qua Zalo mờ nhòe hay dò từng dòng sao kê ngân hàng dễ sai sót con số.",
-    summaryVi: "Nhân viên chỉ cần chụp ảnh hóa đơn/chứng từ gửi vào nhóm: AI thị giác tự đọc chuẩn từng mặt hàng, đơn giá, thuế VAT, đối chiếu khớp sao kê và xuất file chuẩn nhập thẳng vào Excel/Phần mềm kế toán.",
-    summaryEn: "Extracts line-item tables, totals, and tax IDs from photos of invoices, delivery slips, and PDF contracts directly into structured Excel/ERP sheets.",
-    outcomeVi: "Giảm <strong>85% Thời Gian Nhập Liệu</strong> • Phát hiện ngay <strong>Lệch Giá / Trùng Hóa Đơn</strong>",
-    outcomeEn: "Cuts Manual Data Entry by <strong>85%</strong> • Flags Duplicate &amp; Mismatched Bills",
-    flowSteps: ["Chụp ảnh Hóa đơn / Phiếu kho", "AI bóc tách từng dòng mặt hàng", "Tự kiểm tra tổng tiền & Mã số thuế", "Xuất chuẩn Excel / Phần mềm Kế toán"],
+    titleVi: "Hệ Thống Đọc Hóa Đơn, Phiếu Xuất Nhập Kho & Đối Soát Sao Kê Kế Toán Tự Động",
+    painVi: "Bộ phận kế toán và thủ kho mất nhiều giờ mỗi ngày gõ tay từng tờ hóa đơn mua vào, phiếu giao hàng chụp qua điện thoại hoặc dò từng dòng sao kê dễ dẫn đến sai lệch số liệu.",
+    summaryVi: "Nhân sự chỉ cần chụp ảnh chứng từ gửi vào nhóm làm việc: hệ thống tự động bóc tách chính xác từng dòng mặt hàng, số lượng, đơn giá, thuế suất, đối chiếu sao kê và xuất tệp chuẩn nhập thẳng vào phần mềm kế toán.",
+    outcomeVi: "Cắt giảm <strong>85% Thời Gian Nhập Liệu Tay</strong> • Cảnh báo ngay <strong>Trùng Lặp / Sai Lệch Đơn Giá</strong>",
+    flowSteps: ["Chụp ảnh Hóa đơn / Phiếu giao hàng", "Bóc tách tự động bảng mặt hàng & Thuế", "Đối chiếu chéo hợp đồng & Sao kê", "Xuất tệp chuẩn Excel / Phần mềm kế toán"],
     deliverablesVi: [
-      "Đọc tốt cả ảnh chụp nghiêng, thiếu sáng, phiếu in nhiệt siêu thị và chữ viết tay rõ nét",
-      "Tùy biến đúng mẫu cột bảng biểu kế toán hiện tại doanh nghiệp bạn đang dùng"
-    ],
-    tags: ["AI Cho Kế Toán & Kho", "Đọc Hóa Đơn Tự Động", "Đối Soát Công Nợ", "Giảm Sai Sót Số Liệu"]
+      "Xử lý chính xác cả ảnh chụp hơi nghiêng, thiếu sáng, hóa đơn in nhiệt và phiếu viết tay rõ chữ",
+      "Chuẩn hóa đúng cấu trúc cột dữ liệu kế toán mà doanh nghiệp bạn đang sử dụng"
+    ]
   },
   {
-    id: "enterprise-private-rag",
+    id: "private-enterprise-knowledge",
     cat: "enterprise_ops",
-    icon: "🏛️",
     badge: "Bảo Mật Nội Bộ 100%",
     badgeType: "security",
     turnaround: "4–7 ngày",
-    titleVi: "Kho Tri Thức AI Nội Bộ: Tra Cứu Quy Chế, Giá Sỉ & Hợp Đồng Trong 2 Giây",
-    titleEn: "Private On-Premise Company Brain & Document Q&A Assistant",
-    painVi: "Công ty có hàng nghìn trang quy trình, thông số kỹ thuật sản phẩm, hợp đồng mẫu nằm rải rác trên Google Drive; nhân viên mới hỏi suốt ngày nhưng cấm đưa tài liệu mật lên ChatGPT ngoài.",
-    summaryVi: "Xây dựng 'Bộ não số nội bộ' chạy hoàn toàn trên máy chủ riêng của doanh nghiệp: nạp toàn bộ Word, PDF, Excel vào để nhân viên chat hỏi câu nào trả lời đúng câu đó kèm trích dẫn rõ trang nguồn.",
-    summaryEn: "Air-gapped internal AI knowledge base indexing thousands of company PDFs, contracts, and SOPs with exact page citations and role-based permissions.",
-    outcomeVi: "Bảo mật <strong>100% Không Ra Khỏi Công Ty</strong> • Tra cứu chuẩn xác <strong>Kèm Nguồn Trích Dẫn</strong>",
-    outcomeEn: "<strong>100% On-Premise Privacy</strong> • Zero Hallucination with Exact Source Citations",
-    flowSteps: ["Nạp kho Word / PDF / Excel nội bộ", "Phân quyền xem theo từng Phòng ban", "Nhân viên đặt câu hỏi tự nhiên", "Đáp án chính xác + Mở đúng trang gốc"],
+    titleVi: "Kho Tri Thức Số Nội Bộ: Hỏi Đáp Quy Chế, Bảng Giá Sỉ & Hợp Đồng Trong 2 Giây",
+    painVi: "Hàng nghìn trang quy trình, thông số sản phẩm và hợp đồng mẫu nằm rải rác trong nhiều thư mục; nhân viên mới hỏi lặp đi lặp lại nhưng công ty nghiêm cấm tải tài liệu mật lên các công cụ công cộng.",
+    summaryVi: "Thiết lập trung tâm tra cứu thông minh vận hành hoàn toàn trên máy chủ nội bộ của doanh nghiệp: nạp toàn bộ tài liệu Word, PDF, Excel để nhân sự đặt câu hỏi tự nhiên và nhận đáp án chính xác kèm trích dẫn đúng trang gốc.",
+    outcomeVi: "Dữ liệu <strong>100% Không Rời Khỏi Công Ty</strong> • Trả lời chuẩn xác <strong>Kèm Nguồn Trang Văn Bản Gốc</strong>",
+    flowSteps: ["Nạp kho tài liệu Word / PDF / Excel", "Thiết lập phân quyền theo Phòng ban", "Nhân viên gõ câu hỏi tra cứu tự nhiên", "Hiển thị đáp án & Mở đúng trang tài liệu gốc"],
     deliverablesVi: [
-      "Phân quyền chặt chẽ: Phòng Kinh doanh chỉ hỏi được tài liệu sản phẩm, Ban Giám đốc mới tra cứu được tài chính/nhân sự",
-      "Dễ dàng thả thêm file mới vào thư mục để hệ thống tự động học cập nhật mỗi ngày"
-    ],
-    tags: ["Bộ Não AI Doanh Nghiệp", "Bảo Mật Tuyệt Đối", "Tra Cứu Hợp Đồng/Kỹ Thuật", "Phân Quyền Phòng Ban"]
+      "Phân quyền chặt chẽ theo cấp bậc: bộ phận Kinh doanh chỉ tra cứu tài liệu sản phẩm, Ban Giám đốc nắm quyền tài liệu tài chính",
+      "Cập nhật kiến thức mới tức thì chỉ bằng thao tác thả thêm tệp văn bản vào thư mục quy định"
+    ]
   },
   {
-    id: "china-sourcing-logistics-erp",
+    id: "sales-call-quality-auditor",
     cat: "enterprise_ops",
-    icon: "🚢",
-    badge: "Order & Kho Vận",
-    badgeType: "commercial",
-    turnaround: "5–10 ngày",
-    titleVi: "Phần Mềm Quản Lý Đặt Hàng Quốc Tế, Kiện Kho Vận & Báo Hành Trình Zalo",
-    titleEn: "Cross-Border Sourcing, Parcel Tracking & Landed-Cost Management System",
-    painVi: "Đơn vị Order hàng Trung / Kho vận quản lý mã vận đơn bằng file Excel thủ công dễ thất lạc kiện, tính nhầm công thức cân nặng – khối lượng và khách gọi hỏi hàng về tới đâu suốt ngày.",
-    summaryVi: "Tiện ích trình duyệt lấy sản phẩm vào giỏ hàng tiếng Việt 1 chạm, tự quy đổi tỷ giá + phí cân khối ra giá vốn về tay, quét mã vạch nhập kho và tự nhắn Zalo báo khách khi hàng cập bến.",
-    summaryEn: "End-to-end sourcing cart extension, barcode warehouse scanner, automatic landed-cost calculator, and automated Zalo parcel arrival notifications.",
-    outcomeVi: "Chấm dứt <strong>Thất Lạc Mã Vận Đơn</strong> • Tự động tính công nợ &amp; <strong>Báo Khách Khi Hàng Về</strong>",
-    outcomeEn: "Zero Lost Tracking Codes • Automated Landed-Cost &amp; Customer Arrival Alerts",
-    flowSteps: ["Tiện ích bắt link đặt hàng nhanh", "Quét mã vạch Kho Trung ➔ Kho Việt", "Tự tính cân khối + Tỷ giá + Công nợ", "Tự bắn thông báo Zalo & Thanh toán"],
-    deliverablesVi: [
-      "Giao diện Web cho khách tự tra cứu hành trình kiện hàng + Ví nạp cọc tự động VietQR",
-      "Bảng quản trị dành cho kho bắn súng mã vạch siêu nhanh trong 1 giây/kiện"
-    ],
-    tags: ["Order Hàng Trung Quốc", "Quản Lý Kho Vận", "Tiện Ích Đặt Hàng", "Tự Động Báo Khách"]
-  },
-  {
-    id: "ai-hr-call-qa-auditor",
-    cat: "enterprise_ops",
-    icon: "🎧",
-    badge: "Giám Sát Tự Động",
+    badge: "Kiểm Soát 100% Cuộc Gọi",
     badgeType: "default",
     turnaround: "3–6 ngày",
-    titleVi: "AI Nghe Chấm Điểm 100% Cuộc Gọi Telesale & Sàng Lọc Hồ Sơ Ứng Viên",
-    titleEn: "AI Sales-Call Quality Auditor & Automated Resume Screening",
-    painVi: "Đội Telesale gọi 500 cuộc/ngày nhưng quản lý chỉ nghe kiểm tra xác suất được 5 cuộc, bỏ lọt hàng loạt lỗi nhân viên cộc lốc với khách, quên xin thông tin hoặc tự ý giảm giá.",
-    summaryVi: "Tự động chuyển toàn bộ file ghi âm cuộc gọi của tổng đài thành văn bản phân vai (Sale – Khách), chấm điểm theo bộ tiêu chí công ty và gửi danh sách các cuộc gọi có vấn đề cho sếp ngay cuối ngày.",
-    summaryEn: "Transcribes and audits 100% of daily sales calls against your script rubric, flagging missed buying signals, compliance errors, and top objections.",
-    outcomeVi: "Kiểm soát <strong>100% Cuộc Gọi Mỗi Ngày</strong> • Kèm bộ lọc nhanh <strong>Top 10% CV Ứng Viên Giỏi</strong>",
-    outcomeEn: "Audits <strong>100% of Daily Calls</strong> • Instant Top-Candidate CV Ranking",
-    flowSteps: ["File ghi âm Tổng đài / Hồ sơ CV", "AI gỡ băng & Phân tích thái độ", "Chấm điểm theo kịch bản chuẩn", "Báo cáo lỗi nóng & Cơ hội bị bỏ sót"],
+    titleVi: "Hệ Thống Chấm Điểm 100% Cuộc Gọi Tư Vấn Bán Hàng & Sàng Lọc Hồ Sơ Tuyển Dụng",
+    painVi: "Đội ngũ kinh doanh thực hiện hàng trăm cuộc gọi mỗi ngày nhưng cấp quản lý chỉ nghe kiểm tra ngẫu nhiên được vài cuộc, bỏ sót lỗi nhân viên tư vấn sai chính sách hoặc bỏ lỡ tín hiệu mua của khách.",
+    summaryVi: "Tự động gỡ băng toàn bộ ghi âm tổng đài thành hội thoại phân vai (Tư vấn viên – Khách hàng), chấm điểm theo bộ tiêu chuẩn riêng của công ty và gửi báo cáo các cuộc gọi cần lưu ý ngay cuối mỗi ngày.",
+    outcomeVi: "Giám sát chất lượng <strong>100% Cuộc Gọi Hàng Ngày</strong> • Tích hợp lọc nhanh <strong>Ứng Viên Phù Hợp</strong>",
+    flowSteps: ["Đồng bộ ghi âm Tổng đài / Hồ sơ ứng viên", "Gỡ băng hội thoại & Phân tích ngữ điệu", "Chấm điểm tự động theo tiêu chí chuẩn", "Báo cáo điểm yếu cần đào tạo cho Quản lý"],
     deliverablesVi: [
-      "Thống kê rõ từng bạn Sale đang yếu ở khâu nào (chào hỏi, báo giá hay xử lý từ chối) để đào tạo đúng chỗ",
-      "Tặng kèm module chấm điểm hàng trăm CV xin việc theo yêu cầu tuyển dụng chỉ trong 2 phút"
-    ],
-    tags: ["Chấm Điểm Telesale", "Quản Lý Chất Lượng Sale", "Lọc CV Tuyển Dụng AI", "Tăng Tỷ Lệ Chốt"]
+      "Chỉ rõ từng nhân viên đang mạnh hay yếu ở khâu mở lời, báo giá hay giải đáp thắc mắc để bồi dưỡng sát thực tế",
+      "Kèm công cụ xếp hạng nhanh hàng trăm hồ sơ xin việc theo tiêu chí tuyển dụng của phòng Nhân sự"
+    ]
   },
   {
-    id: "ai-outbound-telesale-caller",
+    id: "automated-outbound-voice-center",
     cat: "enterprise_ops",
-    icon: "📞",
-    badge: "Hot Trend 2026",
+    badge: "Giảm 70% Hoàn Đơn",
     badgeType: "hot",
     turnaround: "4–7 ngày",
-    titleVi: "Tổng Đài AI Telesale Tự Gọi Điện Xác Nhận Đơn COD, Nhắc Lịch & Sàng Lọc Khách",
-    titleEn: "Autonomous AI Outbound Voice Caller for Order Confirmations & Appointment Booking",
-    painVi: "Đơn COD nhiều khách đặt cho vui rồi bom hàng; lịch hẹn Spa/Nha khoa khách hay quên giờ; gọi điện sàng lọc 1.000 SĐT cũ tốn cả đội Telesale trực nghe máy bận rộn.",
-    summaryVi: "Trợ lý giọng nói AI Tiếng Việt tự nhiên tự động gọi ra theo danh sách SĐT: trò chuyện 2 chiều linh hoạt, biết lắng nghe ngắt lời, xác nhận địa chỉ giao hàng hoặc chốt lịch hẹn đổ thẳng về CRM.",
-    summaryEn: "Natural Vietnamese conversational AI voice agent placing outbound confirmation, reminder, and lead-qualification calls with real-time interruption handling.",
-    outcomeVi: "Gọi đồng thời <strong>Hàng Chục Cuộc Song Song</strong> • Giảm <strong>70% Tỷ Lệ Bom Hàng / Quên Lịch</strong>",
-    outcomeEn: "<strong>High-Concurrency</strong> Outbound Calls • Cuts No-Shows &amp; COD Returns by <strong>70%</strong>",
-    flowSteps: ["Danh sách SĐT đơn mới / lịch hẹn", "AI gọi thoại giọng Việt tự nhiên", "Lắng nghe & Xử lý câu hỏi của khách", "Cập nhật Trạng thái Xác nhận về CRM"],
+    titleVi: "Tổng Đài Giọng Nói Tự Động Gọi Xác Nhận Đơn Hàng, Nhắc Lịch Hẹn & Sàng Lọc Khách",
+    painVi: "Đơn giao thu tiền tận nơi (COD) bị hoàn trả cao nếu không gọi xác nhận sớm; khách đặt lịch Nha khoa/Spa dễ quên giờ hẹn; gọi nhắc thủ công hàng trăm số mỗi sáng làm quá tải lễ tân.",
+    summaryVi: "Trợ lý thoại Tiếng Việt tự nhiên thực hiện hàng chục cuộc gọi đồng thời theo danh sách: giao tiếp hai chiều linh hoạt, xác nhận địa chỉ giao hàng hoặc giờ hẹn và cập nhật thẳng kết quả về bảng quản lý.",
+    outcomeVi: "Thực hiện <strong>Hàng Chục Cuộc Gọi Song Song</strong> • Giảm <strong>70% Tỷ Lệ Quên Lịch &amp; Hoàn Đơn</strong>",
+    flowSteps: ["Danh sách đơn hàng mới / Lịch hẹn ngày mai", "Gọi thoại giọng Việt tự nhiên hai chiều", "Ghi nhận xác nhận hoặc đổi giờ của khách", "Cập nhật trạng thái tự động về hệ thống"],
     deliverablesVi: [
-      "Tích hợp tổng đài SIP/VoIP chuẩn doanh nghiệp, lưu đầy đủ file ghi âm và bản tóm tắt từng cuộc gọi"
-    ],
-    tags: ["Telesale AI Tự Gọi", "Chống Bom Hàng COD", "Nhắc Lịch Hẹn Tự Động", "Voice AI 2026"]
-  },
-
-  // ================= 7. WEB SAAS, VIETQR BILLING & TỔNG ĐÀI AI (4) =================
-  {
-    id: "saas-vietqr-billing-platform",
-    cat: "saas_web",
-    icon: "💳",
-    badge: "Cỗ Máy Thu Tiền 24/7",
-    badgeType: "hot",
-    turnaround: "4–7 ngày",
-    titleVi: "Xây Dựng Web SaaS Cho Thuê Phần Mềm & Ví Nạp Tiền VietQR Nổ Sau 5 Giây",
-    titleEn: "Turnkey SaaS Subscription Platform with 5-Second VietQR Auto-Topup",
-    painVi: "Có tool/dịch vụ hay muốn bán cho hàng nghìn người dùng nhưng phải thức trực tin nhắn chuyển khoản để kích hoạt tay từng tài khoản, vừa cực vừa mất khách lúc đêm khuya.",
-    summaryVi: "Hệ thống thương mại hóa khép kín hoàn chỉnh: Đăng nhập Google 1 chạm, mỗi khách một tài khoản cô lập an toàn, quét mã QR ngân hàng tự động cộng số dư sau 5 giây và trừ điểm theo từng lượt chạy.",
-    summaryEn: "Complete multi-tenant SaaS portal featuring 1-click Google login, isolated user workspaces, 5-second VietQR auto-crediting, and per-task usage billing.",
-    outcomeVi: "Tiền vào cộng điểm <strong>Tự Động 5 Giây</strong> • Vận hành thu tiền <strong>Tự Động 100% Khi Bạn Ngủ</strong>",
-    outcomeEn: "<strong>5-Second</strong> Auto-Topup • 100% Hands-Free 24/7 Monetization",
-    flowSteps: ["Khách đăng nhập Google 1 chạm", "Quét mã VietQR chuyển khoản", "Đối soát kép cộng Ví trong 5 giây", "Khách tự mua gói / Dùng trừ điểm"],
-    deliverablesVi: [
-      "Bao gồm trọn bộ: Trang chủ bán hàng + Trang Ví khách hàng + Trang Quản trị doanh thu & thành viên cho Admin",
-      "Cơ chế chống sót giao dịch kể cả khi khách chuyển khoản sai cú pháp phụ của ngân hàng"
-    ],
-    tags: ["Web SaaS Bán Tool", "Nạp Tiền VietQR Tự Động", "Thuê Bao Tháng / Trừ Điểm", "Thu Nhập Thụ Động"]
+      "Kết nối chuẩn tổng đài doanh nghiệp, lưu trữ đầy đủ bản ghi âm và văn bản tóm tắt kết quả từng cuộc gọi"
+    ]
   },
   {
-    id: "commercial-packaging-licensing",
-    cat: "saas_web",
-    icon: "🔐",
-    badge: "Chống Bẻ Khóa Crack",
-    badgeType: "security",
-    turnaround: "1–3 ngày",
-    titleVi: "Đóng Gói Bảo Vệ Bản Quyền Phần Mềm, Khóa Máy & Cài Đặt Từ Xa 1-Chạm",
-    titleEn: "Binary Code Protection, Hardware-ID Licensing & 1-Click OTA Installer",
-    painVi: "Bỏ bao công sức thuê viết phần mềm thương mại, vừa bán ra thị trường đã bị đối thủ bung code chép trộm hoặc khách mua 1 tài khoản mang chia cho 20 máy dùng chùa.",
-    summaryVi: "Biên dịch lõi thuật toán sang mã nhị phân bảo mật cao, gắn khóa bản quyền chặt theo mã phần cứng máy tính và tạo bộ cài đặt tự động 1-chạm kèm tính năng cập nhật phiên bản mới từ xa.",
-    summaryEn: "Compiles sensitive logic into native binaries, enforces hardware-locked licenses, and ships a 1-click client installer with silent remote updates.",
-    outcomeVi: "Chặn đứng <strong>Dùng Chùa &amp; Trộm Code</strong> • Giảm <strong>90% Công Cài Đặt UltraViewer</strong>",
-    outcomeEn: "Stops Account Sharing &amp; Code Theft • Cuts Support Time by <strong>90%</strong>",
-    flowSteps: ["Mã nguồn phần mềm của bạn", "Mã hóa nhị phân + Khóa mã máy", "Đóng gói bộ cài đặt 1-chạm", "Quản lý cấp/khóa Key từ xa"],
-    deliverablesVi: [
-      "Bảng quản lý cấp Key theo ngày/tháng/vĩnh viễn, bấm khóa từ xa 1 giây khi hết hạn",
-      "Trình tự động cập nhật gọn nhẹ khi bạn nâng cấp tính năng mới mà khách không cần cài lại từ đầu"
-    ],
-    tags: ["Bảo Vệ Bản Quyền Tool", "Khóa Theo Máy Tính", "Auto Update Từ Xa", "Bộ Cài Đặt 1-Chạm"]
-  },
-  {
-    id: "ai-voice-pbx-rag-chatbot",
-    cat: "saas_web",
-    icon: "☎️",
-    badge: "Du Lịch • Resort • Y Tế",
-    badgeType: "default",
+    id: "crossborder-logistics-system",
+    cat: "enterprise_ops",
+    badge: "Nhập Hàng & Kho Vận",
+    badgeType: "commercial",
     turnaround: "5–10 ngày",
-    titleVi: "Tổng Đài AI Đa Ngôn Ngữ Quét QR Trên Web & Trợ Lý Đặt Lịch Chuẩn Giá",
-    titleEn: "Browser-Based QR Multilingual Voice Hotline & Grounded Booking Bot",
-    painVi: "Khách quốc tế (Trung, Hàn, Âu Mỹ) đến khách sạn/điểm du lịch không có SIM nội địa để gọi lễ tân và bất đồng ngôn ngữ; chatbot thường lại hay báo sai giá phòng.",
-    summaryVi: "Khách chỉ cần quét mã QR bằng điện thoại là gọi thoại trực tiếp trên trình duyệt không cần cài App: AI tự động dịch giọng nói 2 chiều thời gian thực và tra cứu đúng bảng phòng/lịch trống để đặt chỗ.",
-    summaryEn: "Zero-app browser QR voice call system with real-time 2-way voice translation (EN/ZH/KO/VI) and 100% inventory-accurate booking assistance.",
-    outcomeVi: "Gọi ngay trên Web <strong>Không Cần SIM/App</strong> • Dịch giọng nói <strong>2 Chiều Tức Thì</strong>",
-    outcomeEn: "<strong>Zero-App</strong> Web Voice Call • Live 2-Way Translation • Accurate Quotes",
-    flowSteps: ["Khách quét mã QR tại quầy/phòng", "Gọi thoại trực tiếp trên trình duyệt", "AI dịch 2 chiều Anh-Trung-Hàn-Việt", "Chốt đặt dịch vụ & Báo nhân viên"],
+    titleVi: "Phần Mềm Quản Lý Đặt Hàng Quốc Tế, Quét Mã Kiện Kho & Báo Hành Trình Qua Zalo",
+    painVi: "Đơn vị đặt hàng hộ và vận chuyển theo dõi mã kiện bằng bảng tính rời rạc dễ thất lạc hàng, nhầm lẫn công thức cân nặng – thể tích và tốn nhân sự trả lời khách hỏi hàng về tới đâu.",
+    summaryVi: "Hệ thống quản lý khép kín từ tiện ích lên đơn nhanh bằng tiếng Việt, tự động quy đổi tỷ giá + cước cân khối ra giá vốn, quét mã vạch xuất nhập kho đến tự động nhắn Zalo báo khách ngay khi hàng về.",
+    outcomeVi: "Chấm dứt <strong>Thất Lạc Mã Vận Đơn</strong> • Tự động tính công nợ &amp; <strong>Thông Báo Khách Khi Hàng Về</strong>",
+    flowSteps: ["Tiện ích lấy thông tin đặt hàng 1 chạm", "Quét mã vạch qua các chặng kho", "Tự tính cước cân khối, tỷ giá & Công nợ", "Tự động báo Zalo khách & Thanh toán QR"],
     deliverablesVi: [
-      "Giao diện di động thân thiện cho khách + Màn hình điều phối trực quan cho lễ tân/tổng đài viên",
-      "Kết hợp dữ liệu thời tiết, điểm tham quan và bảng giá thực tế của cơ sở"
-    ],
-    tags: ["Tổng Đài Quét QR", "Dịch Giọng Nói 2 Chiều", "Khách Sạn & Du Lịch", "Đặt Lịch Hẹn AI"]
+      "Cổng tra cứu trực tuyến cho khách hàng tự xem hành trình kiện hàng và nạp cọc tự động 24/7",
+      "Giao diện kho tối ưu cho máy quét mã vạch tốc độ cao dưới 1 giây mỗi kiện"
+    ]
   },
   {
-    id: "affiliate-cashback-portal",
-    cat: "saas_web",
-    icon: "🌐",
-    badge: "Hệ Thống Đại Lý / CTV",
-    badgeType: "commercial",
-    turnaround: "4–8 ngày",
-    titleVi: "Thiết Kế Website Hoàn Phí (Cashback), Cổng Cộng Tác Viên & Affiliate Đa Tầng",
-    titleEn: "Custom Affiliate Network, Cashback Rebate Portal & Partner Dashboard",
-    painVi: "Muốn phát triển mạng lưới hàng trăm Cộng tác viên/IB giới thiệu khách cho sàn hoặc sản phẩm của mình nhưng tính hoa hồng thủ công thiếu minh bạch làm CTV nản lòng.",
-    summaryVi: "Xây dựng cổng thông tin chuyên nghiệp tốc độ cao chuẩn SEO: mỗi cộng tác viên có link giới thiệu riêng, bảng theo dõi hoa hồng minh bạch theo thời gian thực và hệ thống duyệt rút tiền tự động.",
-    summaryEn: "High-converting SEO partner portal with unique referral tracking links, multi-tier commission ledgers, leaderboards, and automated payout workflows.",
-    outcomeVi: "Tốc độ tải trang <strong>Dưới 1 Giây Chuẩn SEO</strong> • Tính hoa hồng <strong>Tự Động Minh Bạch 100%</strong>",
-    outcomeEn: "<strong>Sub-Second</strong> SEO Pages • Automated Referral &amp; Rebate Ledgers",
-    flowSteps: ["Cộng tác viên lấy Link giới thiệu", "Khách đăng ký / Phát sinh giao dịch", "Hệ thống tự chia tỷ lệ Hoa hồng", "Bảng xếp hạng & Duyệt rút tiền"],
-    deliverablesVi: [
-      "Tích hợp trình tạo hàng chục trang đích (Landing Page) tự động để phủ từ khóa tìm kiếm trên Google",
-      "Trang Admin tổng kiểm soát chi tiết nguồn khách, tỷ lệ chuyển đổi và đối soát tài chính"
-    ],
-    tags: ["Web Hoàn Phí Cashback", "Hệ Thống Cộng Tác Viên", "Affiliate Đa Tầng", "Chuẩn SEO Chuyển Đổi Cao"]
-  },
-
-  // ================= 8. ĐỘI QUÂN AI 24/7, SEO & ĐÀO TẠO B2B (5) =================
-  {
-    id: "multi-agent-workforce",
-    cat: "growth_agent",
-    icon: "🤖",
-    badge: "Nhân Sự AI 24/7",
-    badgeType: "hot",
-    turnaround: "3–7 ngày",
-    titleVi: "Thiết Lập Đội Quân Nhân Sự AI Tự Động Nghiên Cứu Thị Trường & Giám Sát 24/7",
-    titleEn: "Autonomous 24/7 Multi-Agent Research & Executive Intelligence Workforce",
-    painVi: "Chủ doanh nghiệp cần nắm bắt xu hướng sản phẩm mới ở nước ngoài, đọc hàng nghìn đánh giá thị trường và giám sát vận hành liên tục nhưng thuê đội ngũ phân tích rất tốn kém.",
-    summaryVi: "Mô hình AI Quản lý điều phối nhiều AI Chuyên viên làm việc song song suốt đêm: tự động quét nguồn tin trong và ngoài nước (Mỹ, Trung Quốc, Việt Nam), kiểm chứng chéo và gửi báo cáo tinh gọn mỗi sáng.",
-    summaryEn: "Parallel multi-agent system continuously scanning global market trends, auditing operations, and delivering concise morning executive briefs.",
-    outcomeVi: "Năng suất gấp <strong>10× Nghiên Cứu Tay</strong> • Làm việc xuyên suốt <strong>24/24 Không Lương Thưởng</strong>",
-    outcomeEn: "<strong>10× Research Throughput</strong> • Uninterrupted 24/7 Execution",
-    flowSteps: ["Giao mục tiêu cho AI Chỉ huy", "Đội AI chuyên viên quét đa nguồn", "Kiểm chứng chéo & Đúc kết số liệu", "Báo cáo hành động gửi Sếp mỗi sáng"],
-    deliverablesVi: [
-      "Thiết kế chuyên biệt theo đúng ngành hàng bạn đang kinh doanh",
-      "Vận hành an toàn với cơ chế sao lưu tự động và cảnh báo tức thì khi phát hiện bất thường"
-    ],
-    tags: ["Đội Quân AI Agent", "Tình Báo Thị Trường", "Trợ Lý Cho Giám Đốc", "Tự Động Hóa 24/7"]
-  },
-  {
-    id: "ai-personal-assistant-desktop",
-    cat: "growth_agent",
-    icon: "🖥️",
-    badge: "Xu Hướng Agent 2026",
-    badgeType: "hot",
-    turnaround: "3–6 ngày",
-    titleVi: "Trợ Lý AI Tự Chủ Điều Khiển Máy Tính & Xử Lý Việc Văn Phòng Thay Nhân Sự",
-    titleEn: "Autonomous Computer-Use AI Assistant for Office & Operations Workflows",
-    painVi: "Hàng ngày bạn mất 2–3 tiếng lặp lại các việc vặt trên máy tính: tải báo cáo từ web, copy số liệu sang Excel, soạn email, đăng bài, kiểm tra tin nhắn từ nhiều ứng dụng rời rạc.",
-    summaryVi: "Trợ lý AI thế hệ mới nhận lệnh qua Telegram/Zalo hoặc giọng nói: tự động thao tác trên máy tính, kết nối dữ liệu giữa trình duyệt – Excel – phần mềm nội bộ và báo cáo kết quả hoàn thành cho bạn.",
-    summaryEn: "Next-gen autonomous computer-use AI agent controlled via Telegram/Zalo that operates browsers, spreadsheets, and internal tools to complete daily admin tasks.",
-    outcomeVi: "Ra lệnh từ xa qua <strong>Telegram / Zalo</strong> • Tự hoàn thành <strong>80% Tác Vụ Văn Phòng Lặp Lại</strong>",
-    outcomeEn: "Command Remotely via <strong>Telegram / Zalo</strong> • Automates <strong>80% Repetitive Admin</strong>",
-    flowSteps: ["Bạn nhắn yêu cầu trên Telegram/Zalo", "AI lập kế hoạch & Tự mở app/web", "Xử lý file Excel, Email & Nhập liệu", "Gửi báo cáo hoàn thành kèm bằng chứng"],
-    deliverablesVi: [
-      "Cài đặt vùng làm việc an toàn có phân quyền rõ các thao tác AI được phép làm và thao tác cần bạn bấm duyệt"
-    ],
-    tags: ["AI Điều Khiển Máy Tính", "Trợ Lý Cá Nhân 2026", "Tự Động Hóa Hành Chính", "Giao Việc Qua Telegram"]
-  },
-  {
-    id: "seo-autoblog-content-engine",
-    cat: "growth_agent",
-    icon: "✍️",
-    badge: "Kéo Traffic Google Tự Nhiên",
-    badgeType: "default",
-    turnaround: "2–4 ngày",
-    titleVi: "Hệ Thống Nghiên Cứu Từ Khóa, Viết Bài Chuẩn SEO Kèm Ảnh Minh Họa Tự Động",
-    titleEn: "Automated Keyword Clustering, Illustrated SEO Article & CMS Publisher",
-    painVi: "Website công ty lập ra bỏ hoang không ai viết bài, thuê cộng tác viên viết bài SEO rời rạc tốn hàng chục triệu mỗi tháng mà vẫn không lên Top Google.",
-    summaryVi: "Tự động phân tích các câu hỏi khách hàng đang tìm trên Google, lập dàn ý chuyên sâu hơn bài Top 1 hiện tại, tự vẽ ảnh minh họa độc quyền gắn thương hiệu và đăng thẳng lên Website theo lịch.",
-    summaryEn: "Analyzes search intent, writes structured authoritative articles with custom branded AI illustrations, builds internal links, and publishes to WordPress/Web.",
-    outcomeVi: "Nuôi <strong>1–10 Website Vệ Tinh</strong> tự động • Nội dung sâu sắc kèm <strong>Ảnh Minh Họa Riêng</strong>",
-    outcomeEn: "Powers <strong>1–10 SEO Sites</strong> Hands-Free • Custom Branded Visuals Included",
-    flowSteps: ["Bộ từ khóa khách hay tìm kiếm", "Phân tích đối thủ & Viết chuyên sâu", "Tự tạo Ảnh minh họa & Link nội bộ", "Hẹn giờ đăng tự động lên Website"],
-    deliverablesVi: [
-      "Tương thích hoàn hảo với WordPress, Haravan, Sapo Web và các nền tảng Website tự code",
-      "Hỗ trợ viết đa ngôn ngữ để kéo khách hàng quốc tế về trang chủ doanh nghiệp"
-    ],
-    tags: ["Viết Bài SEO Tự Động", "Kéo Khách Từ Google", "Nuôi Web Vệ Tinh", "Tự Tạo Ảnh Minh Họa"]
-  },
-  {
-    id: "edtech-o2o-funnel-packaging",
-    cat: "growth_agent",
-    icon: "🎓",
-    badge: "Đóng Gói Chất Xám B2B",
-    badgeType: "commercial",
-    turnaround: "3–7 ngày",
-    titleVi: "Đóng Gói Web Đào Tạo Sale (Có Phòng Bấm Giờ Luyện Nói 45s) & Phễu O2O",
-    titleEn: "Interactive Sales-Drill Academy Portal & High-Ticket O2O Funnel",
-    painVi: "Đào tạo nhân viên mới bằng file Word/PDF khô khan không ai đọc, gặp khách chê đắt vẫn cứng họng; các chuyên gia giỏi muốn đóng gói khóa học/giải pháp bán giá cao nhưng thiếu nền tảng xịn.",
-    summaryVi: "Biên dịch bí quyết nghề nghiệp thành Cổng đào tạo tương tác đẳng cấp: có thẻ tình huống khách từ chối bấm giờ đếm ngược 45 giây để nhân viên tập nói, kịch bản Copy 1-chạm và bảng tính lãi lỗ tự động.",
-    summaryEn: "Compiles playbooks into an interactive training portal featuring 45s objection-handling flashcards, 1-click script copy, dynamic Excel P&L, and VietQR funnels.",
-    outcomeVi: "Nhân viên mới <strong>Chốt Đơn Tự Tin Sau 3 Ngày</strong> • Nâng tầm gói sản phẩm số lên <strong>Giá Trị Cao</strong>",
-    outcomeEn: "<strong>3-Day</strong> New-Hire Sales Mastery • Premium B2B Product Packaging",
-    flowSteps: ["Kiến thức nghề & Kịch bản chốt sale", "Đóng gói Web học + Phòng luyện 45s", "Bảng tính tài chính P&L tự nhảy số", "Phễu Landing Page thu tiền tự động"],
-    deliverablesVi: [
-      "Chạy siêu mượt trên cả điện thoại lẫn máy tính (kể cả khi không có mạng Internet)",
-      "Tư vấn trọn gói cấu trúc gói sản phẩm và phễu tự động cứu đơn rớt qua Zalo"
-    ],
-    tags: ["Đào Tạo Đội Sale", "Đóng Gói Khóa Học", "Phòng Luyện Phản Xạ 45s", "Phễu Bán Hàng Tự Động"]
-  },
-  {
-    id: "cross-dept-workflow-sync",
-    cat: "growth_agent",
-    icon: "🔗",
-    badge: "Xóa Bỏ Làm Thủ Công",
+    id: "cross-department-sync-engine",
+    cat: "enterprise_ops",
+    badge: "Xóa Bỏ Nhập Liệu Rời Rạc",
     badgeType: "default",
     turnaround: "2–5 ngày",
-    titleVi: "Tự Động Hóa Liên Thông Phòng Ban (Web ↔ CRM ↔ Kế Toán ↔ Zalo ZNS ↔ Báo Cáo)",
-    titleEn: "End-to-End Cross-Department Business Workflow Automation",
-    painVi: "Marketing có khách phải chép tay gửi Sale, Sale chốt xong nhắn bộ phận Kho, Kho giao xong Kế toán lại nhập lại từ đầu — chậm trễ, tam sao thất bản và rơi rớt 30% khách dọc đường.",
-    summaryVi: "Kết nối toàn bộ các phần mềm rời rạc của công ty thành một dòng chảy tự động liền mạch: khách vừa điền form hoặc chuyển khoản là tự chia cho Sale, tự nhắn Zalo xác nhận, tự xuất phiếu kho và lên biểu đồ doanh thu.",
-    summaryEn: "Bridges disconnected CRMs, spreadsheets, accounting apps, payment gateways, and Zalo ZNS into a zero-copy-paste automated pipeline.",
-    outcomeVi: "Chấm dứt <strong>100% Copy-Paste Thủ Công</strong> • Cứu lại <strong>30% Đơn Hàng Rớt</strong> nhờ bám đuổi tự động",
-    outcomeEn: "Eliminates Manual Copy-Paste • Recovers <strong>30% Abandoned Orders</strong>",
-    flowSteps: ["Khách đăng ký / Đặt đơn mới", "Tự chia việc cho Sale trong 1 giây", "Nhắn Zalo xác nhận & Tạo phiếu kho", "Tổng hợp báo cáo Lãi/Lỗ thời gian thực"],
+    titleVi: "Tự Động Hóa Liên Thông Phòng Ban (Website ↔ Kinh Doanh ↔ Kho ↔ Kế Toán ↔ Báo Cáo)",
+    painVi: "Khách đăng ký từ Marketing phải chép tay gửi Kinh doanh, chốt xong nhắn riêng cho Kho, giao xong Kế toán lại nhập lại từ đầu — dễ sai sót và làm rơi rớt khách dọc đường.",
+    summaryVi: "Kết nối liền mạch các phần mềm đang dùng rời rạc thành một luồng tự động thống nhất: phát sinh đơn mới là tự phân bổ nhân viên, gửi tin nhắn xác nhận, tạo phiếu kho và cập nhật biểu đồ doanh thu trực tiếp.",
+    outcomeVi: "Loại bỏ <strong>100% Thao Tác Sao Chép Thủ Công</strong> • Cảnh báo ngay <strong>Đơn Quá 15 Phút Chưa Xử Lý</strong>",
+    flowSteps: ["Phát sinh khách hàng / Đơn đặt mới", "Phân bổ nhân sự phụ trách trong 1 giây", "Gửi xác nhận Zalo & Khởi tạo phiếu kho", "Cập nhật báo cáo Doanh thu & Lợi nhuận"],
     deliverablesVi: [
-      "Khảo sát quy trình thực tế tại doanh nghiệp để thiết kế luồng tự động gọn gàng, dễ kiểm soát nhất",
-      "Cảnh báo ngay cho quản lý nếu có đơn hàng quá 15 phút chưa được nhân viên liên hệ xử lý"
-    ],
-    tags: ["Tự Động Hóa Doanh Nghiệp", "Kết Nối Phần Mềm", "Zalo ZNS Tự Động", "Báo Cáo Thời Gian Thực"]
+      "Khảo sát sát quy trình thực tế để thiết kế luồng đồng bộ tinh gọn, dễ kiểm soát cho cấp điều hành"
+    ]
   },
   {
-    id: "local-llm-workstation-consulting",
-    cat: "growth_agent",
-    icon: "🖥️",
-    badge: "Tối Ưu Đầu Tư Phần Cứng",
-    badgeType: "default",
-    turnaround: "1–2 ngày",
-    titleVi: "Tư Vấn Cấu Hình & Tinh Chỉnh Máy Trạm AI Nội Bộ Hiệu Suất Gấp Đôi",
-    titleEn: "On-Premise AI Workstation Architecture & Deep GPU Performance Tuning",
-    painVi: "Tự đi mua PC trăm triệu ngoài tiệm lắp sai chuẩn linh kiện làm nghẽn cổ chai chạy AI cực chậm, hoặc cài đặt các mô hình lớn liên tục bị báo lỗi tràn bộ nhớ sập phần mềm.",
-    summaryVi: "Tư vấn chọn đúng từng linh kiện tối ưu ngân sách (hỗ trợ nâng cấp đa Card đồ họa) và tinh chỉnh sâu hệ thống để chạy mượt cả làm Phim AI, Livestream lẫn AI Chat nội bộ trên cùng một máy trạm tầm trung.",
-    summaryEn: "Sizes cost-optimal multi-GPU hardware and performs deep CUDA/memory tuning to run heavy video, voice, and 27B+ LLM workloads smoothly without crashes.",
-    outcomeVi: "Tiết kiệm <strong>30–50 Triệu Tiền Mua Máy Sai</strong> • Tăng <strong>2× Tốc Độ Kết Xuất Video AI</strong>",
-    outcomeEn: "Saves <strong>40%+ Hardware Spend</strong> • <strong>2× Faster</strong> Local Rendering",
-    flowSteps: ["Nhu cầu sử dụng & Ngân sách", "Lên cấu hình linh kiện tối ưu nhất", "Cài đặt & Mở khóa tối đa sức mạnh GPU", "Vận hành êm ái 24/7 không tràn RAM"],
+    id: "autonomous-office-assistant",
+    cat: "enterprise_ops",
+    badge: "Trợ Lý Điều Hành",
+    badgeType: "hot",
+    turnaround: "3–6 ngày",
+    titleVi: "Trợ Lý Số Tự Động Tổng Hợp Báo Cáo Thị Trường & Xử Lý Tác Vụ Văn Phòng Lặp Lại",
+    painVi: "Chủ doanh nghiệp và quản lý mất 2–3 giờ mỗi ngày cho các công việc lặp lại: tổng hợp số liệu từ nhiều trang web sang Excel, theo dõi tin tức ngành hàng trong và ngoài nước, kiểm tra tiến độ.",
+    summaryVi: "Hệ thống trợ lý điều phối thông minh nhận yêu cầu trực tiếp qua điện thoại: tự động thu thập số liệu đa nguồn, tổng hợp bảng biểu đối chiếu và gửi bản báo cáo tóm tắt tinh gọn vào mỗi buổi sáng.",
+    outcomeVi: "Giao việc từ xa qua <strong>Zalo / Telegram</strong> • Tự động hóa <strong>80% Việc Tổng Hợp Báo Cáo Hàng Ngày</strong>",
+    flowSteps: ["Gửi yêu cầu qua tin nhắn điện thoại", "Hệ thống thu thập & Đối chiếu dữ liệu", "Tổng hợp bảng biểu Excel / Báo cáo chuẩn", "Gửi kết quả tinh gọn kèm nguồn kiểm chứng"],
     deliverablesVi: [
-      "Cài đặt sẵn sàng kho mô hình ngôn ngữ lớn chạy Offline không giới hạn và bảo vệ tuổi thọ ổ cứng hệ thống"
-    ],
-    tags: ["Tư Vấn Máy Trạm AI", "Tối Ưu Tốc Độ GPU", "Chạy AI Offline", "Tiết Kiệm Ngân Sách"]
-  }
-];
+      "Thiết lập phân quyền an toàn rõ ràng giữa các tác vụ tự động chạy định kỳ và tác vụ cần quản lý phê duyệt"
+    ]
+  },
 
-window.DMT_SKILL_DOMAINS = [
+  // ================= 7. WEB SAAS, BẢO VỆ BẢN QUYỀN & ĐÀO TẠO B2B (6) =================
   {
-    icon: "🎬",
-    titleVi: "Xưởng AI Video, MV & Livestream 24/7",
-    titleEn: "AI Film, Music Video & 24/7 Live Studio",
-    bars: [
-      { name: "Phim ngắn AI Khóa mặt & Phân thân số CEO", pct: 98 },
-      { name: "MV Ca nhạc Hát nhép Karaoke & Dịch đổi khẩu hình", pct: 97 },
-      { name: "MC AI Livestream 24/7 & Nhân bản vạn clip Affiliate", pct: 98 },
-      { name: "Mặc thử đồ Thời trang AI & Đồ họa tự động 1080p", pct: 96 }
+    id: "saas-auto-billing-platform",
+    cat: "saas_web",
+    badge: "Thu Phí Tự Động 24/7",
+    badgeType: "hot",
+    turnaround: "4–7 ngày",
+    titleVi: "Xây Dựng Nền Tảng Web SaaS Cho Thuê Phần Mềm & Ví Nạp Tiền Ngân Hàng Tự Động 5 Giây",
+    painVi: "Sở hữu công cụ hoặc dịch vụ số tiềm năng nhưng phải thức trực tin nhắn chuyển khoản để kích hoạt tài khoản thủ công cho từng khách, vừa tốn sức vừa mất khách mua ban đêm.",
+    summaryVi: "Nền tảng thương mại hóa khép kín hoàn chỉnh: đăng nhập nhanh 1 chạm, không gian dữ liệu từng khách hàng tách biệt an toàn, quét mã QR ngân hàng tự động cộng số dư sau 5 giây và trừ lượt dùng minh bạch.",
+    outcomeVi: "Chuyển khoản cộng số dư <strong>Tự Động Sau 5 Giây</strong> • Vận hành kinh doanh <strong>Khép Kín 24/7</strong>",
+    flowSteps: ["Khách đăng ký tài khoản 1 chạm", "Quét mã QR ngân hàng thanh toán", "Tự động đối soát & Cộng ví trong 5 giây", "Kích hoạt gói dịch vụ / Trừ lượt sử dụng"],
+    deliverablesVi: [
+      "Bàn giao trọn bộ: Trang giới thiệu dịch vụ + Khu vực ví khách hàng + Bảng quản trị doanh thu & thành viên cho Chủ hệ thống",
+      "Đối soát kép chính xác chống sót giao dịch ngay cả khi ngân hàng thay đổi định dạng nội dung chuyển khoản"
     ]
   },
   {
-    icon: "🛡️",
-    titleVi: "Antidetect PC Song Nhân, Chốt Đơn & Tool 50×",
-    titleEn: "Dual-Engine Antidetect PC, Sales & Fast Tools",
-    bars: [
-      { name: "Antidetect PC Song Nhân (C++ & Chromium 145) & Di chuyển Profile giữ phiên", pct: 99 },
-      { name: "Chống quét chùm 0đ Proxy (Tách IPv6 /64, Chia ca) & Dàn Box Phone thật", pct: 98 },
-      { name: "AI Chốt đơn Fanpage/Zalo (Hiểu ảnh), Zalo CRM & Săn khách nóng", pct: 97 },
-      { name: "Gia công Tool API tốc độ 50× & Đấu giá sàn quốc tế", pct: 98 }
+    id: "software-licensing-protection",
+    cat: "saas_web",
+    badge: "Bảo Vệ Chất Xám",
+    badgeType: "security",
+    turnaround: "1–3 ngày",
+    titleVi: "Đóng Gói Bảo Vệ Bản Quyền Phần Mềm Thương Mại, Khóa Mã Máy & Cập Nhật Từ Xa 1 Chạm",
+    painVi: "Đầu tư lớn để phát triển phần mềm thương mại nhưng vừa tung ra thị trường đã bị sao chép trái phép hoặc khách mua 1 gói mang cài tràn lan cho hàng chục máy khác sử dụng miễn phí.",
+    summaryVi: "Biên dịch bảo mật lõi phần mềm, gắn mã kích hoạt định danh theo từng thiết bị vật lý kèm bộ cài đặt tự động 1 chạm và cơ chế đẩy bản cập nhật tính năng mới từ xa không cần hỗ trợ thủ công.",
+    outcomeVi: "Ngăn chặn <strong>Dùng Chùa &amp; Sao Chép Lõi</strong> • Giảm <strong>90% Thời Gian Hỗ Trợ Cài Đặt Từ Xa</strong>",
+    flowSteps: ["Phần mềm thương mại của bạn", "Mã hóa bảo vệ lõi & Gắn khóa thiết bị", "Đóng gói trình cài đặt tự động 1 chạm", "Cấp / Thu hồi bản quyền từ xa tức thì"],
+    deliverablesVi: [
+      "Bảng quản lý cấp mã sử dụng theo ngày/tháng/trọn đời, khóa hoặc đổi máy cho khách chỉ trong 1 giây",
+      "Tự động nâng cấp phiên bản mới êm ái mỗi khi bạn bổ sung tính năng"
     ]
   },
   {
-    icon: "💳",
-    titleVi: "AI Doanh Nghiệp, Web SaaS & Đội Quân AI",
-    titleEn: "Enterprise AI, VietQR SaaS & Multi-Agent",
-    bars: [
-      { name: "Web SaaS Cho thuê Tool & Nạp tiền VietQR nổ 5 giây", pct: 98 },
-      { name: "Bảo vệ bản quyền chống Crack & Cài đặt từ xa 1-chạm", pct: 96 },
-      { name: "AI Hóa Kế toán (OCR), Kho tri thức mật & Chấm điểm Sale", pct: 95 },
-      { name: "Đội quân AI 24/7, Tổng đài dịch 2 chiều & Đào tạo B2B", pct: 96 }
+    id: "qr-multilingual-web-hotline",
+    cat: "saas_web",
+    badge: "Khách Sạn • Du Lịch • Y Tế",
+    badgeType: "default",
+    turnaround: "5–10 ngày",
+    titleVi: "Tổng Đài Web Quét Mã QR Không Cần Cài Ứng Dụng & Phiên Dịch Thoại 2 Chiều Tức Thì",
+    painVi: "Khách lưu trú quốc tế (Anh, Trung, Hàn, Nhật) tại khách sạn, khu nghỉ dưỡng hoặc bệnh viện không có số điện thoại nội địa để gọi lễ tân và gặp rào cản bất đồng ngôn ngữ.",
+    summaryVi: "Khách chỉ cần quét mã QR tại phòng là kết nối cuộc gọi thoại trực tiếp ngay trên trình duyệt điện thoại: hệ thống hỗ trợ dịch giọng nói 2 chiều thời gian thực và tra cứu đúng bảng dịch vụ/lịch trống để đặt chỗ.",
+    outcomeVi: "Gọi trực tiếp trên Web <strong>Không Cần SIM / App</strong> • Phiên dịch giọng nói <strong>2 Chiều Tự Nhiên</strong>",
+    flowSteps: ["Khách quét mã QR tại quầy / phòng nghỉ", "Kết nối thoại trực tiếp trên trình duyệt", "Dịch 2 chiều Việt ↔ Anh / Trung / Hàn", "Ghi nhận yêu cầu phục vụ cho Lễ tân"],
+    deliverablesVi: [
+      "Giao diện di động tinh gọn cho khách hàng + Màn hình tiếp nhận trực quan cho bộ phận lễ tân/chăm sóc",
+      "Chuẩn hóa sẵn dữ liệu bảng giá dịch vụ, thực đơn và cẩm nang địa điểm của cơ sở"
+    ]
+  },
+  {
+    id: "partner-affiliate-portal",
+    cat: "saas_web",
+    badge: "Mở Rộng Đại Lý / CTV",
+    badgeType: "commercial",
+    turnaround: "4–8 ngày",
+    titleVi: "Thiết Kế Cổng Cộng Tác Viên, Hệ Thống Đại Lý Giới Thiệu & Hoàn Phí Tự Động Minh Bạch",
+    painVi: "Muốn mở rộng mạng lưới hàng trăm cộng tác viên giới thiệu khách hàng nhưng tính toán hoa hồng thủ công trên bảng tính chậm trễ, thiếu trực quan làm giảm động lực của đối tác.",
+    summaryVi: "Xây dựng cổng đối tác chuyên nghiệp tải trang dưới 1 giây: cấp liên kết giới thiệu riêng cho từng cộng tác viên, ghi nhận doanh số – hoa hồng theo thời gian thực và quy trình duyệt đối soát thanh toán rõ ràng.",
+    outcomeVi: "Tốc độ tải <strong>Dưới 1 Giây Chuẩn Tìm Kiếm</strong> • Đối soát hoa hồng <strong>Tự Động Minh Bạch 100%</strong>",
+    flowSteps: ["Đối tác nhận Liên kết / Mã giới thiệu riêng", "Khách hàng đăng ký & Phát sinh giao dịch", "Tự động phân bổ hoa hồng theo cấp bậc", "Bảng xếp hạng & Duyệt thanh toán định kỳ"],
+    deliverablesVi: [
+      "Tích hợp hệ thống trang giới thiệu sản phẩm chuẩn hóa giúp cộng tác viên dễ dàng chia sẻ thu hút khách",
+      "Bảng quản trị tổng thể kiểm soát hiệu quả từng nguồn giới thiệu và báo cáo tài chính rõ ràng"
+    ]
+  },
+  {
+    id: "interactive-sales-academy",
+    cat: "saas_web",
+    badge: "Đào Tạo Đội Kinh Doanh",
+    badgeType: "commercial",
+    turnaround: "3–7 ngày",
+    titleVi: "Đóng Gói Cổng Đào Tạo Nội Bộ Tương Tác (Phòng Bấm Giờ Luyện Phản Xạ Tư Vấn 45 Giây)",
+    painVi: "Đào tạo nhân sự mới bằng tài liệu chữ dài dòng ít người đọc kỹ, khi gặp khách hàng chê giá cao vẫn lúng túng; hoặc chuyên gia muốn đóng gói chương trình huấn luyện B2B chuyên nghiệp.",
+    summaryVi: "Chuyển hóa bí quyết bán hàng của doanh nghiệp thành cổng huấn luyện tương tác: tích hợp thẻ tình huống từ chối đếm ngược 45 giây để nhân viên luyện nói, kho mẫu câu sao chép 1 chạm và bảng tính hiệu quả kinh doanh tự động.",
+    outcomeVi: "Nhân sự mới <strong>Tự Tin Tư Vấn Sau 3 Ngày</strong> • Hoạt động mượt trên <strong>Cả Điện Thoại &amp; Máy Tính</strong>",
+    flowSteps: ["Đúc kết tình huống & Kịch bản chốt đơn", "Xây dựng Cổng học & Phòng luyện 45 giây", "Tích hợp Bảng tính tài chính trực quan", "Triển khai đào tạo nội bộ / Thương mại hóa"],
+    deliverablesVi: [
+      "Thiết kế sang trọng, dễ tra cứu ngay trước cuộc gặp khách hàng kể cả khi không có kết nối mạng"
+    ]
+  },
+  {
+    id: "seo-content-publishing-system",
+    cat: "saas_web",
+    badge: "Thu Hút Khách Tìm Kiếm",
+    badgeType: "default",
+    turnaround: "2–4 ngày",
+    titleVi: "Hệ Thống Nghiên Cứu Nhu Cầu Tìm Kiếm, Biên Tập Chuyên Đề Chuẩn SEO & Đăng Web Tự Động",
+    painVi: "Website doanh nghiệp xây xong bỏ trống không có bài phân tích chuyên môn mới, thuê viết bài rời rạc tốn ngân sách hàng tháng nhưng nội dung nông không thu hút được khách hàng tìm kiếm.",
+    summaryVi: "Phân tích bộ câu hỏi khách hàng tiềm năng đang tìm trên công cụ tìm kiếm, xây dựng bài viết chuyên sâu có cấu trúc chặt chẽ kèm hình minh họa đồng bộ thương hiệu và lên lịch xuất bản đều đặn lên Website.",
+    outcomeVi: "Vận hành đều đặn <strong>1–10 Website Vệ Tinh</strong> • Nội dung chuyên sâu kèm <strong>Hình Minh Họa Đồng Bộ</strong>",
+    flowSteps: ["Nhóm từ khóa khách hàng tiềm năng tìm kiếm", "Lập cấu trúc chuyên sâu & Biên tập bài viết", "Khởi tạo hình minh họa & Liên kết nội bộ", "Lên lịch xuất bản tự động lên Website"],
+    deliverablesVi: [
+      "Tương thích với WordPress và hầu hết nền tảng Website doanh nghiệp phổ biến hiện nay"
     ]
   }
 ];
