@@ -1,6 +1,6 @@
 // Chuyên mục Góc nhìn Chuyển đổi số & Tự động hóa B2B (Biên tập chuẩn mực, Sạch 100%)
 window.DMT_VIRAL_INSIGHTS = {
-  "updatedAt": "11/12/2026 08:59",
+  "updatedAt": "12/12/2026 07:41",
   "windowDays": 7,
   "articles": [
     {
